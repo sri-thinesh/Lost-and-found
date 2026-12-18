@@ -1,0 +1,1001 @@
+pair_id,difficulty,label,lost_category,lost_description,lost_colour,lost_location,lost_datetime,found_category,found_description,found_colour,found_location,found_datetime
+hard_0001,hard,0,charger,green charger compact 65w dual port near library,green,library,2026-11-14 11:30,charger,green charger compact 65w dual port found at library,green,library,2026-11-12 10:45
+hard_0002,hard,1,,i lost a stylus near gym entrance,,gym entrance,2026-11-12 09:15,,i found a stylus near gym entrance,,gym entrance,2026-11-13 08:42
+hard_0003,hard,1,,i lost a tripod near canteen counter,,canteen counter,2026-11-26 16:00,,i found a tripod near canteen counter,,canteen counter,2026-11-27 05:04
+hard_0004,hard,0,,i lost my grey water bottles strap in audi,grey,audi,2026-11-23 17:30,,i found a grey water bottle's cap in audi,grey,audi,2026-11-23 19:24
+hard_0005,hard,1,glasses,"tan glasses, rectangular prescription frame, probably near hostel",,hostel,2026-11-05 19:15,spectacles,"brown spectacles, thin style, found inside hostel",brown,hostel,2026-11-09 03:15
+hard_0006,hard,0,jacket,pink jacket denim collar button style near food court,pink,cafeteria tables,2026-11-03 10:45,jacket,pink jacket light windbreaker at auditorium,pink,auditorium,2026-11-18 10:45
+hard_0007,hard,1,,i lost a drone's tv near main gate,,main gate,,,i found a drone's tv near main gate,,main gate,
+hard_0008,hard,1,backpack,"grey backpack, canvas straps with pin badge, probably near bus stop",grey,bus stop,2026-11-02 22:15,satchel,"metallic satchel, reflective style, found inside campus gate",metallic,campus gate,2026-11-02 23:45
+hard_0009,hard,0,,i lost a speaker's projector in gym,,gym,,,i found a projector in railway station,,railway station,
+hard_0010,hard,1,,i lost my yellow phones battery in quad,yellow,quad,2026-11-12 19:45,,found yellow battery for phone at quad,yellow,quad,2026-11-13 06:29
+hard_0011,hard,1,charger,"rose charger, labelled with initials, probably near reading hall library",,reading hall library,2026-11-22 16:15,charging brick,"charging brick, compact style, picked up near library entrance",,library entrance,2026-11-22 22:15
+hard_0012,hard,1,glasses,"dark green glasses, inside hard clamshell case, probably near dorm",dark green,dorm,2026-11-24 18:15,spectacles,"green spectacles, anti-glare style, spotted at dorm",green,dorm,2026-11-24 17:51
+hard_0013,hard,0,lunchbox,crimson lunchbox microwave safe rectangular box near seminar hall,crimson,seminar hall,2026-11-19 13:00,lunchbox,brown lunchbox microwave safe rectangular box outside seminar hall,brown,seminar hall,2026-11-19 15:23
+hard_0014,hard,0,id card,khaki id card campus access smart card near lab corridor,khaki,lab corridor,2026-11-08 10:45,id card,pink id card campus access smart card outside lab corridor,pink,lab corridor,2026-11-08 13:56
+hard_0015,hard,0,glasses,metallic glasses thin metal frame near bus stop,metallic,bus stop,2026-11-25 14:00,glasses,cream glasses thin metal frame outside bus stop,cream,bus stop,2026-11-25 15:59
+hard_0016,hard,0,umbrella,charcoal umbrella broken velcro tie strap near block a 1st floor,charcoal,block a 1st floor,2026-11-16 11:15,umbrella,orange umbrella broken velcro tie strap outside block a 1st floor,orange,block a 1st floor,2026-11-16 14:27
+hard_0017,hard,0,backpack,gold backpack broken front zipper pull near campus gate,gold,campus gate,2026-11-04 13:30,backpack,gold backpack broken front zipper pull found at campus gate,gold,campus gate,2026-11-04 04:01
+hard_0018,hard,1,watch,"yellow watch, round metal dial, probably near library entrance",yellow,library entrance,2026-11-08 09:45,,"yellow smartwatch, leather style, spotted at reading hall library",yellow,reading hall library,2026-11-11 17:45
+hard_0019,hard,1,,"blue earbuds, wireless charging case, probably near bike parking",blue,bike parking,2026-11-13 21:15,headphones,"blue headphones, bluetooth style, turned in from parking",blue,parking,2026-11-17 05:15
+hard_0020,hard,0,notebook,grey notebook name on first page near block a corridor,grey,block a corridor,2026-11-28 13:45,notebook,grey notebook name on first page found at block a corridor,grey,block a corridor,2026-11-25 20:08
+hard_0021,hard,0,umbrella,pink umbrella inside fabric sleeve near gym,pink,gym,2026-12-10 09:00,umbrella,pink umbrella compact folding windproof at central courtyard benches,pink,quad,2026-12-26 09:00
+hard_0022,hard,1,,"yellow notebook, spiral bound ruled pages, probably near block a",,block a,2026-11-26 17:30,textbook,"textbook, sticky style, turned in from block a",,,
+hard_0023,hard,1,,i lost my charcoal laptop 8 gb ram in main gate,charcoal,main gate,2026-12-05 21:00,,found charcoal 8 gb ram for laptop at main gate,charcoal,main gate,2026-12-06 04:53
+hard_0024,hard,0,calculator,crimson calculator scientific dual line display near quad,crimson,quad,2026-11-27 08:45,phone,crimson phone cracked corner on screen protector outside quad,crimson,quad,2026-11-27 11:40
+hard_0025,hard,1,,"cream watch, fitness tracker style, probably near hostel gate",cream,hostel gate,2026-11-17 16:45,smartwatch,"beige smartwath, leather style, turned in from hostel gate",beige,hostel gate,
+hard_0026,hard,0,,i lost my khaki laptop's keyboard in library entrance,khaki,library entrance,2026-11-26 11:30,,i found a khaki laptop's charger in library entrance,khaki,library entrance,2026-11-26 14:11
+hard_0027,hard,0,lunchbox,rose lunchbox two compartment container near parking gate,rose,parking gate,2026-11-13 11:30,water bottle,rose water bottle with carrying loop outside parking gate,rose,parking gate,2026-11-13 13:46
+hard_0028,hard,0,,i lost a capacitor's router in gym,,gym,,,i found a router in railway station,,railway station,
+hard_0029,hard,0,,i lost my earbudss cable in cafeteria tables,,cafeteria tables,2026-11-03 11:45,,i found a earbuds's case in cafeteria tables,,cafeteria tables,2026-11-03 15:17
+hard_0030,hard,0,,i lost a tv's speaker in parking gate,,parking gate,,,i found a speaker in city bus stand,,city bus stand,
+hard_0031,hard,1,,i lost a drone,,,,,i found a drone,,,
+hard_0032,hard,0,,i lost my metallic laptop's sleeve in seminar hall,metallic,seminar hall,2026-11-22 12:00,,i found a metallic laptop's battery in seminar hall,metallic,seminar hall,2026-11-22 15:03
+hard_0033,hard,0,lunchbox,metallic lunchbox insulated zip lunch bag near campus gate,metallic,campus gate,2026-11-24 11:15,lunchbox,metallic lunchbox insulated zip lunch bag found at campus gate,metallic,campus gate,2026-11-23 02:36
+hard_0034,hard,1,,i lost my white laptops 8 gb ram in parking gate,white,parking gate,2026-12-08 09:30,,found white 8 gb ram for laptop at parking gate,white,parking gate,2026-12-08 11:35
+hard_0035,hard,1,usb drive,"silver usb drive, tiny capless usb stick, probably near gym entrance",,gym entrance,2026-11-14 10:00,pendrive,"gray pendrive, label style, found inside gym",gray,gym,2026-11-17 18:00
+hard_0036,hard,0,usb drive,peach usb drive tiny capless usb stick near lab,peach,lab,2026-11-20 09:30,usb drive,blue usb drive tiny capless usb stick outside lab,blue,lab,2026-11-20 11:05
+hard_0037,hard,1,,i lost a black stylus's guitar,black,,,,i found a black stylus's guitar,black,,
+hard_0038,hard,1,id card,"matte black id card, laminated card on blue lanyard, probably near computer lab",matte black,computer lab,2026-11-08 11:15,badge,"dark badge, clear style, turned in from electronics lab",dark,electronics lab,2026-11-09 11:15
+hard_0039,hard,0,,i lost my beige phones screen protector in garden,beige,garden,2026-11-06 10:45,,i found a beige phone's case in garden,beige,garden,2026-11-06 13:20
+hard_0040,hard,0,backpack,beige backpack broken front zipper pull near cafeteria tables,beige,food court,2026-11-15 16:00,backpack,beige backpack padded laptop sleeve inside at hostel lobby,beige,hostel,2026-12-05 16:00
+hard_0041,hard,1,,i lost my red laptops battery in main gate security,red,main gate security,2026-11-08 15:30,,found red battery for laptop at main gate security,red,main gate security,2026-11-09 14:42
+hard_0042,hard,0,phone,crimson phone tempered glass guard near auditorium lobby,crimson,auditorium lobby,2026-11-10 14:30,calculator,crimson calculator scientific dual line display outside auditorium lobby,crimson,auditorium lobby,2026-11-10 14:52
+hard_0043,hard,1,,"black jacket, denim collar button style, probably near hostel",black,hostel,2026-11-24 22:00,hoodie,"charcoal hoodie, medium style, turned in from hostel",charcoal,hostel,2026-11-24 23:30
+hard_0044,hard,0,,i lost a tripod's tripod in gym locker area,,gym locker area,,,i found a tripod in north campus block,,north campus block,
+hard_0045,hard,0,,i lost my yellow laptop's 8 gb ram in library 2nd floor,yellow,library 2nd floor,2026-11-26 19:45,,i found a yellow laptop's cover in library 2nd floor,yellow,library 2nd floor,2026-11-26 23:43
+hard_0046,hard,0,notebook,matte black notebook hardcover with bookmark ribbon near hostel,matte black,hostel,2026-11-03 16:15,laptop,matte black laptop small dent near hinge outside hostel,matte black,hostel,2026-11-03 18:29
+hard_0047,hard,0,,i lost my pink phone's cable in auditorium lobby,pink,auditorium lobby,2026-12-03 16:15,,i found a pink phone's battery in auditorium lobby,pink,auditorium lobby,2026-12-03 19:28
+hard_0048,hard,0,watch,blue watch magnetic loop band near cafeteria tables,blue,cafeteria tables,2026-11-11 19:30,watch,pink watch magnetic loop band outside cafeteria tables,pink,cafeteria tables,2026-11-11 22:52
+hard_0049,hard,1,jacket,"black jacket, light windbreaker, probably near reading hall library",black,reading hall library,2026-11-03 14:00,hoodie,"hoodie, medium style, found outside library steps",,library steps,2026-11-03 15:30
+hard_0050,hard,0,,i lost a fan's guitar in gym entrance,,gym entrance,,,i found a guitar in north campus block,,north campus block,
+hard_0051,hard,1,usb drive,"orange usb drive, metal swivel 64gb drive, probably near lecture hall block a",,lecture hall block a,2026-11-10 15:00,flash drive,"flash drive, attached style, turned in from block a 1st floor",,block a 1st floor,2026-11-10 14:36
+hard_0052,hard,1,,i lost a capacitor,,,2026-12-07 08:45,,i found a capacitor,,,2026-12-07 22:02
+hard_0053,hard,0,,i lost a drone's guitar in courtyard,,courtyard,,,i found a guitar in north campus block,,north campus block,
+hard_0054,hard,1,,i lost a router near block a,,block a,,,i found a router near block a,,block a,
+hard_0055,hard,0,,i lost my laptop's keyboard in quad,,quad,2026-11-25 17:30,,i found a laptop's charger in quad,,quad,2026-11-25 20:35
+hard_0056,hard,1,lunchbox,"navy lunchbox, stainless steel clip lid, probably near cafeteria tables",navy,cafeteria tables,2026-11-10 09:00,tiffin,"dark blue tiffin, two style, turned in from canteen counter",dark blue,canteen counter,2026-11-11 09:00
+hard_0057,hard,1,usb drive,"gray usb drive, label taped on side, probably near electronics lab",,electronics lab,2026-11-16 20:30,pendrive,"silver pendrive, attached style, spotted at electronics lab",silver,electronics lab,2026-11-19 00:30
+hard_0058,hard,0,calculator,navy calculator graphing buttons worn near dorm,navy,dorm,2026-11-12 10:45,calculator,green calculator graphing buttons worn outside dorm,green,dorm,2026-11-12 11:36
+hard_0059,hard,1,,i lost a projector's stylus near hostel,,hostel,,,i found a projector's stylus near hostel,,hostel,
+hard_0060,hard,0,umbrella,navy umbrella push button auto open near library entrance,navy,library entrance,2026-11-02 09:00,umbrella,navy umbrella push button auto open found at library entrance,navy,library entrance,2026-10-31 13:31
+hard_0061,hard,1,,i lost a charcoal capacitor,charcoal,,2026-12-01 13:30,,i found a charcoal capacitor,charcoal,,2026-12-01 22:36
+hard_0062,hard,1,,"olive backpack, reflective strip on front, probably near sports complex",,sports complex,2026-11-21 10:00,,"dark green satchel, canvas style, turned in from sports complex",dark green,sports complex,2026-11-21 09:36
+hard_0063,hard,1,,"green usb drive, scratched silver casing, probably near bike parking",green,bike parking,2026-11-05 20:15,pendrive,"dark green pendrve, tiny style, spotted at parking gate",dark green,parking gate,2026-11-05 21:45
+hard_0064,hard,0,,i lost a tripod's capacitor in campus gate,,campus gate,,,i found a capacitor in sastra university,,sastra university,
+hard_0065,hard,0,wallet,dark blue wallet worn edges and small button near gym locker area,dark blue,gym locker area,2026-12-08 10:15,wallet,dark blue wallet worn edges and small button found at gym locker area,dark blue,gym locker area,2026-12-06 12:13
+hard_0066,hard,0,wallet,sky blue wallet bifold leather zip pocket near block a,sky blue,block a,2026-11-07 16:45,wallet,sky blue wallet bifold leather zip pocket found at block a,sky blue,block a,2026-11-04 16:58
+hard_0067,hard,0,keys,peach keys rubber anime keychain attached near electronics lab,peach,electronics lab,2026-12-04 15:00,keys,beige keys rubber anime keychain attached outside electronics lab,beige,electronics lab,2026-12-04 15:31
+hard_0068,hard,1,phone,"metallic phone, tempered glass guard, probably near food court",metallic,food court,2026-12-06 13:15,,"gray iphoe, dual style, turned in from cafeteria",gray,,2026-12-06 19:15
+hard_0069,hard,0,keys,dark green keys with mini flashlight tag near gym,dark green,gym,2026-11-12 21:15,keys,dark green keys with mini flashlight tag found at gym,dark green,gym,2026-11-11 04:00
+hard_0070,hard,1,,i lost my phone screen protector in hostel,,hostel,2026-11-10 10:30,,found screen protector for phone at hostel,,hostel,2026-11-10 19:17
+hard_0071,hard,1,,"pink watch, fitness tracker style, probably near computer lab",pink,computer lab,2026-11-30 10:45,smartwatch,"smartwatch, round style, found inside lab block",,lab block,2026-12-01 10:45
+hard_0072,hard,0,umbrella,olive umbrella broken velcro tie strap near hostel lobby,olive,hostel lobby,2026-11-17 12:00,umbrella,pink umbrella broken velcro tie strap outside hostel lobby,pink,hostel lobby,2026-11-17 14:37
+hard_0073,hard,0,lunchbox,rose lunchbox microwave safe rectangular box near sports complex,rose,sports complex,2026-12-03 09:30,lunchbox,peach lunchbox microwave safe rectangular box outside sports complex,peach,sports complex,2026-12-03 10:02
+hard_0074,hard,0,umbrella,olive umbrella broken velcro tie strap near hostel,olive,hostel,2026-11-17 15:30,water bottle,olive water bottle wide mouth flip cap outside hostel,olive,hostel,2026-11-17 18:13
+hard_0075,hard,1,wallet,"orange wallet, zippered coin slot, probably near library steps",orange,library steps,2026-12-11 19:15,purse,"peach prse, worn style, spotted at library",peach,library,2026-12-11 18:51
+hard_0076,hard,0,keys,peach keys with mini flashlight tag near main gate security,peach,main gate security,2026-11-07 15:00,keys,gold keys with mini flashlight tag outside main gate security,gold,main gate security,2026-11-07 17:06
+hard_0077,hard,0,,i lost my phone's cable in library,,library,2026-11-01 16:15,,i found a phone's battery in library,,library,2026-11-01 19:35
+hard_0078,hard,1,laptop,"green laptop, small dent near hinge, probably near main gate",,main gate,2026-11-24 22:00,macbook,"green macbook, 14 style, picked up near bus stop",green,bus stop,
+hard_0079,hard,0,notebook,white notebook name on first page near audi,white,audi,2026-11-20 15:30,notebook,orange notebook name on first page outside audi,orange,audi,2026-11-20 17:50
+hard_0080,hard,1,watch,"dark green watch, digital display minor scratch, probably near library steps",dark green,library steps,2026-11-22 13:45,smartwatch,"smartwatch, fitness style, found outside library entrance",,library entrance,
+hard_0081,hard,1,,"beige wallet, worn edges and small button, probably near lab",beige,lab,2026-11-16 20:30,,"cardholder, contains style, spotted at lab",,,2026-11-16 20:06
+hard_0082,hard,1,,i lost my laptops 8 gb ram in audi,,audi,2026-12-10 18:45,,found 8 gb ram for laptop at audi,,audi,2026-12-11 00:08
+hard_0083,hard,1,water bottle,"peach water bottle, insulated stainless steel, probably near library steps",peach,library steps,2026-11-22 15:15,thermos,"thermos, wide style, spotted at library",,library,2026-11-22 16:45
+hard_0084,hard,0,water bottle,tan water bottle with carrying loop near parking gate,tan,parking gate,2026-11-23 15:00,umbrella,tan umbrella wooden curved handle outside parking gate,tan,parking gate,2026-11-23 15:43
+hard_0085,hard,1,,i lost my olive laptop's 8 gb ram in garden,olive,garden,2026-11-30 22:30,,found olive 8 gb ram for laptop at garden,olive,garden,2026-12-01 17:33
+hard_0086,hard,0,,i lost a tv's projector in block a,,block a,,,i found a projector in city bus stand,,city bus stand,
+hard_0087,hard,1,charger,"olive charger, compact 65w dual port, probably near cafeteria",olive,cafeteria,2026-11-17 12:00,charging brick,"charging brck, tiny style, spotted at canteen",,canteen,2026-11-18 12:00
+hard_0088,hard,1,,i lost a beige capacitor near gym entrance,beige,gym entrance,2026-12-01 12:30,,i found a beige capacitor near gym entrance,beige,gym entrance,2026-12-02 01:00
+hard_0089,hard,0,helmet,blue helmet scratch on left side shell near main gate security,blue,main gate security,2026-12-02 16:00,helmet,blue helmet scratch on left side shell found at main gate security,blue,main gate security,2026-11-30 10:20
+hard_0090,hard,1,phone,"dark green phone, cracked corner on screen protector, probably near library",dark green,library,2026-11-15 15:30,,"dark green smartphone, dual style, spotted at library entrance",dark green,library entrance,2026-11-15 21:30
+hard_0091,hard,0,,i lost my tan watch's strap in gym locker area,tan,gym locker area,2026-11-22 09:15,,i found a tan watch's charger in gym locker area,tan,gym locker area,2026-11-22 10:59
+hard_0092,hard,0,earbuds,gray earbuds wireless charging case near block a 1st floor,gray,block a,2026-11-14 16:00,earbuds,gray earbuds bluetooth neckband style at lab corridor,gray,lab corridor,2026-12-03 16:00
+hard_0093,hard,0,water bottle,red water bottle insulated stainless steel near gym,red,gym,2026-11-22 21:00,water bottle,beige water bottle insulated stainless steel outside gym,beige,gym,2026-11-22 21:59
+hard_0094,hard,1,notebook,"metallic notebook, name on first page, probably near courtyard",,courtyard,2026-11-20 08:00,,"textbook, spiral style, found inside garden",,garden,
+hard_0095,hard,1,id card,"peach id card, magnetic swipe strip, probably near bike parking",peach,bike parking,2026-11-21 22:30,,"orange student id, holder style, found inside parking",orange,parking,2026-11-21 22:06
+hard_0096,hard,0,charger,rose charger fast charging usb-c brick near campus gate,rose,campus gate,2026-11-03 21:45,charger,beige charger fast charging usb-c brick outside campus gate,beige,campus gate,2026-11-04 00:47
+hard_0097,hard,0,,i lost a router's guitar in hostel,,hostel,,,i found a guitar in sastra university,,sastra university,
+hard_0098,hard,1,keys,"blue keys, two metal keys on brass ring, probably near hostel gate",blue,hostel gate,2026-11-22 16:15,key,"dark blue key, with style, found inside dorm",dark blue,dorm,2026-11-24 20:15
+hard_0099,hard,0,water bottle,black water bottle with carrying loop near campus gate,black,campus gate,2026-11-01 20:00,water bottle,black water bottle with carrying loop found at campus gate,black,campus gate,2026-11-01 05:11
+hard_0100,hard,0,,i lost my phones screen protector in canteen,,canteen,2026-11-27 20:15,,i found a phone's case in canteen,,canteen,2026-11-27 23:32
+hard_0101,hard,1,,i lost a drone near hostel,,hostel,,,i found a drone near hostel,,hostel,
+hard_0102,hard,1,jacket,"tan jacket, medium size cotton blend, probably near canteen counter",tan,canteen counter,2026-11-10 15:45,hoodie,"hoode, light style, turned in from food court",,food court,
+hard_0103,hard,0,,i lost my laptop's 8 gb ram in courtyard,,courtyard,2026-11-12 18:00,,i found a laptop's cover in courtyard,,courtyard,2026-11-12 18:37
+hard_0104,hard,1,,i lost a orange stylus's speaker near auditorium lobby,orange,auditorium lobby,2026-11-15 19:30,,i found a orange stylus's speaker near auditorium lobby,orange,auditorium lobby,2026-11-16 06:17
+hard_0105,hard,0,wallet,white wallet contains student transit card near canteen counter,white,canteen,2026-12-08 20:30,wallet,white wallet worn edges and small button at parking gate,white,parking lot,2026-12-28 20:30
+hard_0106,hard,1,,i lost a brown drone's projector near cafeteria tables,brown,cafeteria tables,,,i found a brown drone's projector,brown,,
+hard_0107,hard,0,,i lost my olive water bottle's cap in block a 1st floor,olive,block a 1st floor,2026-11-22 22:15,,i found a olive water bottle's strap in block a 1st floor,olive,block a 1st floor,2026-11-23 00:13
+hard_0108,hard,1,,i lost a router near library entrance,,library entrance,,,i found a router near library entrance,,library entrance,
+hard_0109,hard,0,umbrella,khaki umbrella wooden curved handle near hostel,khaki,hostel,2026-11-27 17:30,umbrella,gold umbrella wooden curved handle outside hostel,gold,hostel,2026-11-27 21:17
+hard_0110,hard,0,phone,dark blue phone pop socket on back near electronics lab,dark blue,electronics lab,2026-11-29 11:15,phone,dark blue phone pop socket on back found at electronics lab,dark blue,electronics lab,2026-11-26 15:36
+hard_0111,hard,1,,i lost a white guitar's tv near cafeteria tables,white,cafeteria tables,2026-11-28 13:45,,i found a white guitar's tv,white,,2026-11-29 04:02
+hard_0112,hard,1,,i lost a tv near central courtyard benches,,central courtyard benches,,,i found a tv near central courtyard benches,,central courtyard benches,
+hard_0113,hard,0,,i lost a capacitor's speaker in quad,,quad,,,i found a speaker in sastra university,,sastra university,
+hard_0114,hard,0,charger,silver charger braided white cable wrapped near library 2nd floor,silver,library 2nd floor,2026-12-07 15:15,charger,brown charger braided white cable wrapped outside library 2nd floor,brown,library 2nd floor,2026-12-07 16:35
+hard_0115,hard,1,,i lost a fan near lab block,,lab block,,,i found a fan near lab block,,lab block,
+hard_0116,hard,1,earbuds,"red earbuds, silicone ear tips, probably near canteen",red,canteen,2026-11-30 18:45,airpods,"maroon airpods, left style, turned in from cafeteria",maroon,,2026-11-30 18:21
+hard_0117,hard,1,water bottle,"silver water bottle, insulated stainless steel, probably near auditorium lobby",silver,auditorium lobby,2026-11-24 17:30,,"metallic flask, clear style, turned in from seminar hall",metallic,seminar hall,2026-11-24 19:00
+hard_0118,hard,0,,i lost my matte black laptops battery in lab,matte black,lab,2026-11-02 20:15,,i found a matte black laptop's sleeve in lab,matte black,lab,2026-11-03 00:14
+hard_0119,hard,0,wallet,red wallet worn edges and small button near cafeteria,red,food court,2026-11-13 16:45,wallet,red wallet contains student transit card at campus gate,red,bus stop,2026-11-30 16:45
+hard_0120,hard,0,phone,brown phone pop socket on back near main gate,brown,main gate,2026-12-10 10:15,phone,brown phone pop socket on back found at main gate,brown,main gate,2026-12-07 19:44
+hard_0121,hard,1,backpack,"rose backpack, waterproof rain cover, probably near reading hall library",,reading hall library,2026-11-10 21:00,rucksack,"rucksack, padded style, spotted at library 2nd floor",,library 2nd floor,2026-11-11 21:00
+hard_0122,hard,0,helmet,orange helmet chin strap quick buckle near bus stop,orange,bus stop,2026-11-22 22:15,helmet,yellow helmet chin strap quick buckle outside bus stop,yellow,bus stop,2026-11-23 00:18
+hard_0123,hard,0,helmet,metallic helmet scratch on left side shell near lecture hall block a,metallic,lecture hall block a,2026-11-05 12:00,helmet,metallic helmet scratch on left side shell found at lecture hall block a,metallic,lecture hall block a,2026-11-05 02:42
+hard_0124,hard,0,laptop,orange laptop inside padded sleeve near library entrance,orange,library,2026-12-01 12:30,laptop,orange laptop 14 inch metal body at lab block,orange,electronics lab,2026-12-09 12:30
+hard_0125,hard,0,water bottle,white water bottle metal screw lid near library 2nd floor,white,library 2nd floor,2026-12-08 12:45,umbrella,white umbrella wooden curved handle outside library 2nd floor,white,library 2nd floor,2026-12-08 15:19
+hard_0126,hard,0,umbrella,dark green umbrella push button auto open near main gate security,dark green,main gate security,2026-11-20 16:30,umbrella,gold umbrella push button auto open outside main gate security,gold,main gate security,2026-11-20 19:50
+hard_0127,hard,0,,i lost a stylus's guitar in lab,,lab,,,i found a guitar in science block,,science block,
+hard_0128,hard,1,,i lost a cream drone's drone near audi,cream,audi,,,i found a cream drone's drone near audi,cream,audi,
+hard_0129,hard,0,earbuds,silver earbuds small scratch on lid near block a,silver,block a,2026-11-14 22:45,earbuds,brown earbuds small scratch on lid outside block a,brown,block a,2026-11-15 02:32
+hard_0130,hard,1,,i lost a gray projector's fan near library steps,gray,library steps,2026-11-06 19:00,,i found a gray projector's fan near library steps,gray,library steps,2026-11-07 14:05
+hard_0131,hard,1,,"crimson glasses, anti-glare lens, probably near reading hall library",crimson,reading hall library,2026-11-20 14:45,sunglasses,"red snglasses, nose style, found outside reading hall library",red,reading hall library,2026-11-21 14:45
+hard_0132,hard,0,charger,rose charger compact 65w dual port near electronics lab,rose,electronics lab,2026-11-29 08:00,charger,crimson charger compact 65w dual port outside electronics lab,crimson,electronics lab,2026-11-29 10:00
+hard_0133,hard,0,lunchbox,dark green lunchbox stainless steel clip lid near hostel lobby,dark green,hostel gate,2026-11-30 09:15,lunchbox,dark green lunchbox insulated zip lunch bag at lab,dark green,lab,2026-12-18 09:15
+hard_0134,hard,0,water bottle,orange water bottle metal screw lid near auditorium,orange,auditorium,2026-11-05 16:15,water bottle,orange water bottle insulated stainless steel at cafeteria tables,orange,cafeteria tables,2026-11-21 16:15
+hard_0135,hard,1,,i lost a capacitor near audi,,audi,2026-11-22 17:45,,i found a capacitor near audi,,audi,2026-11-23 04:03
+hard_0136,hard,0,,i lost a stylus's capacitor in food court,,food court,,,i found a capacitor in science block,,science block,
+hard_0137,hard,0,jacket,gold jacket medium size cotton blend near bus stop,gold,bus stop,2026-11-05 20:15,jacket,gold jacket medium size cotton blend found at bus stop,gold,bus stop,2026-11-03 05:52
+hard_0138,hard,0,,i lost my dark blue phone's case in block a,dark blue,block a,2026-11-30 18:45,,i found a dark blue phone's screen protector in block a,dark blue,block a,2026-11-30 20:35
+hard_0139,hard,0,notebook,dark notebook spiral bound ruled pages near quad,dark,quad,2026-11-27 18:00,laptop,dark laptop inside padded sleeve outside quad,dark,quad,2026-11-27 18:56
+hard_0140,hard,0,charger,grey charger compact 65w dual port near electronics lab,grey,lab block,2026-12-10 15:45,charger,grey charger compact 65w dual port at central courtyard benches,grey,quad,2026-12-25 15:45
+hard_0141,hard,0,,i lost a capacitor's stylus in quad,,quad,,,i found a stylus in north campus block,,north campus block,
+hard_0142,hard,0,charger,dark blue charger braided white cable wrapped near parking lot,dark blue,parking lot,2026-11-07 18:30,charger,dark blue charger braided white cable wrapped at hostel lobby,dark blue,hostel gate,2026-11-16 18:30
+hard_0143,hard,0,id card,rose id card clear plastic holder near library,rose,library,2026-12-05 17:00,id card,gray id card clear plastic holder outside library,gray,library,2026-12-05 17:32
+hard_0144,hard,1,,"sky blue watch, fitness tracker style, probably near block a corridor",sky blue,block a corridor,2026-11-30 09:15,smartwatch,"smartwath, silicone style, found outside block a",,block a,2026-11-30 15:15
+hard_0145,hard,1,wallet,"navy wallet, zippered coin slot, probably near gym",navy,gym,2026-11-06 18:30,cardholder,"navy cardholder, fabric style, found outside gym entrance",navy,gym entrance,2026-11-07 00:30
+hard_0146,hard,0,backpack,silver backpack two side mesh pockets near gym,silver,gym,2026-11-25 20:15,backpack,dark blue backpack two side mesh pockets outside gym,dark blue,gym,2026-11-25 23:49
+hard_0147,hard,0,phone,pink phone silicone protective case near bike parking,pink,parking gate,2026-12-11 18:15,phone,pink phone cracked corner on screen protector at audi,pink,auditorium lobby,2026-12-21 18:15
+hard_0148,hard,0,glasses,dark blue glasses nose pad slightly bent near canteen,dark blue,canteen,2026-12-01 13:00,glasses,dark blue glasses nose pad slightly bent found at canteen,dark blue,canteen,2026-11-30 02:36
+hard_0149,hard,0,id card,metallic id card laminated card on blue lanyard near dorm,metallic,dorm,2026-11-06 09:00,id card,metallic id card laminated card on blue lanyard found at dorm,metallic,dorm,2026-11-05 20:11
+hard_0150,hard,0,,i lost my phones cable in quad,,quad,2026-12-05 09:30,,i found a phone's battery in quad,,quad,2026-12-05 10:15
+hard_0151,hard,0,laptop,metallic laptop inside padded sleeve near electronics lab,metallic,lab,2026-11-25 18:30,laptop,metallic laptop stickers on top lid at dorm,metallic,dorm,2026-12-15 18:30
+hard_0152,hard,1,id card,"matte black id card, laminated card on blue lanyard, probably near gym",matte black,gym,2026-11-24 22:45,badge,"badge, campus style, picked up near gym",,,2026-11-27 02:45
+hard_0153,hard,0,id card,tan id card clear plastic holder near canteen,tan,canteen,2026-11-02 09:00,id card,tan id card clear plastic holder found at canteen,tan,canteen,2026-10-30 10:30
+hard_0154,hard,0,,i lost a fan's tripod in canteen counter,,canteen counter,,,i found a tripod in science block,,science block,
+hard_0155,hard,1,,i lost my matte black laptop's 8 gb ram in parking,matte black,parking,2026-12-11 12:00,,found matte black 8 gb ram for laptop at parking,matte black,parking,2026-12-11 15:58
+hard_0156,hard,0,lunchbox,orange lunchbox insulated zip lunch bag near lab block,orange,lab block,2026-12-11 09:00,lunchbox,tan lunchbox insulated zip lunch bag outside lab block,tan,lab block,2026-12-11 10:20
+hard_0157,hard,1,jacket,"gray jacket, drawstring missing on hood, probably near parking gate",,parking gate,2026-12-11 13:15,hoodie,"metallic hoodie, light style, found outside parking lot",metallic,parking lot,2026-12-11 14:45
+hard_0158,hard,0,jacket,beige jacket front kangaroo pocket near courtyard,beige,courtyard,2026-12-06 12:45,jacket,beige jacket front kangaroo pocket found at courtyard,beige,courtyard,2026-12-06 02:15
+hard_0159,hard,0,,i lost my rose laptop's 8 gb ram in parking gate,rose,parking gate,2026-11-11 12:15,,i found a rose laptop's cover in parking gate,rose,parking gate,2026-11-11 14:27
+hard_0160,hard,0,calculator,dark green calculator casio style model near parking lot,dark green,parking lot,2026-11-08 14:30,calculator,sky blue calculator casio style model outside parking lot,sky blue,parking lot,2026-11-08 16:40
+hard_0161,hard,1,,i lost a olive guitar's speaker,olive,,,,i found a olive guitar's speaker,olive,,
+hard_0162,hard,1,,"beige watch, fitness tracker style, probably near garden",,garden,2026-11-02 13:45,smartwatch,"smartwatch, leather style, picked up near courtyard",,courtyard,2026-11-03 13:45
+hard_0163,hard,0,keys,sky blue keys room key and bike lock key near quad,sky blue,quad,2026-11-12 09:15,keys,sky blue keys room key and bike lock key at main gate security,sky blue,bus stop,2026-11-28 09:15
+hard_0164,hard,0,,i lost my watchs strap in auditorium lobby,,auditorium lobby,2026-12-08 18:30,,i found a watch's charger in auditorium lobby,,auditorium lobby,2026-12-08 21:57
+hard_0165,hard,0,glasses,dark glasses thin metal frame near lecture hall block a,dark,lecture hall block a,2026-12-08 13:00,glasses,dark glasses anti-glare lens at lab block,dark,computer lab,2026-12-25 13:00
+hard_0166,hard,0,,i lost my grey laptops battery in bus stop,grey,bus stop,2026-11-06 17:45,,i found a grey laptop's sleeve in bus stop,grey,bus stop,2026-11-06 19:10
+hard_0167,hard,1,phone,"khaki phone, pop socket on back, probably near cafeteria",khaki,cafeteria,2026-12-06 16:45,mobile,"tan mobile, dual style, found outside cafeteria",tan,,2026-12-06 18:15
+hard_0168,hard,1,,"dark blue keys, two metal keys on brass ring, probably near gym entrance",dark blue,gym entrance,2026-11-18 21:00,,"key, three style, turned in from gym locker area",,gym locker area,2026-11-18 20:36
+hard_0169,hard,1,,"silver laptop, stickers on top lid, probably near bike parking",silver,bike parking,2026-12-03 22:45,macbook,"macbook, with style, spotted at bike parking",,bike parking,2026-12-06 02:45
+hard_0170,hard,1,,"gold notebook, name on first page, probably near computer lab",,computer lab,2026-12-02 13:30,,"gold textbook, physics style, picked up near computer lab",gold,computer lab,2026-12-05 21:30
+hard_0171,hard,1,charger,"black charger, labelled with initials, probably near sports complex",black,sports complex,2026-11-21 13:45,adapter,"matte black adapter, compact style, picked up near gym entrance",matte black,gym entrance,
+hard_0172,hard,1,,"grey jacket, zip-up fleece lining, probably near parking lot",grey,parking lot,2026-11-11 17:00,,"hoodie, medium style, spotted at parking",,,
+hard_0173,hard,0,,i lost a tv's stylus in block a,,block a,,,i found a stylus in north campus block,,north campus block,
+hard_0174,hard,1,,i lost a tv,,,,,i found a tv,,,
+hard_0175,hard,1,,"navy lunchbox, microwave safe rectangular box, probably near courtyard",navy,courtyard,2026-11-23 13:45,box,"dark blue box, insulated style, picked up near central courtyard benches",dark blue,central courtyard benches,2026-11-26 21:45
+hard_0176,hard,0,id card,orange id card magnetic swipe strip near main gate security,orange,main gate security,2026-11-09 20:30,wallet,orange wallet slim magnetic snap outside main gate security,orange,main gate security,2026-11-09 22:36
+hard_0177,hard,1,watch,"maroon watch, digital display minor scratch, probably near hostel lobby",maroon,hostel lobby,2026-11-23 09:15,,"smartwatch, leather style, found outside hostel gate",,hostel gate,2026-11-23 10:45
+hard_0178,hard,0,,i lost my pink earbudss cable in quad,pink,quad,2026-11-25 11:30,,i found a pink earbuds's case in quad,pink,quad,2026-11-25 13:04
+hard_0179,hard,0,phone,silver phone pop socket on back near cafeteria,silver,cafeteria,2026-11-29 10:45,charger,silver charger braided white cable wrapped outside cafeteria,silver,cafeteria,2026-11-29 13:22
+hard_0180,hard,0,notebook,dark green notebook lab manual with folded cover near sports complex,dark green,gym entrance,2026-11-25 21:15,notebook,dark green notebook physics formulas written inside at library entrance,dark green,library entrance,2026-12-05 21:15
+hard_0181,hard,1,wallet,"grey wallet, worn edges and small button, probably near reading hall library",,reading hall library,2026-11-16 14:15,,"grey puse, slim style, found inside library",grey,library,2026-11-16 13:51
+hard_0182,hard,0,water bottle,brown water bottle with campus sticker on side near hostel,brown,hostel lobby,2026-11-21 13:15,water bottle,brown water bottle insulated stainless steel at campus gate,brown,campus gate,2026-12-07 13:15
+hard_0183,hard,0,,i lost my dark earbudss case in main gate,dark,main gate,2026-12-09 17:45,,i found a dark earbuds's cable in main gate,dark,main gate,2026-12-09 21:16
+hard_0184,hard,0,jacket,dark green jacket denim collar button style near library steps,dark green,library steps,2026-12-09 11:30,backpack,dark green backpack two side mesh pockets outside library steps,dark green,library steps,2026-12-09 13:33
+hard_0185,hard,1,water bottle,"yellow water bottle, 750ml gym style, probably near gym",yellow,gym,2026-12-04 16:15,,"bottle, clear style, picked up near gym locker area",,gym locker area,2026-12-04 17:45
+hard_0186,hard,0,earbuds,sky blue earbuds small scratch on lid near bike parking,sky blue,bike parking,2026-12-05 09:00,earbuds,peach earbuds small scratch on lid outside bike parking,peach,bike parking,2026-12-05 12:18
+hard_0187,hard,1,glasses,"black glasses, anti-glare lens, probably near lecture hall block a",black,lecture hall block a,2026-11-28 09:30,,"charcoal spectacles, lightweight style, spotted at lecture hall block a",charcoal,lecture hall block a,2026-11-29 09:30
+hard_0188,hard,1,,"rose phone, with sticker inside clear case, probably near main gate",rose,main gate,2026-11-24 19:00,,"mbile, silicone style, spotted at main gate",,,
+hard_0189,hard,0,,i lost my black earbuds's case in hostel lobby,black,hostel lobby,2026-11-11 10:45,,i found a black earbuds's cable in hostel lobby,black,hostel lobby,2026-11-11 11:59
+hard_0190,hard,0,,i lost a stylus's speaker in block a 1st floor,,block a 1st floor,,,i found a speaker in science block,,science block,
+hard_0191,hard,0,wallet,orange wallet fabric velcro pouch inside near block a,orange,block a,2026-11-05 10:15,glasses,orange glasses anti-glare lens outside block a,orange,block a,2026-11-05 12:13
+hard_0192,hard,1,,"dark blue phone, with sticker inside clear case, probably near main gate",dark blue,main gate,2026-12-02 13:45,smartphone,"sky blue sartphone, pop style, found inside bus stop",sky blue,bus stop,2026-12-04 17:45
+hard_0193,hard,0,,i lost a guitar's capacitor in library entrance,,library entrance,,,i found a capacitor in city bus stand,,city bus stand,
+hard_0194,hard,1,,i lost my gold earbuds's case in audi,gold,audi,2026-11-28 19:15,,found gold case for earbuds at audi,gold,audi,2026-11-28 22:53
+hard_0195,hard,0,,i lost my peach phones case in bike parking,peach,bike parking,2026-11-11 08:15,,i found a peach phone's screen protector in bike parking,peach,bike parking,2026-11-11 11:38
+hard_0196,hard,0,lunchbox,beige lunchbox plastic snap lock lid near bike parking,beige,bike parking,2026-11-19 16:30,lunchbox,beige lunchbox two compartment container at hostel,beige,hostel lobby,2026-12-02 16:30
+hard_0197,hard,1,id card,"tan id card, barcode sticker on back, probably near courtyard",tan,courtyard,2026-11-10 18:00,badge,"tan badge, holder style, turned in from quad",tan,quad,2026-11-11 00:00
+hard_0198,hard,0,usb drive,tan usb drive dual usb-c and usb-a connector near lecture hall block a,tan,lecture hall block a,2026-12-05 18:45,usb drive,red usb drive dual usb-c and usb-a connector outside lecture hall block a,red,lecture hall block a,2026-12-05 22:42
+hard_0199,hard,1,,i lost my charcoal water bottle's cap in lab block,charcoal,lab block,2026-11-24 12:15,,found charcoal cap for water bottle at lab block,charcoal,lab block,2026-11-25 02:45
+hard_0200,hard,0,water bottle,black water bottle 750ml gym style near block a corridor,black,block a corridor,2026-12-09 22:45,lunchbox,black lunchbox insulated zip lunch bag outside block a corridor,black,block a corridor,2026-12-10 01:01
+hard_0201,hard,0,watch,yellow watch leather strap buckle clasp near electronics lab,yellow,electronics lab,2026-11-18 10:15,watch,metallic watch leather strap buckle clasp outside electronics lab,metallic,electronics lab,2026-11-18 10:56
+hard_0202,hard,1,,"gray usb drive, scratched silver casing, probably near sports complex",gray,sports complex,2026-11-17 18:30,flash drive,"gray flas drive, attached style, turned in from gym",gray,,2026-11-18 00:30
+hard_0203,hard,1,watch,"off-white watch, fitness tracker style, probably near library 2nd floor",off-white,library 2nd floor,2026-11-30 13:30,smartwatch,"off-white smatwatch, magnetic style, found outside library",off-white,library,2026-12-01 13:30
+hard_0204,hard,1,charger,"maroon charger, braided white cable wrapped, probably near gym entrance",maroon,gym entrance,2026-12-06 14:45,adapter,"adaptr, labelled style, turned in from gym locker area",,gym locker area,2026-12-09 22:45
+hard_0205,hard,0,,i lost a fan's projector in audi,,audi,,,i found a projector in railway station,,railway station,
+hard_0206,hard,1,lunchbox,"metallic lunchbox, stainless steel clip lid, probably near gym locker area",metallic,gym locker area,2026-12-04 13:30,box,"box, rubber style, found inside gym entrance",,gym entrance,2026-12-07 21:30
+hard_0207,hard,1,,i lost my maroon phone's battery in gym,maroon,gym,2026-12-05 18:15,,found maroon battery for phone at gym,maroon,gym,2026-12-05 20:19
+hard_0208,hard,1,phone,"rose phone, with sticker inside clear case, probably near garden",rose,garden,2026-11-02 18:00,smartphone,"pink smartphone, pop style, found outside central courtyard benches",pink,central courtyard benches,2026-11-04 22:00
+hard_0209,hard,0,lunchbox,olive lunchbox rubber gasket inside near library,olive,library,2026-12-10 10:15,lunchbox,gold lunchbox rubber gasket inside outside library,gold,library,2026-12-10 13:41
+hard_0210,hard,0,laptop,brown laptop 14 inch metal body near library 2nd floor,brown,library steps,2026-11-11 16:30,laptop,brown laptop usb dongle plugged in at lab corridor,brown,lab block,2026-11-28 16:30
+hard_0211,hard,1,,i lost a fan,,,,,i found a fan,,,
+hard_0212,hard,1,earbuds,"charcoal earbuds, carabiner clip on case, probably near cafeteria",charcoal,cafeteria,2026-11-27 09:00,headphones,"dark headphones, wireless style, turned in from cafeteria",dark,,2026-11-29 13:00
+hard_0213,hard,0,id card,metallic id card campus access smart card near block a,metallic,block a corridor,2026-12-10 13:00,id card,metallic id card magnetic swipe strip at gym locker area,metallic,sports complex,2026-12-19 13:00
+hard_0214,hard,0,earbuds,metallic earbuds wireless charging case near library 2nd floor,metallic,library 2nd floor,2026-12-08 14:45,usb drive,metallic usb drive scratched silver casing outside library 2nd floor,metallic,library 2nd floor,2026-12-08 15:32
+hard_0215,hard,0,notebook,metallic notebook name on first page near gym locker area,metallic,gym locker area,2026-11-15 10:15,notebook,dark blue notebook name on first page outside gym locker area,dark blue,gym locker area,2026-11-15 11:20
+hard_0216,hard,1,,i lost a stylus near seminar hall,,seminar hall,,,i found a stylus,,,
+hard_0217,hard,0,keys,tan keys three keys and locker fob near computer lab,tan,electronics lab,2026-11-05 12:15,keys,tan keys three keys and locker fob at auditorium,tan,auditorium lobby,2026-11-25 12:15
+hard_0218,hard,0,watch,beige watch silicone sport strap near seminar hall,beige,seminar hall,2026-12-09 19:45,keys,beige keys with mini flashlight tag outside seminar hall,beige,seminar hall,2026-12-09 21:00
+hard_0219,hard,1,notebook,"rose notebook, lab manual with folded cover, probably near garden",,garden,2026-12-09 22:15,book,"rose book, sticky style, found outside courtyard",rose,courtyard,
+hard_0220,hard,1,glasses,"olive glasses, nose pad slightly bent, probably near bike parking",olive,bike parking,2026-11-20 13:15,spectacles,"dark green spectacles, thin style, spotted at parking lot",dark green,parking lot,2026-11-21 13:15
+hard_0221,hard,1,keys,"yellow keys, two metal keys on brass ring, probably near canteen",yellow,canteen,2026-12-02 13:30,key,"yellow key, silver style, found outside cafeteria tables",yellow,cafeteria tables,2026-12-02 19:30
+hard_0222,hard,0,calculator,tan calculator graphing buttons worn near lab block,tan,lab,2026-11-26 22:45,calculator,tan calculator slide-on protective cover at garden,tan,central courtyard benches,2026-12-15 22:45
+hard_0223,hard,0,usb drive,blue usb drive metal swivel 64gb drive near cafeteria,blue,cafeteria,2026-11-24 17:45,usb drive,blue usb drive metal swivel 64gb drive found at cafeteria,blue,cafeteria,2026-11-22 14:23
+hard_0224,hard,1,charger,"cream charger, braided white cable wrapped, probably near auditorium lobby",cream,auditorium lobby,2026-11-07 13:00,adapter,"cream adapter, fast style, turned in from auditorium lobby",cream,auditorium lobby,2026-11-07 12:36
+hard_0225,hard,0,jacket,yellow jacket front kangaroo pocket near lab corridor,yellow,lab corridor,2026-11-17 08:00,jacket,yellow jacket front kangaroo pocket found at lab corridor,yellow,lab corridor,2026-11-15 16:58
+hard_0226,hard,0,keys,pink keys silver keyring with tag near auditorium,pink,auditorium,2026-12-10 21:30,watch,pink watch magnetic loop band outside auditorium,pink,auditorium,2026-12-10 22:56
+hard_0227,hard,1,backpack,"yellow backpack, canvas straps with pin badge, probably near courtyard",yellow,courtyard,2026-11-07 18:00,,"yellow rucksack, padded style, picked up near garden",yellow,garden,2026-11-09 22:00
+hard_0228,hard,1,backpack,"khaki backpack, two side mesh pockets, probably near bus stop",khaki,bus stop,2026-12-07 10:30,bag,"bag, reflective style, found outside main gate",,,2026-12-10 18:30
+hard_0229,hard,1,notebook,"dark blue notebook, name on first page, probably near campus gate",dark blue,campus gate,2026-11-20 18:00,book,"sky blue book, spiral style, spotted at campus gate",sky blue,campus gate,2026-11-21 18:00
+hard_0230,hard,1,backpack,"pink backpack, waterproof rain cover, probably near quad",pink,quad,2026-12-06 17:15,satchel,"rose satchel, padded style, spotted at courtyard",rose,,2026-12-08 21:15
+hard_0231,hard,0,,i lost a tv's guitar in main gate security,,main gate security,,,i found a guitar in north campus block,,north campus block,
+hard_0232,hard,1,,i lost my black watch's strap in quad,black,quad,2026-11-18 17:45,,found black strap for watch at quad,black,quad,2026-11-19 13:04
+hard_0233,hard,1,,"yellow earbuds, left bud has slight scuff, probably near parking gate",yellow,parking gate,2026-11-24 21:15,headphones,"headphones, wireless style, found outside bike parking",,bike parking,
+hard_0234,hard,1,id card,"gold id card, clear plastic holder, probably near hostel gate",gold,hostel gate,2026-12-04 18:30,student id,"studentid, magnetic style, found outside hostel lobby",,hostel lobby,2026-12-05 18:30
+hard_0235,hard,1,,i lost a router's tv near auditorium lobby,,auditorium lobby,,,i found a router's tv,,,
+hard_0236,hard,0,watch,brown watch round metal dial near lab block,brown,lab corridor,2026-11-26 21:45,watch,brown watch fitness tracker style at gym,brown,gym entrance,2026-12-14 21:45
+hard_0237,hard,1,wallet,"olive wallet, slim magnetic snap, probably near canteen",olive,canteen,2026-11-03 15:45,purse,"olive purse, zippered style, spotted at food court",olive,food court,2026-11-04 15:45
+hard_0238,hard,0,glasses,crimson glasses anti-glare lens near audi,crimson,audi,2026-11-30 08:45,glasses,crimson glasses anti-glare lens at dorm,crimson,dorm,2026-12-17 08:45
+hard_0239,hard,0,watch,khaki watch silicone sport strap near library 2nd floor,khaki,library 2nd floor,2026-12-02 14:45,keys,khaki keys silver keyring with tag outside library 2nd floor,khaki,library 2nd floor,2026-12-02 16:57
+hard_0240,hard,1,lunchbox,"metallic lunchbox, plastic snap lock lid, probably near campus gate",metallic,campus gate,2026-11-12 11:30,box,"gray box, two style, turned in from bus stop",gray,bus stop,2026-11-15 19:30
+hard_0241,hard,1,glasses,"khaki glasses, nose pad slightly bent, probably near parking",,parking,2026-12-04 20:45,,"brown sunglasses, lightweight style, found inside parking gate",brown,parking gate,2026-12-07 00:45
+hard_0242,hard,0,helmet,pink helmet chin strap quick buckle near hostel,pink,dorm,2026-11-04 15:30,helmet,pink helmet matte visor half face at gym locker area,pink,gym entrance,2026-11-17 15:30
+hard_0243,hard,1,,"peach phone, silicone protective case, probably near bus stop",peach,bus stop,2026-12-09 08:30,smartphone,"orange smartphne, tempered style, turned in from main gate security",orange,main gate security,2026-12-10 08:30
+hard_0244,hard,0,lunchbox,metallic lunchbox insulated zip lunch bag near block a corridor,metallic,lecture hall block a,2026-11-02 10:30,lunchbox,metallic lunchbox plastic snap lock lid at bus stop,metallic,campus gate,2026-11-10 10:30
+hard_0245,hard,0,wallet,grey wallet worn edges and small button near reading hall library,grey,reading hall library,2026-11-23 09:45,wallet,pink wallet worn edges and small button outside reading hall library,pink,reading hall library,2026-11-23 10:49
+hard_0246,hard,0,phone,green phone pop socket on back near computer lab,green,lab,2026-11-08 11:00,phone,green phone with sticker inside clear case at library,green,library entrance,2026-11-22 11:00
+hard_0247,hard,1,,i lost my water bottle's cap in computer lab,,computer lab,2026-12-08 18:00,,found cap for water bottle at computer lab,,computer lab,2026-12-09 14:28
+hard_0248,hard,1,phone,"dark blue phone, tempered glass guard, probably near cafeteria",,cafeteria,2026-11-01 10:00,,"mobile, with style, turned in from food court",,food court,
+hard_0249,hard,1,keys,"beige keys, rubber anime keychain attached, probably near campus gate",beige,campus gate,2026-11-01 16:15,keychain,"white keychain, with style, found outside campus gate",white,campus gate,2026-11-02 16:15
+hard_0250,hard,0,,i lost a capacitor's router in bus stop,,bus stop,,,i found a router in sastra university,,sastra university,
+hard_0251,hard,0,,i lost a drone's projector in electronics lab,,electronics lab,,,i found a projector in north campus block,,north campus block,
+hard_0252,hard,1,,i lost a tan drone's router near library entrance,tan,library entrance,,,i found a tan drone's router near library entrance,tan,library entrance,
+hard_0253,hard,1,,i lost my blue phone's screen protector in library steps,blue,library steps,2026-11-29 11:15,,found blue screen protector for phone at library steps,blue,library steps,2026-11-29 22:09
+hard_0254,hard,1,,i lost a drone's router,,,2026-11-10 09:30,,i found a drone's router,,,2026-11-10 11:10
+hard_0255,hard,0,id card,rose id card holder with metal clip near library,rose,library,2026-11-23 22:45,id card,rose id card holder with metal clip found at library,rose,library,2026-11-22 04:56
+hard_0256,hard,1,charger,"metallic charger, braided white cable wrapped, probably near bus stop",,bus stop,2026-11-15 19:00,charging brick,"metallic charging brick, tiny style, turned in from campus gate",metallic,campus gate,2026-11-16 19:00
+hard_0257,hard,1,,i lost my phone screen protector in courtyard,,courtyard,2026-11-26 08:45,,found screen protector for phone at courtyard,,courtyard,2026-11-26 20:15
+hard_0258,hard,0,,i lost my red phone's screen protector in main gate,red,main gate,2026-12-07 16:45,,i found a red phone's case in main gate,red,main gate,2026-12-07 20:27
+hard_0259,hard,0,jacket,sky blue jacket front kangaroo pocket near lab block,sky blue,lab block,2026-12-01 15:45,jacket,sky blue jacket front kangaroo pocket found at lab block,sky blue,lab block,2026-11-30 06:45
+hard_0260,hard,1,,i lost my yellow water bottle's cap in gym entrance,yellow,gym entrance,2026-11-17 13:45,,found yellow cap for water bottle at gym entrance,yellow,gym entrance,2026-11-18 10:58
+hard_0261,hard,1,,"gold lunchbox, insulated zip lunch bag, probably near library steps",gold,library steps,2026-11-07 08:45,tiffin,"yellow tiffin, plastic style, turned in from reading hall library",yellow,reading hall library,2026-11-10 16:45
+hard_0262,hard,0,helmet,matte black helmet removable inner pad near gym locker area,matte black,gym locker area,2026-11-28 16:45,helmet,matte black helmet removable inner pad found at gym locker area,matte black,gym locker area,2026-11-26 16:18
+hard_0263,hard,1,laptop,"peach laptop, inside padded sleeve, probably near garden",peach,garden,2026-11-27 16:00,macbook,"macbook, stickers style, found outside courtyard",,courtyard,2026-11-28 16:00
+hard_0264,hard,1,,"green phone, cracked corner on screen protector, probably near bike parking",,bike parking,2026-11-21 11:30,mobile,"olive mobile, silicone style, turned in from parking gate",olive,parking gate,2026-11-24 19:30
+hard_0265,hard,1,lunchbox,"sky blue lunchbox, stainless steel clip lid, probably near cafeteria tables",sky blue,cafeteria tables,2026-11-13 15:30,,"dark blue box, two style, found inside cafeteria tables",dark blue,cafeteria tables,2026-11-13 17:00
+hard_0266,hard,0,,i lost a router's router in library 2nd floor,,library 2nd floor,,,i found a router in city bus stand,,city bus stand,
+hard_0267,hard,0,keys,olive keys silver keyring with tag near gym entrance,olive,sports complex,2026-12-10 11:15,keys,olive keys room key and bike lock key at electronics lab,olive,electronics lab,2026-12-24 11:15
+hard_0268,hard,1,id card,"orange id card, barcode sticker on back, probably near lab",orange,lab,2026-11-13 15:15,,"badge, campus style, found outside computer lab",,computer lab,2026-11-13 16:45
+hard_0269,hard,0,charger,pink charger tiny scratch near prongs near food court,pink,food court,2026-11-20 15:00,charger,dark blue charger tiny scratch near prongs outside food court,dark blue,food court,2026-11-20 17:49
+hard_0270,hard,1,,i lost a guitar near library steps,,library steps,2026-11-16 16:00,,i found a guitar,,,2026-11-16 19:23
+hard_0271,hard,0,calculator,gray calculator name scratched on back near block a corridor,gray,block a corridor,2026-11-25 08:45,calculator,gray calculator graphing buttons worn at lab,gray,electronics lab,2026-12-11 08:45
+hard_0272,hard,1,,i lost a dark blue drone's projector near cafeteria,dark blue,cafeteria,2026-11-24 10:00,,i found a dark blue drone's projector near cafeteria,dark blue,cafeteria,2026-11-25 09:20
+hard_0273,hard,0,phone,cream phone tempered glass guard near gym locker area,cream,gym locker area,2026-12-10 21:00,phone,yellow phone tempered glass guard outside gym locker area,yellow,gym locker area,2026-12-10 22:06
+hard_0274,hard,1,,i lost my gold phone battery in courtyard,gold,courtyard,2026-11-16 20:15,,found gold battery for phone at courtyard,gold,courtyard,2026-11-17 19:29
+hard_0275,hard,0,earbuds,olive earbuds bluetooth neckband style near dorm,olive,dorm,2026-12-02 22:30,usb drive,olive usb drive tiny capless usb stick outside dorm,olive,dorm,2026-12-02 23:34
+hard_0276,hard,0,wallet,tan wallet bifold leather zip pocket near hostel,tan,hostel,2026-11-29 17:45,wallet,tan wallet bifold leather zip pocket found at hostel,tan,hostel,2026-11-28 13:57
+hard_0277,hard,0,keys,dark blue keys with mini flashlight tag near lab corridor,dark blue,lab corridor,2026-11-14 17:00,keys,dark blue keys with mini flashlight tag found at lab corridor,dark blue,lab corridor,2026-11-11 19:06
+hard_0278,hard,1,notebook,"gold notebook, spiral bound ruled pages, probably near central courtyard benches",gold,central courtyard benches,2026-11-28 14:15,,"tetbook, hardcover style, found outside courtyard",,courtyard,2026-12-01 22:15
+hard_0279,hard,0,,i lost my silver water bottles cap in lab,silver,lab,2026-12-05 13:30,,i found a silver water bottle's strap in lab,silver,lab,2026-12-05 17:12
+hard_0280,hard,1,backpack,"white backpack, canvas straps with pin badge, probably near bike parking",white,bike parking,2026-12-02 16:45,satchel,"satchel, broken style, turned in from parking gate",,parking gate,
+hard_0281,hard,1,,i lost a guitar near block a 1st floor,,block a 1st floor,,,i found a guitar near block a 1st floor,,block a 1st floor,
+hard_0282,hard,0,,i lost my maroon laptops sleeve in canteen counter,maroon,canteen counter,2026-11-29 19:45,,i found a maroon laptop's battery in canteen counter,maroon,canteen counter,2026-11-29 21:16
+hard_0283,hard,0,glasses,olive glasses anti-glare lens near food court,olive,food court,2026-11-15 13:00,wallet,olive wallet zippered coin slot outside food court,olive,food court,2026-11-15 14:08
+hard_0284,hard,0,wallet,rose wallet bifold leather zip pocket near canteen counter,rose,food court,2026-12-11 12:45,wallet,rose wallet fabric velcro pouch inside at hostel gate,rose,hostel lobby,2026-12-19 12:45
+hard_0285,hard,0,usb drive,cream usb drive dual usb-c and usb-a connector near bus stop,cream,bus stop,2026-12-04 20:45,usb drive,cream usb drive dual usb-c and usb-a connector found at bus stop,cream,bus stop,2026-12-03 14:07
+hard_0286,hard,0,id card,tan id card laminated card on blue lanyard near parking lot,tan,parking,2026-11-02 08:45,id card,tan id card clear plastic holder at food court,tan,cafeteria tables,2026-11-19 08:45
+hard_0287,hard,1,wallet,"peach wallet, bifold leather zip pocket, probably near dorm",peach,dorm,2026-11-11 08:15,purse,"peach pure, slim style, found outside hostel gate",peach,hostel gate,2026-11-12 08:15
+hard_0288,hard,0,,i lost my crimson laptop's sleeve in library steps,crimson,library steps,2026-11-15 18:00,,i found a crimson laptop's battery in library steps,crimson,library steps,2026-11-15 19:21
+hard_0289,hard,1,,i lost my cream watch's strap in parking,cream,parking,2026-12-08 22:00,,found cream strap for watch at parking,cream,parking,2026-12-09 06:10
+hard_0290,hard,1,,i lost my water bottles cap in block a 1st floor,,block a 1st floor,2026-11-04 08:30,,found cap for water bottle at block a 1st floor,,block a 1st floor,2026-11-04 16:58
+hard_0291,hard,1,jacket,"navy jacket, drawstring missing on hood, probably near computer lab",navy,computer lab,2026-12-02 10:30,,"navy hoodie, medium style, turned in from lab",navy,lab,
+hard_0292,hard,1,,i lost a fan's capacitor,,,,,i found a fan's capacitor,,,
+hard_0293,hard,1,jacket,"beige jacket, medium size cotton blend, probably near quad",beige,quad,2026-11-25 14:00,hoodie,"white hoodie, drawstring style, found outside quad",white,quad,2026-11-27 18:00
+hard_0294,hard,1,,i lost a stylus's speaker near library 2nd floor,,library 2nd floor,,,i found a stylus's speaker near library 2nd floor,,library 2nd floor,
+hard_0295,hard,0,,i lost my dark blue earbudss case in audi,dark blue,audi,2026-12-01 13:30,,i found a dark blue earbuds's cable in audi,dark blue,audi,2026-12-01 14:23
+hard_0296,hard,1,,i lost my red watch's strap in reading hall library,red,reading hall library,2026-12-03 20:30,,found red strap for watch at reading hall library,red,reading hall library,2026-12-03 22:07
+hard_0297,hard,0,,i lost a stylus's speaker in central courtyard benches,,central courtyard benches,,,i found a speaker in north campus block,,north campus block,
+hard_0298,hard,0,,i lost my laptop's sleeve in parking gate,,parking gate,2026-11-06 21:15,,i found a laptop's battery in parking gate,,parking gate,2026-11-07 01:06
+hard_0299,hard,0,glasses,maroon glasses inside hard clamshell case near lecture hall block a,maroon,lecture hall block a,2026-12-07 08:00,glasses,cream glasses inside hard clamshell case outside lecture hall block a,cream,lecture hall block a,2026-12-07 10:38
+hard_0300,hard,0,keys,brown keys silver keyring with tag near canteen,brown,canteen,2026-11-28 10:45,keys,brown keys silver keyring with tag found at canteen,brown,canteen,2026-11-25 15:26
+hard_0301,hard,1,watch,"maroon watch, silicone sport strap, probably near dorm",,dorm,2026-11-26 18:15,smartwatch,"crimson smartwatch, fitness style, found outside hostel gate",crimson,hostel gate,2026-11-27 18:15
+hard_0302,hard,0,usb drive,sky blue usb drive tiny capless usb stick near seminar hall,sky blue,seminar hall,2026-11-25 19:45,usb drive,sky blue usb drive tiny capless usb stick found at seminar hall,sky blue,seminar hall,2026-11-23 18:16
+hard_0303,hard,1,glasses,"green glasses, thin metal frame, probably near hostel gate",,hostel gate,2026-12-03 19:15,spectacles,"spectacles, lightweight style, turned in from hostel",,hostel,2026-12-03 18:51
+hard_0304,hard,1,notebook,"dark green notebook, lab manual with folded cover, probably near hostel lobby",dark green,hostel lobby,2026-12-03 18:15,book,"dark green book, physics style, found inside hostel gate",dark green,hostel gate,
+hard_0305,hard,0,calculator,yellow calculator solar strip at top near canteen counter,yellow,food court,2026-12-04 10:15,calculator,yellow calculator slide-on protective cover at gym locker area,yellow,gym entrance,2026-12-18 10:15
+hard_0306,hard,0,laptop,rose laptop inside padded sleeve near gym entrance,rose,gym entrance,2026-11-20 18:30,laptop,gold laptop inside padded sleeve outside gym entrance,gold,gym entrance,2026-11-20 22:06
+hard_0307,hard,1,usb drive,"gold usb drive, attached to red string, probably near sports complex",gold,sports complex,2026-11-22 13:00,pendrive,"gold pendrive, dual style, found inside sports complex",gold,sports complex,2026-11-22 14:30
+hard_0308,hard,0,usb drive,blue usb drive scratched silver casing near sports complex,blue,sports complex,2026-11-17 21:30,usb drive,olive usb drive scratched silver casing outside sports complex,olive,sports complex,2026-11-17 22:31
+hard_0309,hard,1,,"peach lunchbox, rubber gasket inside, probably near lab corridor",peach,lab corridor,2026-12-06 14:30,tiffin,"tiffin, microwave style, found outside lab block",,lab block,2026-12-06 16:00
+hard_0310,hard,1,,"pink water bottle, matte finish with dent on base, probably near main gate",pink,main gate,2026-11-26 12:15,flask,"rose flak, with style, found outside main gate",rose,,2026-11-27 12:15
+hard_0311,hard,0,water bottle,olive water bottle wide mouth flip cap near block a corridor,olive,block a corridor,2026-11-16 20:00,water bottle,sky blue water bottle wide mouth flip cap outside block a corridor,sky blue,block a corridor,2026-11-16 23:40
+hard_0312,hard,0,usb drive,grey usb drive dual usb-c and usb-a connector near library 2nd floor,grey,library 2nd floor,2026-11-17 21:00,usb drive,red usb drive dual usb-c and usb-a connector outside library 2nd floor,red,library 2nd floor,2026-11-17 21:58
+hard_0313,hard,1,,"gold watch, round metal dial, probably near block a 1st floor",gold,block a 1st floor,2026-11-17 21:45,smartwatch,"smartwatch, silicone style, found outside block a corridor",,block a corridor,2026-11-17 21:21
+hard_0314,hard,0,helmet,pink helmet lightweight cycling vent style near bus stop,pink,bus stop,2026-11-23 12:15,helmet,navy helmet lightweight cycling vent style outside bus stop,navy,bus stop,2026-11-23 14:41
+hard_0315,hard,1,usb drive,"matte black usb drive, scratched silver casing, probably near bus stop",,bus stop,2026-11-29 12:00,,"pendrive, dual style, found outside main gate security",,main gate security,2026-12-02 20:00
+hard_0316,hard,1,,i lost a projector,,,2026-11-25 09:30,,i found a projector,,,2026-11-25 18:00
+hard_0317,hard,0,charger,crimson charger black folding plug adapter near auditorium lobby,crimson,auditorium,2026-11-06 11:00,charger,crimson charger black folding plug adapter at main gate,crimson,campus gate,2026-11-14 11:00
+hard_0318,hard,1,keys,"red keys, silver keyring with tag, probably near library entrance",red,library entrance,2026-11-01 18:00,key,"key, rubber style, spotted at reading hall library",,reading hall library,2026-11-02 18:00
+hard_0319,hard,1,,i lost my beige phones screen protector in canteen,beige,canteen,2026-12-02 09:15,,found beige screen protector for phone at canteen,beige,canteen,2026-12-03 08:38
+hard_0320,hard,1,water bottle,"black water bottle, matte finish with dent on base, probably near library steps",,library steps,2026-12-07 12:00,thermos,"thermos, metal style, picked up near library entrance",,library entrance,2026-12-07 18:00
+hard_0321,hard,0,lunchbox,matte black lunchbox microwave safe rectangular box near quad,matte black,quad,2026-12-03 08:30,water bottle,matte black water bottle metal screw lid outside quad,matte black,quad,2026-12-03 09:16
+hard_0322,hard,1,water bottle,"olive water bottle, 750ml gym style, probably near lab",olive,lab,2026-12-08 08:45,thermos,"therms, metal style, turned in from lab corridor",,lab corridor,2026-12-08 14:45
+hard_0323,hard,1,wallet,"blue wallet, worn edges and small button, probably near courtyard",blue,courtyard,2026-11-02 15:30,cardholder,"cardholder, bifold style, spotted at quad",,quad,2026-11-03 15:30
+hard_0324,hard,0,charger,brown charger braided white cable wrapped near main gate security,brown,main gate security,2026-11-19 15:30,charger,brown charger braided white cable wrapped found at main gate security,brown,main gate security,2026-11-19 03:55
+hard_0325,hard,0,wallet,silver wallet zippered coin slot near quad,silver,central courtyard benches,2026-11-23 11:30,wallet,silver wallet slim magnetic snap at campus gate,silver,main gate,2026-12-05 11:30
+hard_0326,hard,0,watch,orange watch silicone sport strap near sports complex,orange,sports complex,2026-11-05 18:45,watch,brown watch silicone sport strap outside sports complex,brown,sports complex,2026-11-05 19:19
+hard_0327,hard,0,,i lost a capacitor's capacitor in campus gate,,campus gate,,,i found a capacitor in north campus block,,north campus block,
+hard_0328,hard,0,laptop,red laptop stickers on top lid near bus stop,red,main gate security,2026-11-27 09:30,laptop,red laptop with matte screen film at lab corridor,red,computer lab,2026-12-08 09:30
+hard_0329,hard,1,notebook,"olive notebook, sticky notes sticking out, probably near library 2nd floor",olive,library 2nd floor,2026-11-08 11:15,book,"green book, name style, found inside library 2nd floor",green,library 2nd floor,2026-11-08 10:51
+hard_0330,hard,0,backpack,peach backpack reflective strip on front near library,peach,library,2026-12-10 21:30,jacket,peach jacket light windbreaker outside library,peach,library,2026-12-10 22:19
+hard_0331,hard,1,,i lost my blue phones screen protector in canteen counter,blue,canteen counter,2026-11-22 12:30,,found blue screen protector for phone at canteen counter,blue,canteen counter,2026-11-22 20:08
+hard_0332,hard,0,calculator,grey calculator solar strip at top near bus stop,grey,bus stop,2026-11-07 15:15,calculator,dark blue calculator solar strip at top outside bus stop,dark blue,bus stop,2026-11-07 18:04
+hard_0333,hard,0,backpack,cream backpack two side mesh pockets near hostel,cream,hostel,2026-11-14 21:45,backpack,red backpack two side mesh pockets outside hostel,red,hostel,2026-11-15 00:35
+hard_0334,hard,0,,i lost my phones screen protector in auditorium lobby,,auditorium lobby,2026-11-27 16:00,,i found a phone's case in auditorium lobby,,auditorium lobby,2026-11-27 19:36
+hard_0335,hard,1,backpack,"red backpack, waterproof rain cover, probably near campus gate",,campus gate,2026-11-19 21:15,,"crimson rucksck, padded style, picked up near main gate",crimson,,2026-11-20 21:15
+hard_0336,hard,1,,i lost a stylus's router near hostel lobby,,hostel lobby,2026-11-09 08:15,,i found a stylus's router,,,2026-11-10 04:05
+hard_0337,hard,1,wallet,"yellow wallet, zippered coin slot, probably near auditorium",yellow,auditorium,2026-12-04 17:30,purse,"gold purse, bifold style, found outside auditorium lobby",gold,auditorium lobby,2026-12-05 17:30
+hard_0338,hard,1,water bottle,"sky blue water bottle, with campus sticker on side, probably near auditorium lobby",sky blue,auditorium lobby,2026-11-08 17:00,,"thermos, matte style, turned in from auditorium lobby",,auditorium lobby,2026-11-09 17:00
+hard_0339,hard,1,backpack,"brown backpack, two side mesh pockets, probably near library",brown,library,2026-11-30 12:45,rucksack,"brown rucksack, reflective style, picked up near library",brown,library,2026-12-03 20:45
+hard_0340,hard,0,,i lost a fan's drone in hostel,,hostel,,,i found a drone in railway station,,railway station,
+hard_0341,hard,1,laptop,"black laptop, stickers on top lid, probably near reading hall library",black,reading hall library,2026-11-21 09:45,macbook,"matte black mabook, 14 style, found inside library",matte black,library,2026-11-23 13:45
+hard_0342,hard,1,,i lost my white watch strap in lecture hall block a,white,lecture hall block a,2026-11-19 15:00,,found white strap for watch at lecture hall block a,white,lecture hall block a,2026-11-20 10:24
+hard_0343,hard,0,backpack,gray backpack waterproof rain cover near hostel lobby,gray,dorm,2026-11-14 18:00,backpack,gray backpack waterproof rain cover at lab,gray,lab,2026-11-23 18:00
+hard_0344,hard,1,jacket,"orange jacket, front kangaroo pocket, probably near library 2nd floor",orange,library 2nd floor,2026-12-10 13:30,,"peach hoodie, zip-up style, found inside library 2nd floor",peach,library 2nd floor,
+hard_0345,hard,1,,"gold water bottle, metal screw lid, probably near bus stop",gold,bus stop,2026-11-29 10:30,bottle,"bottle, with style, picked up near main gate",,,2026-12-02 18:30
+hard_0346,hard,1,,i lost a drone's stylus,,,,,i found a drone's stylus,,,
+hard_0347,hard,0,,i lost a guitar's capacitor in block a 1st floor,,block a 1st floor,,,i found a capacitor in railway station,,railway station,
+hard_0348,hard,0,lunchbox,silver lunchbox plastic snap lock lid near auditorium lobby,silver,seminar hall,2026-11-25 19:15,lunchbox,silver lunchbox microwave safe rectangular box at bus stop,silver,main gate,2026-12-12 19:15
+hard_0349,hard,0,,i lost a tv's speaker in quad,,quad,,,i found a speaker in railway station,,railway station,
+hard_0350,hard,1,phone,"brown phone, silicone protective case, probably near gym locker area",,gym locker area,2026-11-18 14:15,iphone,"iphone, pop style, picked up near gym locker area",,gym locker area,
+hard_0351,hard,0,helmet,gold helmet removable inner pad near gym,gold,gym,2026-11-13 20:00,helmet,gold helmet removable inner pad found at gym,gold,gym,2026-11-12 06:08
+hard_0352,hard,0,backpack,rose backpack canvas straps with pin badge near main gate,rose,main gate,2026-11-05 08:15,jacket,rose jacket light windbreaker outside main gate,rose,main gate,2026-11-05 09:01
+hard_0353,hard,1,lunchbox,"matte black lunchbox, stainless steel clip lid, probably near hostel",matte black,hostel,2026-11-13 15:15,,"matte black tiffin, rubber style, found outside hostel gate",matte black,hostel gate,
+hard_0354,hard,0,wallet,dark green wallet worn edges and small button near auditorium lobby,dark green,auditorium lobby,2026-11-30 12:45,id card,dark green id card clear plastic holder outside auditorium lobby,dark green,auditorium lobby,2026-11-30 13:28
+hard_0355,hard,1,,i lost a grey stylus near library 2nd floor,grey,library 2nd floor,,,i found a grey stylus near library 2nd floor,grey,library 2nd floor,
+hard_0356,hard,1,,i lost my navy phone screen protector in dorm,navy,dorm,2026-11-19 09:45,,found navy screen protector for phone at dorm,navy,dorm,2026-11-20 00:31
+hard_0357,hard,1,,i lost a peach projector's tripod near gym entrance,peach,gym entrance,,,i found a peach projector's tripod near gym entrance,peach,gym entrance,
+hard_0358,hard,1,,i lost a tv near cafeteria,,cafeteria,2026-11-11 14:15,,i found a tv near cafeteria,,cafeteria,2026-11-11 19:10
+hard_0359,hard,0,,i lost a router's tripod in bus stop,,bus stop,,,i found a tripod in sastra university,,sastra university,
+hard_0360,hard,0,lunchbox,olive lunchbox microwave safe rectangular box near cafeteria tables,olive,cafeteria tables,2026-11-05 13:15,water bottle,olive water bottle matte finish with dent on base outside cafeteria tables,olive,cafeteria tables,2026-11-05 14:27
+hard_0361,hard,0,,i lost my tan water bottles strap in bus stop,tan,bus stop,2026-11-05 10:45,,i found a tan water bottle's cap in bus stop,tan,bus stop,2026-11-05 13:40
+hard_0362,hard,0,,i lost my olive water bottle's cap in lecture hall block a,olive,lecture hall block a,2026-11-24 12:45,,i found a olive water bottle's strap in lecture hall block a,olive,lecture hall block a,2026-11-24 14:49
+hard_0363,hard,0,,i lost my phone's battery in cafeteria tables,,cafeteria tables,2026-12-09 12:00,,i found a phone's cable in cafeteria tables,,cafeteria tables,2026-12-09 13:54
+hard_0364,hard,0,earbuds,tan earbuds carabiner clip on case near main gate security,tan,main gate security,2026-11-21 09:45,earbuds,tan earbuds carabiner clip on case found at main gate security,tan,main gate security,2026-11-20 04:37
+hard_0365,hard,1,wallet,"gold wallet, contains student transit card, probably near hostel",gold,hostel,2026-11-06 16:15,,"gold purse, slim style, turned in from hostel gate",gold,hostel gate,2026-11-07 16:15
+hard_0366,hard,0,,i lost my earbuds's cable in electronics lab,,electronics lab,2026-11-14 10:00,,i found a earbuds's case in electronics lab,,electronics lab,2026-11-14 13:18
+hard_0367,hard,1,glasses,"olive glasses, rectangular prescription frame, probably near gym locker area",,gym locker area,2026-11-06 17:45,sunglasses,"dark green sunglasss, inside style, found inside sports complex",dark green,sports complex,2026-11-10 01:45
+hard_0368,hard,0,water bottle,maroon water bottle with campus sticker on side near sports complex,maroon,gym entrance,2026-11-22 17:00,water bottle,maroon water bottle with carrying loop at bike parking,maroon,parking,2026-12-06 17:00
+hard_0369,hard,0,id card,rose id card magnetic swipe strip near block a,rose,block a 1st floor,2026-11-04 21:00,id card,rose id card campus access smart card at reading hall library,rose,library entrance,2026-11-24 21:00
+hard_0370,hard,1,,i lost my beige water bottles cap in main gate security,beige,main gate security,2026-11-03 14:00,,found beige cap for water bottle at main gate security,beige,main gate security,2026-11-04 11:07
+hard_0371,hard,1,earbuds,"charcoal earbuds, bluetooth neckband style, probably near bus stop",charcoal,bus stop,2026-12-10 14:30,headphones,"charcoal headphones, small style, found inside main gate",charcoal,main gate,2026-12-10 16:00
+hard_0372,hard,1,backpack,"olive backpack, canvas straps with pin badge, probably near library 2nd floor",olive,library 2nd floor,2026-11-19 19:00,,"olive sathel, padded style, spotted at library steps",olive,library steps,2026-11-21 23:00
+hard_0373,hard,0,,i lost my earbudss case in reading hall library,,reading hall library,2026-11-04 20:15,,i found a earbuds's cable in reading hall library,,reading hall library,2026-11-04 23:15
+hard_0374,hard,1,phone,"off-white phone, dual camera back, probably near bus stop",off-white,bus stop,2026-12-05 15:15,smartphone,"smartphoe, cracked style, found outside campus gate",,campus gate,
+hard_0375,hard,0,umbrella,blue umbrella wooden curved handle near main gate security,blue,main gate security,2026-11-13 15:45,umbrella,blue umbrella compact folding windproof at bike parking,blue,parking,2026-11-29 15:45
+hard_0376,hard,0,,i lost a fan's guitar in library 2nd floor,,library 2nd floor,,,i found a guitar in city bus stand,,city bus stand,
+hard_0377,hard,0,,i lost a stylus's capacitor in audi,,audi,,,i found a capacitor in engineering annex,,engineering annex,
+hard_0378,hard,1,,i lost my phones battery in library,,library,2026-11-19 08:45,,found battery for phone at library,,library,2026-11-20 02:24
+hard_0379,hard,0,helmet,rose helmet scratch on left side shell near reading hall library,rose,reading hall library,2026-11-15 13:00,helmet,rose helmet scratch on left side shell found at reading hall library,rose,reading hall library,2026-11-14 07:42
+hard_0380,hard,0,,i lost a projector's stylus in main gate,,main gate,,,i found a stylus in sastra university,,sastra university,
+hard_0381,hard,1,,i lost my laptop's keyboard in campus gate,,campus gate,2026-12-02 18:00,,found keyboard for laptop at campus gate,,campus gate,2026-12-03 01:03
+hard_0382,hard,1,,i lost a drone near hostel lobby,,hostel lobby,,,i found a drone near hostel lobby,,hostel lobby,
+hard_0383,hard,0,lunchbox,black lunchbox rubber gasket inside near reading hall library,black,library 2nd floor,2026-12-11 08:30,lunchbox,black lunchbox insulated zip lunch bag at lab,black,lab,2026-12-19 08:30
+hard_0384,hard,1,,i lost a capacitor near library entrance,,library entrance,,,i found a capacitor near library entrance,,library entrance,
+hard_0385,hard,1,earbuds,"orange earbuds, small scratch on lid, probably near auditorium",,auditorium,2026-11-04 13:30,earphones,"peach earphones, wireless style, found outside audi",peach,audi,2026-11-06 17:30
+hard_0386,hard,1,,i lost a tripod's guitar near canteen counter,,canteen counter,2026-11-04 12:00,,i found a tripod's guitar,,,2026-11-05 00:04
+hard_0387,hard,1,glasses,"peach glasses, inside hard clamshell case, probably near quad",peach,quad,2026-11-07 20:30,sunglasses,"peach sunglsses, thin style, picked up near courtyard",peach,,
+hard_0388,hard,1,,i lost a crimson tripod's tripod,crimson,,,,i found a crimson tripod's tripod,crimson,,
+hard_0389,hard,0,id card,off-white id card holder with metal clip near block a 1st floor,off-white,block a 1st floor,2026-11-26 13:00,id card,off-white id card holder with metal clip found at block a 1st floor,off-white,block a 1st floor,2026-11-23 13:17
+hard_0390,hard,0,wallet,crimson wallet contains student transit card near sports complex,crimson,gym,2026-11-16 09:15,wallet,crimson wallet fabric velcro pouch inside at audi,crimson,audi,2026-11-24 09:15
+hard_0391,hard,0,,i lost my laptop's sleeve in auditorium lobby,,auditorium lobby,2026-11-21 22:00,,i found a laptop's battery in auditorium lobby,,auditorium lobby,2026-11-22 01:35
+hard_0392,hard,1,,"rose notebook, physics formulas written inside, probably near seminar hall",rose,seminar hall,2026-11-27 14:00,,"rose textbook, spiral style, spotted at auditorium lobby",rose,auditorium lobby,2026-11-27 20:00
+hard_0393,hard,0,,i lost a fan's guitar in audi,,audi,,,i found a guitar in sastra university,,sastra university,
+hard_0394,hard,1,,i lost my water bottle's cap in bus stop,,bus stop,2026-11-16 09:30,,found cap for water bottle at bus stop,,bus stop,2026-11-17 01:37
+hard_0395,hard,1,usb drive,"sky blue usb drive, label taped on side, probably near computer lab",sky blue,computer lab,2026-12-09 22:15,pendrive,"navy pendrive, scratched style, found inside computer lab",navy,computer lab,2026-12-09 23:45
+hard_0396,hard,0,watch,crimson watch fitness tracker style near cafeteria,crimson,cafeteria tables,2026-12-03 11:30,watch,crimson watch magnetic loop band at audi,crimson,auditorium,2026-12-21 11:30
+hard_0397,hard,0,,i lost my laptops charger in auditorium lobby,,auditorium lobby,2026-11-09 11:15,,i found a laptop's keyboard in auditorium lobby,,auditorium lobby,2026-11-09 12:29
+hard_0398,hard,1,,"green keys, rubber anime keychain attached, probably near lab block",green,lab block,2026-12-05 11:00,,"green key, two style, found outside lab",green,lab,2026-12-08 19:00
+hard_0399,hard,0,,i lost my gold phone's battery in lab corridor,gold,lab corridor,2026-11-06 11:45,,i found a gold phone's cable in lab corridor,gold,lab corridor,2026-11-06 14:52
+hard_0400,hard,1,,i lost a gold speaker near canteen counter,gold,canteen counter,,,i found a gold speaker near canteen counter,gold,canteen counter,
+hard_0401,hard,1,,i lost a dark blue capacitor's tripod near central courtyard benches,dark blue,central courtyard benches,2026-11-16 15:00,,i found a dark blue capacitor's tripod near central courtyard benches,dark blue,central courtyard benches,2026-11-17 04:57
+hard_0402,hard,1,,i lost a brown speaker's guitar near computer lab,brown,computer lab,2026-11-09 21:15,,i found a brown speaker's guitar near computer lab,brown,computer lab,2026-11-10 19:26
+hard_0403,hard,0,jacket,maroon jacket light windbreaker near audi,maroon,audi,2026-12-01 08:45,backpack,maroon backpack waterproof rain cover outside audi,maroon,audi,2026-12-01 09:13
+hard_0404,hard,0,id card,maroon id card holder with metal clip near hostel gate,maroon,dorm,2026-11-05 15:45,id card,maroon id card magnetic swipe strip at electronics lab,maroon,lab corridor,2026-11-20 15:45
+hard_0405,hard,0,,i lost a drone's fan in library 2nd floor,,library 2nd floor,,,i found a fan in railway station,,railway station,
+hard_0406,hard,0,,i lost my phone's battery in auditorium,,auditorium,2026-11-11 20:45,,i found a phone's cable in auditorium,,auditorium,2026-11-11 21:23
+hard_0407,hard,1,,i lost my sky blue laptop keyboard in central courtyard benches,sky blue,central courtyard benches,2026-11-04 08:00,,found sky blue keyboard for laptop at central courtyard benches,sky blue,central courtyard benches,2026-11-05 01:46
+hard_0408,hard,0,jacket,metallic jacket front kangaroo pocket near auditorium lobby,metallic,seminar hall,2026-12-07 09:00,jacket,metallic jacket zip-up fleece lining at central courtyard benches,metallic,central courtyard benches,2026-12-25 09:00
+hard_0409,hard,1,,i lost my rose earbudss case in food court,rose,food court,2026-11-29 15:30,,found rose case for earbuds at food court,rose,food court,2026-11-29 23:40
+hard_0410,hard,1,,"orange notebook, hardcover with bookmark ribbon, probably near block a",orange,block a,2026-11-20 13:30,book,"orange book, sticky style, picked up near block a",orange,,2026-11-21 13:30
+hard_0411,hard,1,notebook,"silver notebook, name on first page, probably near food court",silver,food court,2026-11-22 13:00,book,"gray book, hardcover style, found outside food court",gray,food court,2026-11-22 19:00
+hard_0412,hard,0,lunchbox,gray lunchbox insulated zip lunch bag near courtyard,gray,central courtyard benches,2026-11-23 18:00,lunchbox,gray lunchbox two compartment container at auditorium lobby,gray,auditorium lobby,2026-12-02 18:00
+hard_0413,hard,1,,"peach earbuds, carabiner clip on case, probably near main gate security",peach,main gate security,2026-12-01 09:30,headphones,"orange headhones, silicone style, spotted at campus gate",orange,campus gate,
+hard_0414,hard,1,notebook,"blue notebook, physics formulas written inside, probably near block a 1st floor",blue,block a 1st floor,2026-11-13 17:45,textbook,"dark blue textbook, spiral style, found inside block a",dark blue,block a,2026-11-13 23:45
+hard_0415,hard,0,calculator,tan calculator name scratched on back near gym locker area,tan,gym locker area,2026-11-11 18:00,calculator,orange calculator name scratched on back outside gym locker area,orange,gym locker area,2026-11-11 18:31
+hard_0416,hard,1,water bottle,"beige water bottle, metal screw lid, probably near bike parking",beige,bike parking,2026-11-10 22:30,thermos,"thermos, with style, found inside bike parking",,bike parking,2026-11-14 06:30
+hard_0417,hard,1,laptop,"white laptop, 14 inch metal body, probably near hostel gate",white,hostel gate,2026-11-07 09:00,macbook,"off-white macbook, stickers style, turned in from hostel",off-white,,2026-11-08 09:00
+hard_0418,hard,0,wallet,yellow wallet bifold leather zip pocket near block a,yellow,block a,2026-11-24 12:30,wallet,yellow wallet bifold leather zip pocket found at block a,yellow,block a,2026-11-23 09:13
+hard_0419,hard,0,keys,dark green keys silver keyring with tag near library 2nd floor,dark green,library steps,2026-12-07 22:00,keys,dark green keys three keys and locker fob at main gate,dark green,campus gate,2026-12-23 22:00
+hard_0420,hard,0,,i lost my cream phone's cable in gym,cream,gym,2026-11-10 22:30,,i found a cream phone's battery in gym,cream,gym,2026-11-11 00:15
+hard_0421,hard,0,umbrella,navy umbrella wooden curved handle near main gate,navy,main gate,2026-11-14 18:30,water bottle,navy water bottle wide mouth flip cap outside main gate,navy,main gate,2026-11-14 19:33
+hard_0422,hard,0,,i lost a drone's stylus in cafeteria,,cafeteria,,,i found a stylus in sastra university,,sastra university,
+hard_0423,hard,0,phone,maroon phone tempered glass guard near computer lab,maroon,computer lab,2026-11-23 21:00,phone,grey phone tempered glass guard outside computer lab,grey,computer lab,2026-11-24 00:40
+hard_0424,hard,1,,i lost a black fan's tv near hostel,black,hostel,2026-11-03 12:00,,i found a black fan's tv near hostel,black,hostel,2026-11-04 04:40
+hard_0425,hard,1,,i lost a capacitor near food court,,food court,2026-12-06 11:15,,i found a capacitor near food court,,food court,2026-12-07 04:56
+hard_0426,hard,1,wallet,"crimson wallet, contains student transit card, probably near food court",crimson,food court,2026-11-12 18:45,cardholder,"red crdholder, bifold style, turned in from cafeteria",red,cafeteria,2026-11-16 02:45
+hard_0427,hard,0,umbrella,orange umbrella inside fabric sleeve near courtyard,orange,courtyard,2026-12-08 08:00,umbrella,navy umbrella inside fabric sleeve outside courtyard,navy,courtyard,2026-12-08 11:36
+hard_0428,hard,0,umbrella,white umbrella lightweight travel size near gym entrance,white,gym entrance,2026-11-09 16:00,water bottle,white water bottle 750ml gym style outside gym entrance,white,gym entrance,2026-11-09 16:38
+hard_0429,hard,0,,i lost my maroon phone's battery in electronics lab,maroon,electronics lab,2026-11-23 15:00,,i found a maroon phone's cable in electronics lab,maroon,electronics lab,2026-11-23 18:48
+hard_0430,hard,0,,i lost a stylus's fan in block a 1st floor,,block a 1st floor,,,i found a fan in science block,,science block,
+hard_0431,hard,0,id card,white id card barcode sticker on back near quad,white,quad,2026-11-25 12:15,id card,white id card barcode sticker on back found at quad,white,quad,2026-11-23 03:51
+hard_0432,hard,1,glasses,"cream glasses, rectangular prescription frame, probably near campus gate",cream,campus gate,2026-11-28 09:30,spectacles,"off-white spectacles, lightweight style, found inside bus stop",off-white,bus stop,2026-11-28 15:30
+hard_0433,hard,1,,i lost a tv's guitar near canteen,,canteen,,,i found a tv's guitar near canteen,,canteen,
+hard_0434,hard,1,notebook,"gray notebook, sticky notes sticking out, probably near block a 1st floor",gray,block a 1st floor,2026-12-05 11:15,,"textbook, lab style, found outside block a",,,2026-12-05 12:45
+hard_0435,hard,1,notebook,"metallic notebook, hardcover with bookmark ribbon, probably near bike parking",metallic,bike parking,2026-11-29 16:00,textbook,"textbook, lab style, found inside parking",,parking,2026-12-03 00:00
+hard_0436,hard,1,,i lost my peach laptop 8 gb ram in hostel,peach,hostel,2026-11-29 19:15,,found peach 8 gb ram for laptop at hostel,peach,hostel,2026-11-30 17:34
+hard_0437,hard,0,earbuds,dark green earbuds carabiner clip on case near cafeteria,dark green,cafeteria,2026-11-14 15:00,usb drive,dark green usb drive scratched silver casing outside cafeteria,dark green,cafeteria,2026-11-14 16:24
+hard_0438,hard,0,phone,brown phone cracked corner on screen protector near cafeteria tables,brown,canteen,2026-11-04 10:30,phone,brown phone silicone protective case at parking lot,brown,bike parking,2026-11-19 10:30
+hard_0439,hard,0,notebook,white notebook lab manual with folded cover near bus stop,white,bus stop,2026-11-03 19:30,notebook,white notebook lab manual with folded cover at block a,white,block a,2026-11-22 19:30
+hard_0440,hard,1,charger,"white charger, braided white cable wrapped, probably near bike parking",,bike parking,2026-11-10 17:45,adapter,"off-white adpter, tiny style, found inside parking",off-white,,2026-11-11 17:45
+hard_0441,hard,0,lunchbox,dark green lunchbox insulated zip lunch bag near sports complex,dark green,sports complex,2026-11-05 09:15,lunchbox,dark green lunchbox stainless steel clip lid at computer lab,dark green,electronics lab,2026-11-16 09:15
+hard_0442,hard,1,,i lost my dark blue phone's battery in main gate security,dark blue,main gate security,2026-11-10 09:15,,found dark blue battery for phone at main gate security,dark blue,main gate security,2026-11-11 02:57
+hard_0443,hard,0,laptop,yellow laptop stickers on top lid near quad,yellow,quad,2026-11-04 18:15,laptop,metallic laptop stickers on top lid outside quad,metallic,quad,2026-11-04 20:28
+hard_0444,hard,0,usb drive,dark usb drive attached to red string near audi,dark,audi,2026-11-30 13:00,earbuds,dark earbuds silicone ear tips outside audi,dark,audi,2026-11-30 15:55
+hard_0445,hard,1,,i lost a khaki capacitor's tripod near garden,khaki,garden,,,i found a khaki capacitor's tripod near garden,khaki,garden,
+hard_0446,hard,1,charger,"pink charger, labelled with initials, probably near bike parking",pink,bike parking,2026-11-24 11:15,adapter,"rose adapter, compact style, turned in from parking gate",rose,parking gate,2026-11-25 11:15
+hard_0447,hard,1,water bottle,"sky blue water bottle, insulated stainless steel, probably near block a 1st floor",sky blue,block a 1st floor,2026-11-23 09:45,flask,"blue flask, clear style, found inside block a",blue,block a,2026-11-25 13:45
+hard_0448,hard,0,,i lost my blue phone's screen protector in bike parking,blue,bike parking,2026-11-23 22:00,,i found a blue phone's case in bike parking,blue,bike parking,2026-11-23 23:49
+hard_0449,hard,1,id card,"grey id card, campus access smart card, probably near parking gate",grey,parking gate,2026-12-02 21:45,badge,"metallic badge, holder style, found inside bike parking",metallic,bike parking,2026-12-02 23:15
+hard_0450,hard,1,glasses,"metallic glasses, lightweight tortoiseshell frame, probably near bike parking",metallic,bike parking,2026-11-16 16:15,spectacles,"grey spectacles, inside style, found outside parking gate",grey,parking gate,2026-11-16 17:45
+hard_0451,hard,0,keys,dark green keys room key and bike lock key near parking gate,dark green,parking gate,2026-11-08 09:15,keys,dark green keys silver keyring with tag at reading hall library,dark green,library,2026-11-19 09:15
+hard_0452,hard,0,,i lost my grey phones cable in dorm,grey,dorm,2026-11-16 16:30,,i found a grey phone's battery in dorm,grey,dorm,2026-11-16 19:35
+hard_0453,hard,1,water bottle,"dark green water bottle, with carrying loop, probably near gym",,gym,2026-11-20 22:15,flask,"olive flask, clear style, found inside gym",olive,gym,2026-11-23 02:15
+hard_0454,hard,1,,i lost my laptops 8 gb ram in quad,,quad,2026-11-27 16:00,,found 8 gb ram for laptop at quad,,quad,2026-11-28 06:50
+hard_0455,hard,1,wallet,"rose wallet, worn edges and small button, probably near gym entrance",rose,gym entrance,2026-12-02 17:45,purse,"rose purse, slim style, found outside gym entrance",rose,gym entrance,2026-12-06 01:45
+hard_0456,hard,1,,"off-white id card, holder with metal clip, probably near library steps",,library steps,2026-11-04 17:00,student id,"white student id, magnetic style, turned in from library entrance",white,library entrance,2026-11-05 17:00
+hard_0457,hard,1,jacket,"matte black jacket, front kangaroo pocket, probably near seminar hall",,seminar hall,2026-11-19 20:15,sweater,"sweater, denim style, picked up near auditorium lobby",,auditorium lobby,2026-11-19 19:51
+hard_0458,hard,0,umbrella,maroon umbrella broken velcro tie strap near electronics lab,maroon,electronics lab,2026-11-02 17:45,umbrella,silver umbrella broken velcro tie strap outside electronics lab,silver,electronics lab,2026-11-02 19:03
+hard_0459,hard,1,,i lost my charcoal laptop 8 gb ram in lab,charcoal,lab,2026-12-03 21:15,,found charcoal 8 gb ram for laptop at lab,charcoal,lab,2026-12-04 11:49
+hard_0460,hard,0,phone,orange phone silicone protective case near bus stop,orange,bus stop,2026-11-27 15:45,phone,orange phone silicone protective case found at bus stop,orange,bus stop,2026-11-27 06:30
+hard_0461,hard,0,id card,cream id card clear plastic holder near parking gate,cream,parking gate,2026-11-15 19:15,id card,cream id card campus access smart card at audi,cream,auditorium,2026-11-24 19:15
+hard_0462,hard,1,notebook,"brown notebook, sticky notes sticking out, probably near sports complex",brown,sports complex,2026-11-27 17:30,,"khaki textbook, hardcover style, found outside gym",khaki,gym,2026-11-27 17:06
+hard_0463,hard,1,,i lost my water bottles cap in dorm,,dorm,2026-11-08 10:15,,found cap for water bottle at dorm,,dorm,2026-11-08 23:23
+hard_0464,hard,1,id card,"yellow id card, magnetic swipe strip, probably near canteen",yellow,canteen,2026-11-15 09:15,student id,"gold student id, campus style, spotted at canteen counter",gold,canteen counter,2026-11-15 15:15
+hard_0465,hard,0,notebook,tan notebook sticky notes sticking out near gym,tan,gym,2026-11-29 14:15,notebook,tan notebook lab manual with folded cover at parking,tan,parking,2026-12-12 14:15
+hard_0466,hard,0,,i lost a stylus's tripod in dorm,,dorm,,,i found a tripod in engineering annex,,engineering annex,
+hard_0467,hard,0,phone,gold phone pop socket on back near parking lot,gold,parking lot,2026-11-25 12:30,charger,gold charger compact 65w dual port outside parking lot,gold,parking lot,2026-11-25 14:04
+hard_0468,hard,1,water bottle,"black water bottle, with campus sticker on side, probably near audi",,audi,2026-12-05 09:00,flask,"flak, 750ml style, found inside audi",,audi,
+hard_0469,hard,0,water bottle,khaki water bottle wide mouth flip cap near food court,khaki,cafeteria,2026-11-11 09:00,water bottle,khaki water bottle insulated stainless steel at auditorium lobby,khaki,auditorium lobby,2026-12-01 09:00
+hard_0470,hard,0,,i lost my watchs charger in parking gate,,parking gate,2026-12-01 21:30,,i found a watch's strap in parking gate,,parking gate,2026-12-01 22:48
+hard_0471,hard,1,notebook,"navy notebook, physics formulas written inside, probably near campus gate",,campus gate,2026-11-03 08:45,book,"sky blue book, spiral style, found inside main gate",sky blue,main gate,2026-11-03 08:21
+hard_0472,hard,1,,i lost my rose watch's strap in main gate,rose,main gate,2026-12-09 17:15,,found rose strap for watch at main gate,rose,main gate,2026-12-09 22:08
+hard_0473,hard,0,,i lost a fan's capacitor in auditorium,,auditorium,,,i found a capacitor in science block,,science block,
+hard_0474,hard,0,earbuds,pink earbuds wireless charging case near courtyard,pink,courtyard,2026-11-21 10:30,earbuds,pink earbuds wireless charging case at auditorium,pink,auditorium lobby,2026-12-07 10:30
+hard_0475,hard,0,helmet,orange helmet scratch on left side shell near lab corridor,orange,lab corridor,2026-11-22 15:30,helmet,dark helmet scratch on left side shell outside lab corridor,dark,lab corridor,2026-11-22 19:08
+hard_0476,hard,0,,i lost a router's guitar in auditorium,,auditorium,,,i found a guitar in sastra university,,sastra university,
+hard_0477,hard,1,,"off-white keys, with mini flashlight tag, probably near quad",off-white,quad,2026-12-02 10:30,keychain,"white keychain, room style, turned in from central courtyard benches",white,central courtyard benches,2026-12-02 16:30
+hard_0478,hard,0,,i lost my phone's case in hostel,,hostel,2026-11-14 09:15,,i found a phone's screen protector in hostel,,hostel,2026-11-14 12:33
+hard_0479,hard,1,,i lost my navy laptop keyboard in block a 1st floor,navy,block a 1st floor,2026-11-19 17:45,,found navy keyboard for laptop at block a 1st floor,navy,block a 1st floor,2026-11-20 16:22
+hard_0480,hard,1,lunchbox,"navy lunchbox, stainless steel clip lid, probably near cafeteria",,cafeteria,2026-11-11 09:30,,"sky blue box, rubber style, found outside cafeteria",sky blue,cafeteria,2026-11-12 09:30
+hard_0481,hard,0,notebook,cream notebook hardcover with bookmark ribbon near central courtyard benches,cream,central courtyard benches,2026-11-03 08:30,notebook,cream notebook hardcover with bookmark ribbon found at central courtyard benches,cream,central courtyard benches,2026-10-31 19:14
+hard_0482,hard,0,notebook,pink notebook spiral bound ruled pages near block a corridor,pink,block a corridor,2026-12-04 12:15,notebook,pink notebook sticky notes sticking out at central courtyard benches,pink,quad,2026-12-13 12:15
+hard_0483,hard,1,id card,"navy id card, clear plastic holder, probably near sports complex",navy,sports complex,2026-11-06 20:30,student id,"student id, holder style, found inside gym entrance",,gym entrance,2026-11-09 00:30
+hard_0484,hard,1,lunchbox,"pink lunchbox, two compartment container, probably near food court",pink,food court,2026-11-22 17:30,tiffin,"pink tiffin, insulated style, picked up near cafeteria",pink,,2026-11-26 01:30
+hard_0485,hard,0,,i lost my peach laptop's 8 gb ram in garden,peach,garden,2026-12-07 08:30,,i found a peach laptop's cover in garden,peach,garden,2026-12-07 08:48
+hard_0486,hard,1,keys,"khaki keys, room key and bike lock key, probably near library 2nd floor",,library 2nd floor,2026-11-23 11:45,keychain,"tan keychain, with style, picked up near library",tan,library,2026-11-23 17:45
+hard_0487,hard,0,,i lost a projector's guitar in auditorium lobby,,auditorium lobby,,,i found a guitar in sastra university,,sastra university,
+hard_0488,hard,0,earbuds,green earbuds bluetooth neckband style near lecture hall block a,green,lecture hall block a,2026-12-06 20:45,earbuds,gold earbuds bluetooth neckband style outside lecture hall block a,gold,lecture hall block a,2026-12-06 23:58
+hard_0489,hard,1,,i lost my watch's strap in quad,,quad,2026-11-07 20:00,,found strap for watch at quad,,quad,2026-11-08 11:32
+hard_0490,hard,0,earbuds,silver earbuds bluetooth neckband style near sports complex,silver,sports complex,2026-12-10 16:30,earbuds,crimson earbuds bluetooth neckband style outside sports complex,crimson,sports complex,2026-12-10 18:38
+hard_0491,hard,1,,i lost my laptop's battery in library,,library,2026-11-29 18:45,,found battery for laptop at library,,library,2026-11-30 02:52
+hard_0492,hard,1,,i lost a gray guitar's router,gray,,2026-11-15 21:15,,i found a gray guitar's router,gray,,2026-11-16 18:31
+hard_0493,hard,1,lunchbox,"charcoal lunchbox, stainless steel clip lid, probably near auditorium lobby",charcoal,auditorium lobby,2026-11-21 19:00,box,"dark box, two style, picked up near auditorium",dark,,2026-11-25 03:00
+hard_0494,hard,1,lunchbox,"gold lunchbox, rubber gasket inside, probably near courtyard",,courtyard,2026-11-17 14:30,,"box, stainless style, found outside central courtyard benches",,central courtyard benches,2026-11-17 20:30
+hard_0495,hard,1,,i lost a speaker's fan near auditorium lobby,,auditorium lobby,,,i found a speaker's fan near auditorium lobby,,auditorium lobby,
+hard_0496,hard,1,,i lost a gray fan near bus stop,gray,bus stop,2026-12-05 17:15,,i found a gray fan near bus stop,gray,bus stop,2026-12-06 11:19
+hard_0497,hard,1,keys,"dark green keys, three keys and locker fob, probably near parking",,parking,2026-12-09 13:00,key,"green key, silver style, picked up near bike parking",green,bike parking,
+hard_0498,hard,0,wallet,olive wallet slim magnetic snap near hostel lobby,olive,hostel lobby,2026-11-16 18:15,wallet,olive wallet worn edges and small button at audi,olive,seminar hall,2026-12-01 18:15
+hard_0499,hard,1,,"orange keys, rubber anime keychain attached, probably near dorm",,dorm,2026-11-16 11:30,,"key, three style, found outside hostel",,,2026-11-19 19:30
+hard_0500,hard,1,,i lost a rose guitar near parking,rose,parking,,,i found a rose guitar near parking,rose,parking,
+hard_0501,hard,0,phone,metallic phone silicone protective case near sports complex,metallic,sports complex,2026-12-04 20:00,charger,metallic charger labelled with initials outside sports complex,metallic,sports complex,2026-12-04 20:42
+hard_0502,hard,1,lunchbox,"grey lunchbox, two compartment container, probably near cafeteria tables",grey,cafeteria tables,2026-11-27 14:15,tiffin,"tiffin, rubber style, picked up near cafeteria",,cafeteria,2026-11-27 15:45
+hard_0503,hard,0,notebook,crimson notebook hardcover with bookmark ribbon near library steps,crimson,library steps,2026-11-03 17:45,laptop,crimson laptop usb dongle plugged in outside library steps,crimson,library steps,2026-11-03 18:15
+hard_0504,hard,0,charger,brown charger tiny scratch near prongs near hostel,brown,hostel,2026-12-02 11:30,phone,brown phone cracked corner on screen protector outside hostel,brown,hostel,2026-12-02 11:49
+hard_0505,hard,1,,i lost a silver stylus's drone,silver,,2026-12-09 10:45,,i found a silver stylus's drone,silver,,2026-12-09 20:12
+hard_0506,hard,0,watch,sky blue watch digital display minor scratch near lecture hall block a,sky blue,lecture hall block a,2026-11-13 21:00,watch,sky blue watch digital display minor scratch found at lecture hall block a,sky blue,lecture hall block a,2026-11-12 16:44
+hard_0507,hard,0,lunchbox,grey lunchbox microwave safe rectangular box near library,grey,library,2026-12-07 16:15,lunchbox,grey lunchbox microwave safe rectangular box found at library,grey,library,2026-12-04 21:53
+hard_0508,hard,1,laptop,"grey laptop, small dent near hinge, probably near hostel gate",grey,hostel gate,2026-12-08 13:15,macbook,"macbook, stickers style, found inside hostel lobby",,hostel lobby,2026-12-08 14:45
+hard_0509,hard,0,notebook,peach notebook spiral bound ruled pages near library entrance,peach,library entrance,2026-11-30 11:45,laptop,peach laptop 14 inch metal body outside library entrance,peach,library entrance,2026-11-30 12:15
+hard_0510,hard,1,,i lost my gold watchs strap in gym,gold,gym,2026-11-03 16:00,,found gold strap for watch at gym,gold,gym,2026-11-04 03:32
+hard_0511,hard,0,,i lost my gold laptops sleeve in central courtyard benches,gold,central courtyard benches,2026-12-07 13:15,,i found a gold laptop's battery in central courtyard benches,gold,central courtyard benches,2026-12-07 15:37
+hard_0512,hard,0,,i lost my sky blue laptops charger in block a,sky blue,block a,2026-11-10 12:45,,i found a sky blue laptop's keyboard in block a,sky blue,block a,2026-11-10 14:45
+hard_0513,hard,0,notebook,brown notebook sticky notes sticking out near reading hall library,brown,reading hall library,2026-11-06 09:00,laptop,brown laptop 14 inch metal body outside reading hall library,brown,reading hall library,2026-11-06 11:49
+hard_0514,hard,0,water bottle,red water bottle wide mouth flip cap near main gate,red,main gate,2026-12-08 15:30,water bottle,red water bottle wide mouth flip cap found at main gate,red,main gate,2026-12-07 11:57
+hard_0515,hard,1,usb drive,"navy usb drive, attached to red string, probably near gym entrance",navy,gym entrance,2026-11-06 18:15,flash drive,"navy flash drive, scratched style, picked up near gym locker area",navy,gym locker area,2026-11-06 17:51
+hard_0516,hard,0,,i lost a stylus's projector in parking lot,,parking lot,,,i found a projector in engineering annex,,engineering annex,
+hard_0517,hard,0,umbrella,black umbrella lightweight travel size near auditorium lobby,black,auditorium lobby,2026-11-01 13:45,umbrella,crimson umbrella lightweight travel size outside auditorium lobby,crimson,auditorium lobby,2026-11-01 16:12
+hard_0518,hard,1,wallet,"tan wallet, fabric velcro pouch inside, probably near dorm",tan,dorm,2026-11-03 14:00,cardholder,"cardholder, zippered style, picked up near dorm",,dorm,2026-11-04 14:00
+hard_0519,hard,1,,i lost a dark green drone,dark green,,2026-11-13 16:15,,i found a dark green drone,dark green,,2026-11-14 09:12
+hard_0520,hard,0,water bottle,red water bottle matte finish with dent on base near garden,red,garden,2026-12-02 11:00,umbrella,red umbrella compact folding windproof outside garden,red,garden,2026-12-02 12:44
+hard_0521,hard,0,water bottle,cream water bottle metal screw lid near cafeteria,cream,cafeteria,2026-12-01 18:00,water bottle,cream water bottle metal screw lid found at cafeteria,cream,cafeteria,2026-11-29 15:03
+hard_0522,hard,1,usb drive,"navy usb drive, attached to red string, probably near block a",navy,block a,2026-11-24 12:00,,"pndrive, scratched style, picked up near block a",,block a,2026-11-26 16:00
+hard_0523,hard,0,,i lost a drone's drone in audi,,audi,,,i found a drone in engineering annex,,engineering annex,
+hard_0524,hard,1,,i lost my blue laptop's 8 gb ram in library,blue,library,2026-11-16 20:15,,found blue 8 gb ram for laptop at library,blue,library,2026-11-17 20:11
+hard_0525,hard,1,,i lost my yellow watchs strap in audi,yellow,audi,2026-12-01 08:15,,found yellow strap for watch at audi,yellow,audi,2026-12-02 04:52
+hard_0526,hard,0,wallet,sky blue wallet bifold leather zip pocket near seminar hall,sky blue,seminar hall,2026-11-26 14:15,id card,sky blue id card magnetic swipe strip outside seminar hall,sky blue,seminar hall,2026-11-26 16:21
+hard_0527,hard,0,,i lost my phone's screen protector in library entrance,,library entrance,2026-12-06 10:00,,i found a phone's case in library entrance,,library entrance,2026-12-06 13:03
+hard_0528,hard,0,,i lost a projector's speaker in campus gate,,campus gate,,,i found a speaker in city bus stand,,city bus stand,
+hard_0529,hard,0,keys,off-white keys silver keyring with tag near block a,off-white,block a,2026-11-26 18:30,keys,off-white keys silver keyring with tag found at block a,off-white,block a,2026-11-26 07:44
+hard_0530,hard,1,keys,"green keys, rubber anime keychain attached, probably near gym locker area",,gym locker area,2026-12-10 18:45,key,"dark green key, with style, spotted at gym locker area",dark green,gym locker area,2026-12-11 00:45
+hard_0531,hard,0,,i lost my pink phone's cable in food court,pink,food court,2026-11-24 12:00,,i found a pink phone's battery in food court,pink,food court,2026-11-24 15:07
+hard_0532,hard,1,,i lost a fan's tripod near cafeteria,,cafeteria,2026-11-29 20:15,,i found a fan's tripod near cafeteria,,cafeteria,2026-11-30 18:56
+hard_0533,hard,1,,i lost my tan laptop 8 gb ram in seminar hall,tan,seminar hall,2026-11-23 15:45,,found tan 8 gb ram for laptop at seminar hall,tan,seminar hall,2026-11-23 20:23
+hard_0534,hard,0,notebook,off-white notebook name on first page near sports complex,off-white,sports complex,2026-11-11 14:00,notebook,yellow notebook name on first page outside sports complex,yellow,sports complex,2026-11-11 15:10
+hard_0535,hard,0,watch,red watch silicone sport strap near canteen counter,red,canteen counter,2026-11-15 08:30,keys,red keys silver keyring with tag outside canteen counter,red,canteen counter,2026-11-15 08:52
+hard_0536,hard,1,,i lost a speaker near main gate,,main gate,,,i found a speaker near main gate,,main gate,
+hard_0537,hard,1,glasses,"beige glasses, anti-glare lens, probably near hostel gate",beige,hostel gate,2026-11-19 12:00,,"spectacles, nose style, turned in from dorm",,dorm,2026-11-19 13:30
+hard_0538,hard,1,jacket,"dark green jacket, denim collar button style, probably near courtyard",dark green,courtyard,2026-11-20 19:00,,"sweater, front style, spotted at courtyard",,,2026-11-21 19:00
+hard_0539,hard,0,watch,dark green watch fitness tracker style near main gate security,dark green,main gate security,2026-11-11 10:30,keys,dark green keys two metal keys on brass ring outside main gate security,dark green,main gate security,2026-11-11 12:28
+hard_0540,hard,1,notebook,"grey notebook, name on first page, probably near main gate",,main gate,2026-11-16 17:45,textbook,"grey textbok, sticky style, spotted at main gate security",grey,main gate security,2026-11-17 17:45
+hard_0541,hard,1,,i lost a tripod,,,2026-12-01 13:15,,i found a tripod,,,2026-12-01 23:50
+hard_0542,hard,0,usb drive,grey usb drive metal swivel 64gb drive near hostel gate,grey,hostel gate,2026-11-27 12:45,earbuds,grey earbuds carabiner clip on case outside hostel gate,grey,hostel gate,2026-11-27 13:32
+hard_0543,hard,1,,"off-white wallet, slim magnetic snap, probably near main gate security",off-white,main gate security,2026-11-17 20:45,,"off-white cardholder, zippered style, spotted at campus gate",off-white,campus gate,2026-11-20 00:45
+hard_0544,hard,1,,i lost my green earbudss case in hostel lobby,green,hostel lobby,2026-11-04 16:45,,found green case for earbuds at hostel lobby,green,hostel lobby,2026-11-04 23:30
+hard_0545,hard,0,calculator,cream calculator scientific dual line display near seminar hall,cream,seminar hall,2026-11-20 13:45,calculator,maroon calculator scientific dual line display outside seminar hall,maroon,seminar hall,2026-11-20 17:31
+hard_0546,hard,1,watch,"tan watch, silicone sport strap, probably near garden",tan,garden,2026-11-05 20:15,,"tan smartwatch, fitness style, picked up near courtyard",tan,courtyard,2026-11-09 04:15
+hard_0547,hard,1,usb drive,"dark usb drive, dual usb-c and usb-a connector, probably near hostel lobby",dark,hostel lobby,2026-11-13 18:45,flash drive,"flash drive, scratched style, found outside hostel",,,2026-11-14 00:45
+hard_0548,hard,1,,"dark blue jacket, zip-up fleece lining, probably near block a",,block a,2026-11-01 15:45,hoodie,"blue hoodie, denim style, spotted at block a corridor",blue,block a corridor,2026-11-01 21:45
+hard_0549,hard,1,laptop,"green laptop, with matte screen film, probably near library",green,library,2026-12-01 14:15,macbook,"macbook, inside style, found outside library",,library,2026-12-02 14:15
+hard_0550,hard,1,,i lost a tripod's drone near reading hall library,,reading hall library,,,i found a tripod's drone near reading hall library,,reading hall library,
+hard_0551,hard,1,water bottle,"pink water bottle, wide mouth flip cap, probably near gym locker area",pink,gym locker area,2026-11-03 22:15,tumbler,"rose tumbler, metal style, picked up near sports complex",rose,sports complex,2026-11-04 22:15
+hard_0552,hard,1,,i lost a olive fan,olive,,,,i found a olive fan,olive,,
+hard_0553,hard,0,calculator,sky blue calculator solar strip at top near auditorium lobby,sky blue,auditorium lobby,2026-11-05 09:15,calculator,sky blue calculator name scratched on back at block a corridor,sky blue,block a,2026-11-25 09:15
+hard_0554,hard,1,glasses,"red glasses, thin metal frame, probably near canteen",red,canteen,2026-11-13 21:00,,"sunglasses, anti-glare style, spotted at cafeteria",,cafeteria,2026-11-17 05:00
+hard_0555,hard,0,lunchbox,metallic lunchbox rubber gasket inside near parking lot,metallic,parking lot,2026-11-20 22:15,water bottle,metallic water bottle matte finish with dent on base outside parking lot,metallic,parking lot,2026-11-20 22:33
+hard_0556,hard,0,backpack,charcoal backpack waterproof rain cover near parking,charcoal,parking,2026-11-19 08:15,backpack,yellow backpack waterproof rain cover outside parking,yellow,parking,2026-11-19 11:42
+hard_0557,hard,0,,i lost my earbudss cable in parking,,parking,2026-11-17 12:15,,i found a earbuds's case in parking,,parking,2026-11-17 13:54
+hard_0558,hard,1,id card,"peach id card, holder with metal clip, probably near gym",peach,gym,2026-12-09 15:00,student id,"student id, campus style, spotted at gym entrance",,gym entrance,2026-12-09 21:00
+hard_0559,hard,1,,i lost my grey laptops 8 gb ram in gym entrance,grey,gym entrance,2026-12-05 18:00,,found grey 8 gb ram for laptop at gym entrance,grey,gym entrance,2026-12-06 05:19
+hard_0560,hard,0,,i lost my khaki watchs strap in library entrance,khaki,library entrance,2026-11-15 14:30,,i found a khaki watch's charger in library entrance,khaki,library entrance,2026-11-15 16:24
+hard_0561,hard,1,,i lost my black laptops 8 gb ram in main gate security,black,main gate security,2026-11-05 17:15,,found black 8 gb ram for laptop at main gate security,black,main gate security,2026-11-05 18:41
+hard_0562,hard,0,,i lost a guitar's capacitor in hostel gate,,hostel gate,,,i found a capacitor in north campus block,,north campus block,
+hard_0563,hard,0,,i lost a speaker's tripod in canteen counter,,canteen counter,,,i found a tripod in city bus stand,,city bus stand,
+hard_0564,hard,1,lunchbox,"pink lunchbox, microwave safe rectangular box, probably near parking lot",,parking lot,2026-11-13 14:00,box,"rose box, rubber style, found inside parking",rose,parking,2026-11-15 18:00
+hard_0565,hard,0,,i lost a speaker's projector in main gate security,,main gate security,,,i found a projector in engineering annex,,engineering annex,
+hard_0566,hard,0,water bottle,green water bottle insulated stainless steel near garden,green,garden,2026-12-07 11:15,water bottle,charcoal water bottle insulated stainless steel outside garden,charcoal,garden,2026-12-07 11:50
+hard_0567,hard,0,charger,dark charger labelled with initials near audi,dark,audi,2026-12-04 09:45,phone,dark phone cracked corner on screen protector outside audi,dark,audi,2026-12-04 10:11
+hard_0568,hard,0,laptop,peach laptop with matte screen film near library 2nd floor,peach,library 2nd floor,2026-11-23 15:30,notebook,peach notebook sticky notes sticking out outside library 2nd floor,peach,library 2nd floor,2026-11-23 17:15
+hard_0569,hard,0,laptop,olive laptop usb dongle plugged in near bus stop,olive,campus gate,2026-11-04 18:15,laptop,olive laptop stickers on top lid at sports complex,olive,sports complex,2026-11-13 18:15
+hard_0570,hard,1,,i lost my black laptop keyboard in lab,black,lab,2026-12-02 10:15,,found black keyboard for laptop at lab,black,lab,2026-12-02 14:45
+hard_0571,hard,1,water bottle,"crimson water bottle, wide mouth flip cap, probably near campus gate",crimson,campus gate,2026-12-10 10:30,tumbler,"tumbler, 750ml style, picked up near campus gate",,campus gate,
+hard_0572,hard,1,,i lost a gold capacitor near library 2nd floor,gold,library 2nd floor,2026-12-03 17:30,,i found a gold capacitor near library 2nd floor,gold,library 2nd floor,2026-12-04 08:50
+hard_0573,hard,0,earbuds,pink earbuds small scratch on lid near electronics lab,pink,electronics lab,2026-12-03 16:45,usb drive,pink usb drive dual usb-c and usb-a connector outside electronics lab,pink,electronics lab,2026-12-03 19:36
+hard_0574,hard,1,backpack,"yellow backpack, two side mesh pockets, probably near bike parking",,bike parking,2026-12-03 21:45,rucksack,"yellow rucksack, broken style, found inside parking lot",yellow,parking lot,2026-12-04 21:45
+hard_0575,hard,1,,"olive water bottle, metal screw lid, probably near quad",,quad,2026-11-05 16:45,,"thermos, with style, spotted at courtyard",,courtyard,2026-11-05 16:21
+hard_0576,hard,0,lunchbox,dark lunchbox insulated zip lunch bag near library steps,dark,library steps,2026-12-09 15:15,lunchbox,orange lunchbox insulated zip lunch bag outside library steps,orange,library steps,2026-12-09 17:14
+hard_0577,hard,0,watch,sky blue watch magnetic loop band near parking,sky blue,bike parking,2026-11-01 19:30,watch,sky blue watch silicone sport strap at hostel lobby,sky blue,dorm,2026-11-12 19:30
+hard_0578,hard,0,watch,maroon watch round metal dial near reading hall library,maroon,reading hall library,2026-11-26 08:15,watch,matte black watch round metal dial outside reading hall library,matte black,reading hall library,2026-11-26 11:06
+hard_0579,hard,0,laptop,gold laptop stickers on top lid near gym entrance,gold,gym,2026-11-07 18:15,laptop,gold laptop stickers on top lid at hostel gate,gold,hostel lobby,2026-11-23 18:15
+hard_0580,hard,1,jacket,"pink jacket, light windbreaker, probably near sports complex",pink,sports complex,2026-11-10 08:00,,"pink sweater, medium style, picked up near sports complex",pink,sports complex,2026-11-11 08:00
+hard_0581,hard,1,,i lost a guitar's router,,,,,i found a guitar's router,,,
+hard_0582,hard,1,earbuds,"grey earbuds, wireless charging case, probably near block a corridor",grey,block a corridor,2026-11-29 16:00,earphones,"grey earphones, bluetooth style, picked up near block a",grey,,2026-11-29 15:36
+hard_0583,hard,1,wallet,"green wallet, worn edges and small button, probably near hostel gate",,hostel gate,2026-11-06 09:00,purse,"olive purse, slim style, found inside hostel gate",olive,hostel gate,
+hard_0584,hard,0,wallet,charcoal wallet zippered coin slot near parking lot,charcoal,parking lot,2026-11-06 15:30,wallet,charcoal wallet zippered coin slot found at parking lot,charcoal,parking lot,2026-11-04 19:12
+hard_0585,hard,0,,i lost a capacitor's drone in hostel,,hostel,,,i found a drone in north campus block,,north campus block,
+hard_0586,hard,1,,i lost my dark earbudss case in courtyard,dark,courtyard,2026-11-27 11:30,,found dark case for earbuds at courtyard,dark,courtyard,2026-11-27 20:37
+hard_0587,hard,1,,i lost my olive water bottle cap in cafeteria,olive,cafeteria,2026-12-08 22:15,,found olive cap for water bottle at cafeteria,olive,cafeteria,2026-12-09 13:03
+hard_0588,hard,0,,i lost a speaker's capacitor in library steps,,library steps,,,i found a capacitor in north campus block,,north campus block,
+hard_0589,hard,0,,i lost my gray water bottles strap in auditorium lobby,gray,auditorium lobby,2026-11-03 19:15,,i found a gray water bottle's cap in auditorium lobby,gray,auditorium lobby,2026-11-03 22:58
+hard_0590,hard,0,id card,peach id card clear plastic holder near cafeteria tables,peach,cafeteria tables,2026-11-08 10:30,id card,silver id card clear plastic holder outside cafeteria tables,silver,cafeteria tables,2026-11-08 11:25
+hard_0591,hard,0,glasses,white glasses nose pad slightly bent near gym entrance,white,gym entrance,2026-12-07 17:45,glasses,white glasses lightweight tortoiseshell frame at library entrance,white,library entrance,2026-12-23 17:45
+hard_0592,hard,1,,"gold laptop, stickers on top lid, probably near reading hall library",,reading hall library,2026-11-21 19:15,,"macbook, usb style, found inside library steps",,library steps,2026-11-21 18:51
+hard_0593,hard,1,,i lost my red laptops 8 gb ram in auditorium lobby,red,auditorium lobby,2026-12-08 22:45,,found red 8 gb ram for laptop at auditorium lobby,red,auditorium lobby,2026-12-09 19:14
+hard_0594,hard,0,umbrella,olive umbrella wooden curved handle near gym,olive,gym,2026-11-25 10:15,umbrella,blue umbrella wooden curved handle outside gym,blue,gym,2026-11-25 13:44
+hard_0595,hard,1,,i lost a tripod near campus gate,,campus gate,,,i found a tripod,,,
+hard_0596,hard,0,wallet,dark wallet zippered coin slot near parking,dark,parking,2026-11-19 19:30,wallet,dark wallet zippered coin slot found at parking,dark,parking,2026-11-17 07:29
+hard_0597,hard,0,jacket,maroon jacket denim collar button style near auditorium lobby,maroon,auditorium lobby,2026-11-10 15:00,backpack,maroon backpack two side mesh pockets outside auditorium lobby,maroon,auditorium lobby,2026-11-10 16:42
+hard_0598,hard,0,,i lost my water bottles cap in bike parking,,bike parking,2026-11-05 12:15,,i found a water bottle's strap in bike parking,,bike parking,2026-11-05 13:45
+hard_0599,hard,0,,i lost a stylus's capacitor in main gate security,,main gate security,,,i found a capacitor in railway station,,railway station,
+hard_0600,hard,0,umbrella,pink umbrella inside fabric sleeve near lab block,pink,lab block,2026-12-10 16:15,water bottle,pink water bottle metal screw lid outside lab block,pink,lab block,2026-12-10 18:01
+hard_0601,hard,1,,i lost my phone battery in bike parking,,bike parking,2026-11-18 21:30,,found battery for phone at bike parking,,bike parking,2026-11-19 07:25
+hard_0602,hard,0,notebook,brown notebook physics formulas written inside near garden,brown,garden,2026-12-11 11:15,laptop,brown laptop stickers on top lid outside garden,brown,garden,2026-12-11 12:43
+hard_0603,hard,1,,i lost a capacitor,,,,,i found a capacitor,,,
+hard_0604,hard,0,usb drive,sky blue usb drive tiny capless usb stick near hostel gate,sky blue,hostel gate,2026-11-20 10:00,usb drive,orange usb drive tiny capless usb stick outside hostel gate,orange,hostel gate,2026-11-20 13:03
+hard_0605,hard,0,,i lost a router's guitar in hostel,,hostel,,,i found a guitar in railway station,,railway station,
+hard_0606,hard,1,,"rose id card, holder with metal clip, probably near audi",rose,audi,2026-11-09 22:30,student id,"pink studen id, campus style, found outside auditorium lobby",pink,auditorium lobby,2026-11-13 06:30
+hard_0607,hard,1,earbuds,"crimson earbuds, bluetooth neckband style, probably near block a 1st floor",crimson,block a 1st floor,2026-12-04 20:15,,"headphnes, small style, picked up near block a corridor",,block a corridor,2026-12-08 04:15
+hard_0608,hard,1,laptop,"green laptop, usb dongle plugged in, probably near hostel",,hostel,2026-12-04 10:45,macbook,"macbook, inside style, turned in from hostel",,hostel,2026-12-04 12:15
+hard_0609,hard,0,umbrella,silver umbrella inside fabric sleeve near quad,silver,quad,2026-11-22 11:00,water bottle,silver water bottle wide mouth flip cap outside quad,silver,quad,2026-11-22 13:20
+hard_0610,hard,1,,i lost a beige fan,beige,,2026-11-29 21:15,,i found a beige fan,beige,,2026-11-30 12:13
+hard_0611,hard,1,charger,"brown charger, tiny scratch near prongs, probably near auditorium",,auditorium,2026-11-19 21:15,,"adapter, black style, found inside auditorium",,,2026-11-22 01:15
+hard_0612,hard,0,watch,khaki watch fitness tracker style near campus gate,khaki,bus stop,2026-11-21 19:45,watch,khaki watch fitness tracker style at block a 1st floor,khaki,block a,2026-11-29 19:45
+hard_0613,hard,0,usb drive,maroon usb drive attached to red string near quad,maroon,central courtyard benches,2026-11-17 12:15,usb drive,maroon usb drive metal swivel 64gb drive at dorm,maroon,hostel gate,2026-12-06 12:15
+hard_0614,hard,1,,i lost a stylus,,,2026-11-03 08:30,,i found a stylus,,,2026-11-03 11:09
+hard_0615,hard,0,usb drive,dark usb drive metal swivel 64gb drive near library,dark,library,2026-11-07 18:15,usb drive,dark usb drive metal swivel 64gb drive found at library,dark,library,2026-11-04 20:43
+hard_0616,hard,1,charger,"rose charger, compact 65w dual port, probably near library",rose,library,2026-12-10 11:30,adapter,"adapter, black style, turned in from library steps",,library steps,
+hard_0617,hard,0,,i lost a projector's fan in campus gate,,campus gate,,,i found a fan in north campus block,,north campus block,
+hard_0618,hard,1,,"dark blue keys, two metal keys on brass ring, probably near computer lab",dark blue,computer lab,2026-12-09 21:00,keychain,"dark blue keychain, three style, found outside lab block",dark blue,lab block,
+hard_0619,hard,0,lunchbox,dark green lunchbox plastic snap lock lid near dorm,dark green,hostel gate,2026-11-28 13:15,lunchbox,dark green lunchbox insulated zip lunch bag at food court,dark green,canteen counter,2026-12-10 13:15
+hard_0620,hard,1,charger,"white charger, braided white cable wrapped, probably near campus gate",white,campus gate,2026-11-12 14:30,adapter,"adapter, fast style, turned in from campus gate",,campus gate,2026-11-15 22:30
+hard_0621,hard,1,,i lost a tripod's speaker,,,,,i found a tripod's speaker,,,
+hard_0622,hard,1,lunchbox,"charcoal lunchbox, microwave safe rectangular box, probably near block a 1st floor",charcoal,block a 1st floor,2026-11-23 20:45,tiffin,"tifin, stainless style, turned in from block a",,,2026-11-24 20:45
+hard_0623,hard,1,,i lost a guitar's tripod,,,,,i found a guitar's tripod,,,
+hard_0624,hard,0,,i lost a capacitor's stylus in central courtyard benches,,central courtyard benches,,,i found a stylus in engineering annex,,engineering annex,
+hard_0625,hard,1,,i lost my maroon laptop's keyboard in library entrance,maroon,library entrance,2026-11-22 15:15,,found maroon keyboard for laptop at library entrance,maroon,library entrance,2026-11-22 17:53
+hard_0626,hard,1,usb drive,"pink usb drive, scratched silver casing, probably near lab",pink,lab,2026-11-17 22:00,pendrive,"pendrive, label style, found inside computer lab",,computer lab,
+hard_0627,hard,0,helmet,gold helmet reflective stripe on back near block a corridor,gold,block a corridor,2026-11-10 09:15,helmet,gold helmet reflective stripe on back found at block a corridor,gold,block a corridor,2026-11-08 17:47
+hard_0628,hard,0,helmet,crimson helmet reflective stripe on back near auditorium lobby,crimson,auditorium lobby,2026-11-28 21:00,helmet,olive helmet reflective stripe on back outside auditorium lobby,olive,auditorium lobby,2026-11-29 00:46
+hard_0629,hard,0,,i lost a tv's drone in block a corridor,,block a corridor,,,i found a drone in city bus stand,,city bus stand,
+hard_0630,hard,0,wallet,matte black wallet worn edges and small button near seminar hall,matte black,seminar hall,2026-12-02 20:45,wallet,matte black wallet worn edges and small button found at seminar hall,matte black,seminar hall,2026-11-29 21:46
+hard_0631,hard,0,id card,black id card clear plastic holder near gym,black,gym,2026-11-05 19:45,wallet,black wallet contains student transit card outside gym,black,gym,2026-11-05 20:32
+hard_0632,hard,1,keys,"gray keys, with mini flashlight tag, probably near lab corridor",gray,lab corridor,2026-12-09 19:00,,"silver keychain, two style, spotted at electronics lab",silver,electronics lab,2026-12-10 01:00
+hard_0633,hard,0,laptop,black laptop with matte screen film near bus stop,black,bus stop,2026-12-03 08:30,laptop,black laptop with matte screen film found at bus stop,black,bus stop,2026-12-01 13:23
+hard_0634,hard,1,,"gold charger, labelled with initials, probably near auditorium lobby",gold,auditorium lobby,2026-11-04 10:30,adapter,"adapter, black style, turned in from auditorium",,,2026-11-06 14:30
+hard_0635,hard,1,wallet,"yellow wallet, bifold leather zip pocket, probably near auditorium",,auditorium,2026-11-26 21:15,,"cardholder, fabric style, found outside auditorium lobby",,auditorium lobby,2026-11-30 05:15
+hard_0636,hard,0,,i lost my laptops 8 gb ram in cafeteria,,cafeteria,2026-12-07 21:15,,i found a laptop's cover in cafeteria,,cafeteria,2026-12-07 23:11
+hard_0637,hard,1,,i lost my earbudss case in block a corridor,,block a corridor,2026-11-19 11:15,,found case for earbuds at block a corridor,,block a corridor,2026-11-19 21:22
+hard_0638,hard,0,,i lost my dark green laptop's 8 gb ram in electronics lab,dark green,electronics lab,2026-11-05 17:15,,i found a dark green laptop's cover in electronics lab,dark green,electronics lab,2026-11-05 20:08
+hard_0639,hard,0,keys,maroon keys rubber anime keychain attached near main gate,maroon,main gate,2026-11-29 11:45,keys,sky blue keys rubber anime keychain attached outside main gate,sky blue,main gate,2026-11-29 14:07
+hard_0640,hard,0,charger,metallic charger labelled with initials near library steps,metallic,library steps,2026-12-03 17:45,charger,metallic charger compact 65w dual port at block a 1st floor,metallic,block a corridor,2026-12-15 17:45
+hard_0641,hard,0,,i lost my laptop's cover in lab corridor,,lab corridor,2026-11-05 20:45,,i found a laptop's 8 gb ram in lab corridor,,lab corridor,2026-11-05 22:09
+hard_0642,hard,1,phone,"peach phone, dual camera back, probably near food court",peach,food court,2026-11-10 21:15,,"peach iphone, tempered style, picked up near canteen counter",peach,canteen counter,2026-11-10 20:51
+hard_0643,hard,0,,i lost my phones battery in hostel,,hostel,2026-11-21 21:45,,i found a phone's cable in hostel,,hostel,2026-11-21 23:10
+hard_0644,hard,0,watch,navy watch leather strap buckle clasp near hostel gate,navy,hostel gate,2026-11-22 11:00,watch,navy watch leather strap buckle clasp found at hostel gate,navy,hostel gate,2026-11-20 14:42
+hard_0645,hard,1,water bottle,"blue water bottle, with carrying loop, probably near dorm",blue,dorm,2026-11-26 21:00,bottle,"sky blue bottle, wide style, found outside hostel gate",sky blue,hostel gate,2026-11-27 21:00
+hard_0646,hard,0,watch,crimson watch round metal dial near audi,crimson,audi,2026-11-17 16:00,watch,crimson watch round metal dial found at audi,crimson,audi,2026-11-15 16:41
+hard_0647,hard,0,wallet,brown wallet zippered coin slot near lecture hall block a,brown,lecture hall block a,2026-11-21 20:45,glasses,brown glasses rectangular prescription frame outside lecture hall block a,brown,lecture hall block a,2026-11-21 23:42
+hard_0648,hard,1,,i lost a silver projector near library steps,silver,library steps,,,i found a silver projector near library steps,silver,library steps,
+hard_0649,hard,0,water bottle,beige water bottle metal screw lid near hostel gate,beige,hostel gate,2026-11-10 19:30,water bottle,beige water bottle metal screw lid found at hostel gate,beige,hostel gate,2026-11-09 13:14
+hard_0650,hard,0,id card,beige id card holder with metal clip near hostel gate,beige,dorm,2026-11-30 09:45,id card,beige id card campus access smart card at lecture hall block a,beige,lecture hall block a,2026-12-10 09:45
+hard_0651,hard,0,,i lost my dark green laptops sleeve in auditorium lobby,dark green,auditorium lobby,2026-11-02 13:30,,i found a dark green laptop's battery in auditorium lobby,dark green,auditorium lobby,2026-11-02 16:08
+hard_0652,hard,1,earbuds,"off-white earbuds, carabiner clip on case, probably near library steps",off-white,library steps,2026-11-02 21:15,headphones,"off-white headphones, small style, found outside library 2nd floor",off-white,library 2nd floor,2026-11-06 05:15
+hard_0653,hard,1,id card,"gold id card, magnetic swipe strip, probably near canteen counter",gold,canteen counter,2026-11-12 17:15,badge,"yellow badge, campus style, spotted at food court",yellow,food court,2026-11-16 01:15
+hard_0654,hard,0,laptop,pink laptop stickers on top lid near parking lot,pink,parking lot,2026-11-17 08:00,laptop,crimson laptop stickers on top lid outside parking lot,crimson,parking lot,2026-11-17 11:36
+hard_0655,hard,1,lunchbox,"tan lunchbox, microwave safe rectangular box, probably near lab block",tan,lab block,2026-11-11 09:00,,"tan box, insulated style, turned in from electronics lab",tan,electronics lab,2026-11-11 15:00
+hard_0656,hard,1,,i lost my dark green phone's battery in library steps,dark green,library steps,2026-11-23 15:45,,found dark green battery for phone at library steps,dark green,library steps,2026-11-24 01:00
+hard_0657,hard,0,wallet,dark green wallet zippered coin slot near auditorium,dark green,auditorium,2026-11-20 08:00,id card,dark green id card magnetic swipe strip outside auditorium,dark green,auditorium,2026-11-20 10:41
+hard_0658,hard,1,usb drive,"blue usb drive, dual usb-c and usb-a connector, probably near parking",blue,parking,2026-12-08 13:45,,"pendrive, tiny style, picked up near parking",,parking,2026-12-11 21:45
+hard_0659,hard,1,,"pink wallet, contains student transit card, probably near dorm",pink,dorm,2026-11-02 16:00,purse,"purse, zippered style, turned in from hostel lobby",,hostel lobby,2026-11-04 20:00
+hard_0660,hard,1,usb drive,"off-white usb drive, scratched silver casing, probably near courtyard",,courtyard,2026-12-02 18:00,pendrive,"cream pendrive, attached style, spotted at quad",cream,quad,2026-12-06 02:00
+hard_0661,hard,1,,i lost a tv's projector near hostel,,hostel,2026-11-30 18:15,,i found a tv's projector near hostel,,hostel,2026-11-30 22:58
+hard_0662,hard,1,,i lost a stylus's capacitor near food court,,food court,,,i found a stylus's capacitor near food court,,food court,
+hard_0663,hard,1,phone,"tan phone, silicone protective case, probably near cafeteria",tan,cafeteria,2026-11-12 13:00,smartphone,"smartphone, dual style, turned in from food court",,food court,2026-11-14 17:00
+hard_0664,hard,1,,i lost my laptop 8 gb ram in hostel gate,,hostel gate,2026-12-08 19:45,,found 8 gb ram for laptop at hostel gate,,hostel gate,2026-12-09 03:34
+hard_0665,hard,1,charger,"pink charger, tiny scratch near prongs, probably near courtyard",pink,courtyard,2026-11-03 08:30,adapter,"adapter, labelled style, turned in from courtyard",,courtyard,2026-11-03 10:00
+hard_0666,hard,0,notebook,green notebook spiral bound ruled pages near block a 1st floor,green,block a 1st floor,2026-11-15 10:15,laptop,green laptop small dent near hinge outside block a 1st floor,green,block a 1st floor,2026-11-15 11:00
+hard_0667,hard,0,phone,silver phone tempered glass guard near audi,silver,auditorium,2026-11-16 17:45,phone,silver phone tempered glass guard at canteen counter,silver,canteen,2026-11-26 17:45
+hard_0668,hard,1,,i lost my orange laptop's battery in library 2nd floor,orange,library 2nd floor,2026-11-03 13:45,,found orange battery for laptop at library 2nd floor,orange,library 2nd floor,2026-11-03 17:10
+hard_0669,hard,1,,i lost my laptop's 8 gb ram in campus gate,,campus gate,2026-11-01 14:00,,found 8 gb ram for laptop at campus gate,,campus gate,2026-11-01 14:44
+hard_0670,hard,1,,i lost my orange phone screen protector in parking lot,orange,parking lot,2026-12-11 14:15,,found orange screen protector for phone at parking lot,orange,parking lot,2026-12-11 19:00
+hard_0671,hard,0,charger,khaki charger tiny scratch near prongs near auditorium lobby,khaki,auditorium lobby,2026-12-04 19:30,charger,khaki charger tiny scratch near prongs found at auditorium lobby,khaki,auditorium lobby,2026-12-02 23:57
+hard_0672,hard,0,water bottle,grey water bottle with campus sticker on side near bus stop,grey,bus stop,2026-11-28 10:00,water bottle,orange water bottle with campus sticker on side outside bus stop,orange,bus stop,2026-11-28 12:53
+hard_0673,hard,1,jacket,"brown jacket, light windbreaker, probably near auditorium lobby",brown,auditorium lobby,2026-11-29 22:15,hoodie,"tan hoodie, zip-up style, found outside auditorium",tan,auditorium,2026-11-30 22:15
+hard_0674,hard,1,,i lost my watch's strap in canteen counter,,canteen counter,2026-11-08 17:15,,found strap for watch at canteen counter,,canteen counter,2026-11-09 06:05
+hard_0675,hard,1,,i lost a fan near library,,library,2026-11-25 08:30,,i found a fan near library,,library,2026-11-25 13:01
+hard_0676,hard,0,,i lost my laptops cover in courtyard,,courtyard,2026-11-20 18:30,,i found a laptop's 8 gb ram in courtyard,,courtyard,2026-11-20 20:05
+hard_0677,hard,1,,i lost a projector's projector near parking,,parking,2026-11-08 18:30,,i found a projector's projector,,,2026-11-09 16:36
+hard_0678,hard,0,notebook,beige notebook name on first page near gym,beige,gym,2026-12-11 11:15,notebook,maroon notebook name on first page outside gym,maroon,gym,2026-12-11 14:57
+hard_0679,hard,1,id card,"beige id card, clear plastic holder, probably near library",beige,library,2026-11-14 08:00,badge,"cream badge, magnetic style, found outside library entrance",cream,library entrance,2026-11-14 14:00
+hard_0680,hard,0,wallet,red wallet zippered coin slot near lecture hall block a,red,lecture hall block a,2026-11-07 17:15,wallet,red wallet contains student transit card at gym locker area,red,gym,2026-11-16 17:15
+hard_0681,hard,0,,i lost a capacitor's tripod in auditorium lobby,,auditorium lobby,,,i found a tripod in city bus stand,,city bus stand,
+hard_0682,hard,1,,i lost a red drone near bike parking,red,bike parking,2026-11-08 10:45,,i found a red drone near bike parking,red,bike parking,2026-11-09 02:43
+hard_0683,hard,0,,i lost a tv's tripod in garden,,garden,,,i found a tripod in engineering annex,,engineering annex,
+hard_0684,hard,1,,i lost a white guitar's tv near canteen counter,white,canteen counter,2026-12-06 19:00,,i found a white guitar's tv,white,,2026-12-06 22:34
+hard_0685,hard,0,,i lost my orange earbudss case in quad,orange,quad,2026-11-25 15:45,,i found a orange earbuds's cable in quad,orange,quad,2026-11-25 17:25
+hard_0686,hard,0,backpack,brown backpack canvas straps with pin badge near auditorium lobby,brown,auditorium lobby,2026-12-05 14:00,jacket,brown jacket zip-up fleece lining outside auditorium lobby,brown,auditorium lobby,2026-12-05 15:39
+hard_0687,hard,0,jacket,off-white jacket denim collar button style near seminar hall,off-white,seminar hall,2026-11-24 15:30,backpack,off-white backpack broken front zipper pull outside seminar hall,off-white,seminar hall,2026-11-24 17:17
+hard_0688,hard,1,id card,"off-white id card, magnetic swipe strip, probably near courtyard",off-white,courtyard,2026-11-26 18:45,student id,"student id, campus style, found outside central courtyard benches",,central courtyard benches,2026-11-27 18:45
+hard_0689,hard,1,phone,"brown phone, silicone protective case, probably near sports complex",,sports complex,2026-11-21 15:45,iphone,"khaki iphone, tempered style, found inside gym entrance",khaki,gym entrance,2026-11-21 17:15
+hard_0690,hard,1,,i lost my laptop 8 gb ram in canteen counter,,canteen counter,2026-12-04 10:30,,found 8 gb ram for laptop at canteen counter,,canteen counter,2026-12-05 09:57
+hard_0691,hard,0,,i lost a capacitor's speaker in parking gate,,parking gate,,,i found a speaker in science block,,science block,
+hard_0692,hard,0,,i lost a capacitor's stylus in main gate security,,main gate security,,,i found a stylus in science block,,science block,
+hard_0693,hard,1,,i lost my gold watchs strap in canteen,gold,canteen,2026-12-04 12:15,,found gold strap for watch at canteen,gold,canteen,2026-12-05 05:51
+hard_0694,hard,0,,i lost a speaker's tv in lab block,,lab block,,,i found a tv in sastra university,,sastra university,
+hard_0695,hard,0,notebook,red notebook sticky notes sticking out near main gate security,red,main gate security,2026-11-05 18:00,notebook,red notebook physics formulas written inside at reading hall library,red,library 2nd floor,2026-11-25 18:00
+hard_0696,hard,1,earbuds,"crimson earbuds, left bud has slight scuff, probably near library",crimson,library,2026-12-09 13:30,,"maroon earphones, bluetooth style, found outside library 2nd floor",maroon,library 2nd floor,2026-12-12 21:30
+hard_0697,hard,1,,i lost my pink laptops 8 gb ram in library entrance,pink,library entrance,2026-12-03 13:15,,found pink 8 gb ram for laptop at library entrance,pink,library entrance,2026-12-04 06:17
+hard_0698,hard,1,keys,"navy keys, with mini flashlight tag, probably near block a",navy,block a,2026-12-05 11:00,keychain,"keychain, two style, picked up near block a corridor",,block a corridor,2026-12-05 17:00
+hard_0699,hard,1,,i lost a orange stylus's capacitor,orange,,,,i found a orange stylus's capacitor,orange,,
+hard_0700,hard,0,usb drive,crimson usb drive dual usb-c and usb-a connector near library,crimson,library,2026-11-20 17:45,usb drive,crimson usb drive dual usb-c and usb-a connector found at library,crimson,library,2026-11-19 12:11
+hard_0701,hard,0,,i lost a speaker's capacitor in reading hall library,,reading hall library,,,i found a capacitor in north campus block,,north campus block,
+hard_0702,hard,0,,i lost my pink phones case in gym entrance,pink,gym entrance,2026-11-18 12:45,,i found a pink phone's screen protector in gym entrance,pink,gym entrance,2026-11-18 15:09
+hard_0703,hard,0,,i lost my earbudss cable in gym,,gym,2026-11-18 13:15,,i found a earbuds's case in gym,,gym,2026-11-18 14:02
+hard_0704,hard,1,keys,"pink keys, silver keyring with tag, probably near lab",pink,lab,2026-11-11 22:15,,"pink keychain, three style, picked up near computer lab",pink,computer lab,
+hard_0705,hard,0,,i lost a speaker's projector in sports complex,,sports complex,,,i found a projector in engineering annex,,engineering annex,
+hard_0706,hard,0,usb drive,charcoal usb drive dual usb-c and usb-a connector near library entrance,charcoal,library entrance,2026-11-12 11:00,earbuds,charcoal earbuds small scratch on lid outside library entrance,charcoal,library entrance,2026-11-12 12:10
+hard_0707,hard,0,jacket,khaki jacket light windbreaker near bus stop,khaki,main gate,2026-11-27 08:00,jacket,khaki jacket front kangaroo pocket at auditorium lobby,khaki,auditorium,2026-12-17 08:00
+hard_0708,hard,1,charger,"peach charger, black folding plug adapter, probably near main gate security",peach,main gate security,2026-12-08 19:45,charging brick,"peach charging brick, compact style, turned in from campus gate",peach,campus gate,2026-12-09 19:45
+hard_0709,hard,0,,i lost a stylus's capacitor in parking,,parking,,,i found a capacitor in engineering annex,,engineering annex,
+hard_0710,hard,1,,i lost a blue capacitor's guitar near library steps,blue,library steps,2026-11-15 20:45,,i found a blue capacitor's guitar near library steps,blue,library steps,2026-11-15 22:13
+hard_0711,hard,0,phone,khaki phone silicone protective case near library,khaki,library steps,2026-12-03 12:00,phone,khaki phone tempered glass guard at computer lab,khaki,lab,2026-12-18 12:00
+hard_0712,hard,1,,i lost a speaker near bike parking,,bike parking,2026-12-09 13:30,,i found a speaker,,,2026-12-10 07:58
+hard_0713,hard,0,umbrella,matte black umbrella broken velcro tie strap near parking lot,matte black,parking lot,2026-12-10 14:45,water bottle,matte black water bottle matte finish with dent on base outside parking lot,matte black,parking lot,2026-12-10 15:12
+hard_0714,hard,1,,"gray watch, digital display minor scratch, probably near main gate",gray,main gate,2026-11-09 22:15,,"smartwatch, silicone style, found outside campus gate",,campus gate,2026-11-10 04:15
+hard_0715,hard,0,umbrella,rose umbrella push button auto open near lecture hall block a,rose,lecture hall block a,2026-11-09 21:45,umbrella,rose umbrella push button auto open found at lecture hall block a,rose,lecture hall block a,2026-11-07 12:31
+hard_0716,hard,1,water bottle,"olive water bottle, 750ml gym style, probably near sports complex",,sports complex,2026-12-01 12:15,bottle,"green bottle, with style, turned in from gym",green,gym,2026-12-02 12:15
+hard_0717,hard,1,,"grey earbuds, small scratch on lid, probably near dorm",,dorm,2026-11-16 13:45,earphones,"grey earphones, bluetooth style, turned in from dorm",grey,dorm,2026-11-18 17:45
+hard_0718,hard,0,usb drive,white usb drive dual usb-c and usb-a connector near central courtyard benches,white,garden,2026-12-07 15:45,usb drive,white usb drive attached to red string at campus gate,white,campus gate,2026-12-18 15:45
+hard_0719,hard,1,earbuds,"red earbuds, wireless charging case, probably near hostel lobby",red,hostel lobby,2026-11-26 17:45,airpods,"airpods, left style, spotted at dorm",,dorm,2026-11-27 17:45
+hard_0720,hard,0,watch,crimson watch digital display minor scratch near hostel lobby,crimson,hostel lobby,2026-11-14 09:30,watch,crimson watch digital display minor scratch found at hostel lobby,crimson,hostel lobby,2026-11-12 18:26
+hard_0721,hard,0,umbrella,red umbrella lightweight travel size near hostel,red,hostel gate,2026-11-20 20:45,umbrella,red umbrella push button auto open at food court,red,canteen counter,2026-12-04 20:45
+hard_0722,hard,0,charger,silver charger compact 65w dual port near lab corridor,silver,lab corridor,2026-12-08 13:00,charger,silver charger black folding plug adapter at gym locker area,silver,gym entrance,2026-12-27 13:00
+hard_0723,hard,0,notebook,red notebook physics formulas written inside near canteen,red,canteen,2026-11-17 09:30,notebook,red notebook physics formulas written inside found at canteen,red,canteen,2026-11-14 18:51
+hard_0724,hard,0,id card,khaki id card laminated card on blue lanyard near garden,khaki,garden,2026-11-21 09:45,id card,rose id card laminated card on blue lanyard outside garden,rose,garden,2026-11-21 10:15
+hard_0725,hard,0,watch,dark green watch silicone sport strap near lab corridor,dark green,computer lab,2026-11-24 09:15,watch,dark green watch round metal dial at block a 1st floor,dark green,lecture hall block a,2026-12-08 09:15
+hard_0726,hard,0,usb drive,gray usb drive label taped on side near library,gray,library steps,2026-12-10 08:00,usb drive,gray usb drive label taped on side at lab,gray,lab,2026-12-22 08:00
+hard_0727,hard,1,watch,"tan watch, round metal dial, probably near auditorium",tan,auditorium,2026-12-08 22:30,smartwatch,"khaki smarwatch, leather style, picked up near audi",khaki,audi,2026-12-11 02:30
+hard_0728,hard,1,phone,"orange phone, dual camera back, probably near courtyard",orange,courtyard,2026-11-17 20:45,,"peach smartphone, cracked style, found outside central courtyard benches",peach,central courtyard benches,2026-11-21 04:45
+hard_0729,hard,1,,i lost a tripod,,,2026-12-03 19:30,,i found a tripod,,,2026-12-03 22:34
+hard_0730,hard,0,backpack,maroon backpack broken front zipper pull near lecture hall block a,maroon,lecture hall block a,2026-11-01 09:15,backpack,white backpack broken front zipper pull outside lecture hall block a,white,lecture hall block a,2026-11-01 12:59
+hard_0731,hard,0,,i lost my peach laptops sleeve in dorm,peach,dorm,2026-12-04 11:30,,i found a peach laptop's battery in dorm,peach,dorm,2026-12-04 14:49
+hard_0732,hard,1,,i lost a fan,,,2026-12-11 20:15,,i found a fan,,,2026-12-12 18:31
+hard_0733,hard,0,earbuds,sky blue earbuds small scratch on lid near gym,sky blue,sports complex,2026-11-13 11:15,earbuds,sky blue earbuds silicone ear tips at campus gate,sky blue,main gate,2026-11-29 11:15
+hard_0734,hard,0,wallet,dark wallet zippered coin slot near parking lot,dark,parking,2026-11-27 13:00,wallet,dark wallet worn edges and small button at main gate security,dark,main gate security,2026-12-10 13:00
+hard_0735,hard,1,jacket,"red jacket, zip-up fleece lining, probably near hostel",red,hostel,2026-11-10 15:15,hoodie,"hodie, medium style, found outside dorm",,dorm,2026-11-11 15:15
+hard_0736,hard,1,earbuds,"orange earbuds, carabiner clip on case, probably near hostel",,hostel,2026-12-09 10:15,,"orange airpods, bluetooth style, picked up near dorm",orange,dorm,2026-12-09 16:15
+hard_0737,hard,0,,i lost my watchs charger in dorm,,dorm,2026-12-05 20:00,,i found a watch's strap in dorm,,dorm,2026-12-05 21:20
+hard_0738,hard,1,notebook,"maroon notebook, physics formulas written inside, probably near parking lot",maroon,parking lot,2026-11-22 20:15,textbook,"red textbook, hardcover style, found inside parking",red,,2026-11-23 20:15
+hard_0739,hard,1,backpack,"green backpack, padded laptop sleeve inside, probably near bus stop",green,bus stop,2026-11-09 19:45,,"satchel, broken style, turned in from campus gate",,campus gate,2026-11-11 23:45
+hard_0740,hard,1,,i lost a dark green drone near seminar hall,dark green,seminar hall,2026-12-09 21:30,,i found a dark green drone near seminar hall,dark green,seminar hall,2026-12-10 14:21
+hard_0741,hard,0,laptop,khaki laptop 14 inch metal body near hostel lobby,khaki,hostel lobby,2026-11-10 20:30,laptop,white laptop 14 inch metal body outside hostel lobby,white,hostel lobby,2026-11-10 23:19
+hard_0742,hard,0,,i lost my blue earbuds's case in cafeteria tables,blue,cafeteria tables,2026-11-05 21:00,,i found a blue earbuds's cable in cafeteria tables,blue,cafeteria tables,2026-11-06 00:54
+hard_0743,hard,1,,"sky blue keys, three keys and locker fob, probably near gym entrance",sky blue,gym entrance,2026-11-24 14:45,keychain,"sky blue keychain, rubber style, spotted at sports complex",sky blue,sports complex,2026-11-26 18:45
+hard_0744,hard,1,notebook,"orange notebook, physics formulas written inside, probably near canteen",orange,canteen,2026-11-14 09:45,,"book, hardcover style, found inside canteen counter",,canteen counter,2026-11-16 13:45
+hard_0745,hard,1,id card,"black id card, holder with metal clip, probably near bus stop",black,bus stop,2026-11-28 17:45,,"charcoal badge, campus style, found inside bus stop",charcoal,bus stop,2026-11-28 19:15
+hard_0746,hard,1,charger,"crimson charger, compact 65w dual port, probably near computer lab",crimson,computer lab,2026-12-05 22:30,adapter,"adapter, fast style, found outside lab",,,
+hard_0747,hard,1,,i lost my peach watchs strap in campus gate,peach,campus gate,2026-12-08 19:30,,found peach strap for watch at campus gate,peach,campus gate,2026-12-09 02:33
+hard_0748,hard,1,backpack,"brown backpack, reflective strip on front, probably near library",,library,2026-11-15 22:45,rucksack,"rcksack, canvas style, spotted at library",,,2026-11-18 02:45
+hard_0749,hard,1,phone,"rose phone, tempered glass guard, probably near bike parking",rose,bike parking,2026-11-20 14:30,mobile,"pink moile, dual style, picked up near parking",pink,,2026-11-23 22:30
+hard_0750,hard,1,glasses,"beige glasses, nose pad slightly bent, probably near main gate",beige,main gate,2026-12-01 12:30,spectacles,"spectacles, lightweight style, turned in from campus gate",,campus gate,
+hard_0751,hard,0,helmet,crimson helmet chin strap quick buckle near bus stop,crimson,bus stop,2026-11-19 11:45,helmet,crimson helmet chin strap quick buckle at lab,crimson,lab,2026-12-02 11:45
+hard_0752,hard,1,,i lost my beige laptops keyboard in electronics lab,beige,electronics lab,2026-11-14 13:00,,found beige keyboard for laptop at electronics lab,beige,electronics lab,2026-11-14 23:13
+hard_0753,hard,0,,i lost a tripod's tv in central courtyard benches,,central courtyard benches,,,i found a tv in city bus stand,,city bus stand,
+hard_0754,hard,0,,i lost my gold water bottle's strap in lab,gold,lab,2026-11-23 11:00,,i found a gold water bottle's cap in lab,gold,lab,2026-11-23 12:14
+hard_0755,hard,0,earbuds,red earbuds left bud has slight scuff near canteen counter,red,canteen counter,2026-12-10 21:45,usb drive,red usb drive attached to red string outside canteen counter,red,canteen counter,2026-12-10 23:58
+hard_0756,hard,1,id card,"black id card, magnetic swipe strip, probably near electronics lab",black,electronics lab,2026-11-21 12:45,,"black student id, holder style, picked up near lab corridor",black,lab corridor,2026-11-21 12:21
+hard_0757,hard,0,,i lost my phone's case in gym locker area,,gym locker area,2026-11-20 10:30,,i found a phone's screen protector in gym locker area,,gym locker area,2026-11-20 11:11
+hard_0758,hard,0,water bottle,yellow water bottle wide mouth flip cap near block a 1st floor,yellow,block a 1st floor,2026-11-15 20:30,water bottle,olive water bottle wide mouth flip cap outside block a 1st floor,olive,block a 1st floor,2026-11-15 22:03
+hard_0759,hard,1,notebook,"silver notebook, sticky notes sticking out, probably near parking",,parking,2026-11-27 20:30,textbook,"silver textook, lab style, found outside parking lot",silver,parking lot,
+hard_0760,hard,1,watch,"matte black watch, fitness tracker style, probably near central courtyard benches",matte black,central courtyard benches,2026-11-11 22:15,smartwatch,"charcoal smartwatch, magnetic style, spotted at garden",charcoal,garden,2026-11-11 21:51
+hard_0761,hard,0,notebook,charcoal notebook sticky notes sticking out near central courtyard benches,charcoal,central courtyard benches,2026-11-13 12:45,notebook,peach notebook sticky notes sticking out outside central courtyard benches,peach,central courtyard benches,2026-11-13 14:32
+hard_0762,hard,1,watch,"grey watch, digital display minor scratch, probably near computer lab",,computer lab,2026-11-04 19:45,,"smartatch, round style, found inside lab",,,
+hard_0763,hard,1,,i lost a stylus near bike parking,,bike parking,,,i found a stylus near bike parking,,bike parking,
+hard_0764,hard,0,helmet,peach helmet removable inner pad near library,peach,library,2026-11-15 18:00,helmet,gold helmet removable inner pad outside library,gold,library,2026-11-15 18:48
+hard_0765,hard,1,jacket,"gold jacket, front kangaroo pocket, probably near hostel gate",,hostel gate,2026-11-10 14:15,sweater,"gold seater, denim style, found inside hostel lobby",gold,hostel lobby,2026-11-10 15:45
+hard_0766,hard,1,,i lost my blue earbudss case in audi,blue,audi,2026-11-16 16:30,,found blue case for earbuds at audi,blue,audi,2026-11-17 01:05
+hard_0767,hard,0,notebook,gold notebook name on first page near food court,gold,food court,2026-11-17 17:30,notebook,gold notebook name on first page found at food court,gold,food court,2026-11-15 07:52
+hard_0768,hard,1,usb drive,"cream usb drive, metal swivel 64gb drive, probably near canteen counter",cream,canteen counter,2026-11-19 15:15,flash drive,"flash dive, attached style, picked up near cafeteria tables",,cafeteria tables,2026-11-20 15:15
+hard_0769,hard,1,,i lost my brown laptops 8 gb ram in cafeteria tables,brown,cafeteria tables,2026-11-29 09:15,,found brown 8 gb ram for laptop at cafeteria tables,brown,cafeteria tables,2026-11-30 01:54
+hard_0770,hard,0,,i lost a tv's projector in library entrance,,library entrance,,,i found a projector in sastra university,,sastra university,
+hard_0771,hard,1,,i lost a crimson stylus,crimson,,,,i found a crimson stylus,crimson,,
+hard_0772,hard,0,charger,olive charger compact 65w dual port near parking lot,olive,bike parking,2026-12-10 15:45,charger,olive charger black folding plug adapter at canteen,olive,food court,2026-12-20 15:45
+hard_0773,hard,0,,i lost a tv's drone in parking gate,,parking gate,,,i found a drone in north campus block,,north campus block,
+hard_0774,hard,0,,i lost my metallic water bottles strap in lab corridor,metallic,lab corridor,2026-11-14 13:15,,i found a metallic water bottle's cap in lab corridor,metallic,lab corridor,2026-11-14 14:50
+hard_0775,hard,0,,i lost my dark green phones case in block a,dark green,block a,2026-11-17 20:00,,i found a dark green phone's screen protector in block a,dark green,block a,2026-11-17 21:00
+hard_0776,hard,1,,i lost a orange guitar's projector,orange,,,,i found a orange guitar's projector,orange,,
+hard_0777,hard,0,wallet,matte black wallet fabric velcro pouch inside near dorm,matte black,hostel lobby,2026-12-08 20:00,wallet,matte black wallet worn edges and small button at auditorium lobby,matte black,seminar hall,2026-12-28 20:00
+hard_0778,hard,1,usb drive,"brown usb drive, dual usb-c and usb-a connector, probably near canteen",brown,canteen,2026-11-22 16:15,,"flsh drive, label style, spotted at food court",,food court,2026-11-22 22:15
+hard_0779,hard,0,id card,tan id card laminated card on blue lanyard near computer lab,tan,electronics lab,2026-11-04 22:15,id card,tan id card laminated card on blue lanyard at auditorium,tan,auditorium lobby,2026-11-17 22:15
+hard_0780,hard,0,,i lost a router's tv in hostel,,hostel,,,i found a tv in science block,,science block,
+hard_0781,hard,0,earbuds,maroon earbuds small scratch on lid near block a,maroon,lecture hall block a,2026-12-09 17:45,earbuds,maroon earbuds silicone ear tips at cafeteria,maroon,canteen,2026-12-19 17:45
+hard_0782,hard,0,laptop,blue laptop usb dongle plugged in near sports complex,blue,sports complex,2026-11-22 20:30,laptop,blue laptop usb dongle plugged in found at sports complex,blue,sports complex,2026-11-21 23:24
+hard_0783,hard,0,earbuds,navy earbuds small scratch on lid near gym locker area,navy,gym locker area,2026-11-01 22:00,earbuds,navy earbuds small scratch on lid found at gym locker area,navy,gym locker area,2026-11-01 11:39
+hard_0784,hard,0,,i lost a tv's router in food court,,food court,,,i found a router in city bus stand,,city bus stand,
+hard_0785,hard,1,,i lost my earbuds case in library,,library,2026-11-05 18:00,,found case for earbuds at library,,library,2026-11-06 13:31
+hard_0786,hard,1,charger,"metallic charger, fast charging usb-c brick, probably near auditorium",metallic,auditorium,2026-11-06 15:45,adapter,"grey adapter, tiny style, picked up near audi",grey,audi,2026-11-06 17:15
+hard_0787,hard,1,backpack,"off-white backpack, padded laptop sleeve inside, probably near cafeteria",off-white,cafeteria,2026-11-13 18:30,,"bag, waterproof style, spotted at canteen",,canteen,2026-11-13 20:00
+hard_0788,hard,0,,i lost my earbuds's cable in library steps,,library steps,2026-11-27 15:00,,i found a earbuds's case in library steps,,library steps,2026-11-27 16:06
+hard_0789,hard,0,jacket,crimson jacket drawstring missing on hood near courtyard,crimson,courtyard,2026-11-15 15:00,jacket,crimson jacket drawstring missing on hood found at courtyard,crimson,courtyard,2026-11-13 05:33
+hard_0790,hard,1,glasses,"black glasses, rectangular prescription frame, probably near lab block",black,lab block,2026-11-03 14:45,sunglasses,"charcoal sunglasses, thin style, turned in from lab",charcoal,,2026-11-06 22:45
+hard_0791,hard,1,,i lost my green earbuds's case in auditorium,green,auditorium,2026-11-18 15:15,,found green case for earbuds at auditorium,green,auditorium,2026-11-19 06:40
+hard_0792,hard,0,usb drive,sky blue usb drive tiny capless usb stick near block a,sky blue,block a,2026-11-28 13:15,earbuds,sky blue earbuds small scratch on lid outside block a,sky blue,block a,2026-11-28 15:41
+hard_0793,hard,0,id card,gold id card laminated card on blue lanyard near campus gate,gold,campus gate,2026-11-26 14:15,id card,gold id card laminated card on blue lanyard found at campus gate,gold,campus gate,2026-11-25 16:22
+hard_0794,hard,0,phone,maroon phone tempered glass guard near cafeteria tables,maroon,cafeteria tables,2026-11-08 18:30,charger,maroon charger fast charging usb-c brick outside cafeteria tables,maroon,cafeteria tables,2026-11-08 18:53
+hard_0795,hard,1,,"khaki keys, three keys and locker fob, probably near cafeteria",khaki,cafeteria,2026-11-13 19:45,keychain,"brown keychain, room style, spotted at canteen",brown,canteen,2026-11-13 19:21
+hard_0796,hard,0,water bottle,cream water bottle clear plastic sports grip near reading hall library,cream,reading hall library,2026-11-29 19:45,lunchbox,cream lunchbox stainless steel clip lid outside reading hall library,cream,reading hall library,2026-11-29 21:05
+hard_0797,hard,0,,i lost a stylus's projector in lab,,lab,,,i found a projector in engineering annex,,engineering annex,
+hard_0798,hard,0,laptop,olive laptop small dent near hinge near electronics lab,olive,electronics lab,2026-11-25 09:00,laptop,red laptop small dent near hinge outside electronics lab,red,electronics lab,2026-11-25 09:34
+hard_0799,hard,0,helmet,khaki helmet chin strap quick buckle near canteen,khaki,canteen,2026-12-10 09:45,helmet,metallic helmet chin strap quick buckle outside canteen,metallic,canteen,2026-12-10 13:42
+hard_0800,hard,1,,"red water bottle, wide mouth flip cap, probably near lab",red,lab,2026-11-12 15:30,bottle,"maroon bttle, with style, picked up near lab",maroon,lab,2026-11-15 23:30
+hard_0801,hard,0,earbuds,beige earbuds bluetooth neckband style near lab corridor,beige,lab corridor,2026-11-04 18:15,earbuds,beige earbuds small scratch on lid at seminar hall,beige,audi,2026-11-12 18:15
+hard_0802,hard,1,,i lost a khaki speaker's guitar,khaki,,,,i found a khaki speaker's guitar,khaki,,
+hard_0803,hard,0,usb drive,gold usb drive attached to red string near lecture hall block a,gold,lecture hall block a,2026-12-04 17:30,earbuds,gold earbuds small scratch on lid outside lecture hall block a,gold,lecture hall block a,2026-12-04 18:02
+hard_0804,hard,0,usb drive,yellow usb drive attached to red string near sports complex,yellow,sports complex,2026-11-18 21:00,usb drive,yellow usb drive attached to red string found at sports complex,yellow,sports complex,2026-11-17 13:23
+hard_0805,hard,0,,i lost a tv's capacitor in library entrance,,library entrance,,,i found a capacitor in city bus stand,,city bus stand,
+hard_0806,hard,1,laptop,"brown laptop, usb dongle plugged in, probably near gym entrance",brown,gym entrance,2026-12-04 09:45,,"tan macbook, 14 style, turned in from gym locker area",tan,gym locker area,2026-12-04 11:15
+hard_0807,hard,1,,i lost my red earbudss case in auditorium lobby,red,auditorium lobby,2026-11-16 22:00,,found red case for earbuds at auditorium lobby,red,auditorium lobby,2026-11-17 18:32
+hard_0808,hard,1,jacket,"metallic jacket, light windbreaker, probably near gym locker area",,gym locker area,2026-12-03 11:45,sweater,"gray sweater, denim style, found inside gym entrance",gray,gym entrance,2026-12-06 19:45
+hard_0809,hard,0,backpack,peach backpack padded laptop sleeve inside near auditorium,peach,auditorium,2026-11-18 13:45,jacket,peach jacket medium size cotton blend outside auditorium,peach,auditorium,2026-11-18 16:16
+hard_0810,hard,0,phone,red phone with sticker inside clear case near main gate,red,main gate,2026-12-04 15:00,charger,red charger labelled with initials outside main gate,red,main gate,2026-12-04 16:40
+hard_0811,hard,0,phone,khaki phone dual camera back near parking,khaki,parking,2026-11-12 08:45,calculator,khaki calculator graphing buttons worn outside parking,khaki,parking,2026-11-12 09:51
+hard_0812,hard,0,helmet,silver helmet scratch on left side shell near library entrance,silver,library entrance,2026-12-07 13:45,helmet,rose helmet scratch on left side shell outside library entrance,rose,library entrance,2026-12-07 15:04
+hard_0813,hard,1,lunchbox,"rose lunchbox, rubber gasket inside, probably near library entrance",,library entrance,2026-12-11 19:00,tiffin,"rose tffin, stainless style, turned in from library entrance",rose,library entrance,2026-12-11 18:36
+hard_0814,hard,1,id card,"peach id card, holder with metal clip, probably near gym locker area",peach,gym locker area,2026-12-08 09:30,student id,"peach studnt id, campus style, spotted at gym locker area",peach,gym locker area,2026-12-08 09:06
+hard_0815,hard,0,keys,crimson keys rubber anime keychain attached near quad,crimson,quad,2026-11-05 12:15,keys,crimson keys rubber anime keychain attached found at quad,crimson,quad,2026-11-04 06:02
+hard_0816,hard,1,charger,"silver charger, compact 65w dual port, probably near library entrance",silver,library entrance,2026-11-16 11:15,adapter,"metallic aapter, black style, picked up near library entrance",metallic,library entrance,2026-11-19 19:15
+hard_0817,hard,1,,i lost a maroon speaker near block a,maroon,block a,,,i found a maroon speaker near block a,maroon,block a,
+hard_0818,hard,0,glasses,white glasses lightweight tortoiseshell frame near main gate,white,main gate security,2026-11-23 17:30,glasses,white glasses anti-glare lens at gym,white,gym locker area,2026-12-04 17:30
+hard_0819,hard,1,charger,"rose charger, braided white cable wrapped, probably near auditorium lobby",rose,auditorium lobby,2026-11-18 21:15,adapter,"rose adapter, compact style, turned in from auditorium",rose,,2026-11-19 03:15
+hard_0820,hard,1,,"yellow lunchbox, rubber gasket inside, probably near main gate security",yellow,main gate security,2026-12-09 19:45,tiffin,"gold tiffin, plastic style, spotted at campus gate",gold,campus gate,
+hard_0821,hard,1,,i lost my watch's strap in auditorium,,auditorium,2026-12-03 09:15,,found strap for watch at auditorium,,auditorium,2026-12-04 06:50
+hard_0822,hard,1,,i lost a capacitor near gym locker area,,gym locker area,2026-11-11 08:30,,i found a capacitor,,,2026-11-11 15:46
+hard_0823,hard,0,phone,yellow phone dual camera back near parking gate,yellow,parking gate,2026-12-11 16:00,phone,yellow phone dual camera back found at parking gate,yellow,parking gate,2026-12-09 15:21
+hard_0824,hard,0,,i lost a tv's stylus in auditorium lobby,,auditorium lobby,,,i found a stylus in engineering annex,,engineering annex,
+hard_0825,hard,0,keys,khaki keys three keys and locker fob near sports complex,khaki,sports complex,2026-11-24 19:15,watch,khaki watch fitness tracker style outside sports complex,khaki,sports complex,2026-11-24 20:37
+hard_0826,hard,0,water bottle,gold water bottle 750ml gym style near bus stop,gold,main gate,2026-11-22 12:30,water bottle,gold water bottle matte finish with dent on base at lab,gold,lab corridor,2026-11-30 12:30
+hard_0827,hard,1,charger,"yellow charger, compact 65w dual port, probably near library",yellow,library,2026-11-06 08:30,adapter,"adpter, braided style, turned in from library 2nd floor",,library 2nd floor,2026-11-07 08:30
+hard_0828,hard,1,water bottle,"white water bottle, metal screw lid, probably near auditorium lobby",white,auditorium lobby,2026-12-05 14:45,flask,"white flask, 750ml style, found outside seminar hall",white,seminar hall,2026-12-07 18:45
+hard_0829,hard,1,,"grey charger, labelled with initials, probably near courtyard",grey,courtyard,2026-11-30 17:45,adapter,"adapter, compact style, turned in from courtyard",,,
+hard_0830,hard,1,charger,"orange charger, braided white cable wrapped, probably near gym",orange,gym,2026-11-12 10:30,adapter,"orange adpter, tiny style, turned in from sports complex",orange,sports complex,2026-11-12 12:00
+hard_0831,hard,0,jacket,metallic jacket drawstring missing on hood near food court,metallic,food court,2026-11-14 19:30,backpack,metallic backpack two side mesh pockets outside food court,metallic,food court,2026-11-14 22:00
+hard_0832,hard,1,lunchbox,"gold lunchbox, stainless steel clip lid, probably near garden",gold,garden,2026-11-05 16:15,tiffin,"tiffin, plastic style, spotted at quad",,quad,2026-11-05 15:51
+hard_0833,hard,0,usb drive,yellow usb drive label taped on side near gym,yellow,gym,2026-11-29 20:15,usb drive,yellow usb drive dual usb-c and usb-a connector at cafeteria tables,yellow,cafeteria,2026-12-12 20:15
+hard_0834,hard,0,wallet,blue wallet bifold leather zip pocket near auditorium lobby,blue,auditorium lobby,2026-11-29 19:15,wallet,blue wallet bifold leather zip pocket found at auditorium lobby,blue,auditorium lobby,2026-11-28 20:02
+hard_0835,hard,1,,i lost my watch's strap in campus gate,,campus gate,2026-11-09 09:45,,found strap for watch at campus gate,,campus gate,2026-11-09 13:18
+hard_0836,hard,0,charger,pink charger labelled with initials near lab,pink,lab,2026-11-11 21:15,charger,pink charger labelled with initials found at lab,pink,lab,2026-11-09 12:33
+hard_0837,hard,1,,i lost a fan's tv,,,,,i found a fan's tv,,,
+hard_0838,hard,1,,i lost my maroon phone screen protector in garden,maroon,garden,2026-11-14 17:45,,found maroon screen protector for phone at garden,maroon,garden,2026-11-15 09:42
+hard_0839,hard,0,earbuds,gray earbuds carabiner clip on case near sports complex,gray,gym locker area,2026-12-04 22:15,earbuds,gray earbuds left bud has slight scuff at lab block,gray,lab block,2026-12-13 22:15
+hard_0840,hard,1,,"crimson keys, room key and bike lock key, probably near library steps",crimson,library steps,2026-11-16 08:00,key,"red key, rubber style, picked up near library",red,,2026-11-19 16:00
+hard_0841,hard,0,,i lost my orange laptops charger in dorm,orange,dorm,2026-11-08 16:45,,i found a orange laptop's keyboard in dorm,orange,dorm,2026-11-08 20:09
+hard_0842,hard,1,,i lost a orange fan near reading hall library,orange,reading hall library,2026-11-27 12:15,,i found a orange fan near reading hall library,orange,reading hall library,2026-11-27 16:07
+hard_0843,hard,1,,i lost a stylus near lab corridor,,lab corridor,,,i found a stylus near lab corridor,,lab corridor,
+hard_0844,hard,0,,i lost a tripod's projector in hostel gate,,hostel gate,,,i found a projector in railway station,,railway station,
+hard_0845,hard,1,laptop,"dark blue laptop, inside padded sleeve, probably near central courtyard benches",dark blue,central courtyard benches,2026-11-19 11:45,macbook,"dark blue macbook, 14 style, found outside central courtyard benches",dark blue,central courtyard benches,2026-11-20 11:45
+hard_0846,hard,1,laptop,"sky blue laptop, inside padded sleeve, probably near seminar hall",sky blue,seminar hall,2026-11-27 08:30,macbook,"navy macook, stickers style, found inside auditorium lobby",navy,auditorium lobby,2026-11-30 16:30
+hard_0847,hard,0,,i lost a fan's drone in lab,,lab,,,i found a drone in railway station,,railway station,
+hard_0848,hard,0,notebook,dark green notebook name on first page near sports complex,dark green,gym,2026-11-22 22:00,notebook,dark green notebook spiral bound ruled pages at hostel lobby,dark green,hostel lobby,2026-12-05 22:00
+hard_0849,hard,1,,i lost my peach laptop's 8 gb ram in main gate,peach,main gate,2026-12-04 20:00,,found peach 8 gb ram for laptop at main gate,peach,main gate,2026-12-05 18:12
+hard_0850,hard,1,wallet,"cream wallet, slim magnetic snap, probably near parking",cream,parking,2026-11-07 18:15,purse,"pure, bifold style, turned in from parking lot",,parking lot,2026-11-08 18:15
+hard_0851,hard,1,,i lost a stylus's capacitor,,,,,i found a stylus's capacitor,,,
+hard_0852,hard,0,,i lost a capacitor's drone in electronics lab,,electronics lab,,,i found a drone in north campus block,,north campus block,
+hard_0853,hard,1,,i lost a stylus's drone near reading hall library,,reading hall library,2026-11-30 10:45,,i found a stylus's drone,,,2026-12-01 02:22
+hard_0854,hard,1,laptop,"dark laptop, 14 inch metal body, probably near bike parking",dark,bike parking,2026-11-20 11:00,macbook,"dark macbok, inside style, spotted at parking gate",dark,parking gate,2026-11-21 11:00
+hard_0855,hard,1,,i lost my metallic laptop's keyboard in audi,metallic,audi,2026-12-10 10:30,,found metallic keyboard for laptop at audi,metallic,audi,2026-12-10 22:25
+hard_0856,hard,1,,i lost a olive tv near hostel lobby,olive,hostel lobby,,,i found a olive tv,olive,,
+hard_0857,hard,0,,i lost a tv's fan in library steps,,library steps,,,i found a fan in railway station,,railway station,
+hard_0858,hard,1,watch,"pink watch, digital display minor scratch, probably near lab block",pink,lab block,2026-11-19 16:15,smartwatch,"rose smartwatch, leather style, spotted at lab",rose,lab,2026-11-19 22:15
+hard_0859,hard,1,laptop,"gray laptop, usb dongle plugged in, probably near parking gate",gray,parking gate,2026-11-21 08:00,macbook,"metallic macbook, stickers style, spotted at bike parking",metallic,bike parking,
+hard_0860,hard,1,backpack,"brown backpack, waterproof rain cover, probably near library",brown,library,2026-11-14 14:15,rucksack,"brown rucksack, broken style, picked up near library entrance",brown,library entrance,2026-11-15 14:15
+hard_0861,hard,0,calculator,orange calculator graphing buttons worn near dorm,orange,hostel gate,2026-11-19 12:30,calculator,orange calculator solar strip at top at lecture hall block a,orange,block a corridor,2026-12-07 12:30
+hard_0862,hard,0,umbrella,off-white umbrella broken velcro tie strap near central courtyard benches,off-white,quad,2026-11-03 15:00,umbrella,off-white umbrella broken velcro tie strap at seminar hall,off-white,audi,2026-11-15 15:00
+hard_0863,hard,1,jacket,"red jacket, front kangaroo pocket, probably near campus gate",red,campus gate,2026-11-26 16:00,hoodie,"hoodie, light style, found outside main gate security",,main gate security,2026-11-30 00:00
+hard_0864,hard,0,,i lost a speaker's drone in block a,,block a,,,i found a drone in engineering annex,,engineering annex,
+hard_0865,hard,0,usb drive,dark usb drive tiny capless usb stick near cafeteria tables,dark,cafeteria tables,2026-11-08 11:30,earbuds,dark earbuds carabiner clip on case outside cafeteria tables,dark,cafeteria tables,2026-11-08 13:44
+hard_0866,hard,1,,i lost a speaker's fan near sports complex,,sports complex,,,i found a speaker's fan near sports complex,,sports complex,
+hard_0867,hard,0,backpack,orange backpack broken front zipper pull near central courtyard benches,orange,central courtyard benches,2026-11-06 18:45,backpack,orange backpack broken front zipper pull found at central courtyard benches,orange,central courtyard benches,2026-11-06 03:01
+hard_0868,hard,1,phone,"olive phone, dual camera back, probably near courtyard",,courtyard,2026-11-02 08:30,,"olive smartphone, tempered style, turned in from quad",olive,quad,
+hard_0869,hard,1,wallet,"maroon wallet, contains student transit card, probably near library 2nd floor",,library 2nd floor,2026-11-02 17:30,cardholder,"red cardholder, slim style, picked up near library steps",red,library steps,2026-11-06 01:30
+hard_0870,hard,0,laptop,gold laptop stickers on top lid near bike parking,gold,bike parking,2026-11-29 12:45,laptop,gold laptop stickers on top lid at sports complex,gold,gym,2026-12-16 12:45
+hard_0871,hard,1,earbuds,"silver earbuds, carabiner clip on case, probably near campus gate",silver,campus gate,2026-11-15 10:15,,"grey earphnes, silicone style, found outside main gate security",grey,main gate security,2026-11-16 10:15
+hard_0872,hard,0,notebook,dark green notebook physics formulas written inside near block a corridor,dark green,block a corridor,2026-12-08 17:45,notebook,dark green notebook physics formulas written inside found at block a corridor,dark green,block a corridor,2026-12-07 03:51
+hard_0873,hard,1,laptop,"olive laptop, stickers on top lid, probably near block a",olive,block a,2026-11-16 20:00,macbook,"macbook, usb style, picked up near lecture hall block a",,lecture hall block a,2026-11-16 19:36
+hard_0874,hard,1,,"dark blue usb drive, dual usb-c and usb-a connector, probably near reading hall library",dark blue,reading hall library,2026-11-08 19:00,flash drive,"blue flash drive, scratched style, found outside library 2nd floor",blue,library 2nd floor,
+hard_0875,hard,0,keys,maroon keys rubber anime keychain attached near auditorium lobby,maroon,auditorium lobby,2026-12-01 11:15,watch,maroon watch digital display minor scratch outside auditorium lobby,maroon,auditorium lobby,2026-12-01 14:12
+hard_0876,hard,1,,i lost a tv's capacitor near gym entrance,,gym entrance,2026-11-23 17:15,,i found a tv's capacitor near gym entrance,,gym entrance,2026-11-24 00:16
+hard_0877,hard,1,lunchbox,"brown lunchbox, insulated zip lunch bag, probably near central courtyard benches",brown,central courtyard benches,2026-11-03 12:00,box,"tan box, microwave style, found outside courtyard",tan,courtyard,2026-11-03 11:36
+hard_0878,hard,0,phone,green phone pop socket on back near electronics lab,green,electronics lab,2026-11-11 11:00,phone,silver phone pop socket on back outside electronics lab,silver,electronics lab,2026-11-11 14:46
+hard_0879,hard,1,wallet,"brown wallet, zippered coin slot, probably near library 2nd floor",,library 2nd floor,2026-11-29 17:45,purse,"prse, fabric style, turned in from library entrance",,library entrance,2026-11-29 17:21
+hard_0880,hard,0,,i lost a router's tripod in auditorium lobby,,auditorium lobby,,,i found a tripod in railway station,,railway station,
+hard_0881,hard,1,wallet,"tan wallet, fabric velcro pouch inside, probably near canteen",tan,canteen,2026-11-07 11:30,cardholder,"brown cardholder, bifold style, turned in from cafeteria",brown,cafeteria,2026-11-07 11:06
+hard_0882,hard,1,,i lost my crimson laptop battery in gym locker area,crimson,gym locker area,2026-12-05 16:15,,found crimson battery for laptop at gym locker area,crimson,gym locker area,2026-12-06 14:56
+hard_0883,hard,0,watch,peach watch fitness tracker style near cafeteria tables,peach,cafeteria tables,2026-11-18 20:45,watch,black watch fitness tracker style outside cafeteria tables,black,cafeteria tables,2026-11-18 23:13
+hard_0884,hard,0,backpack,cream backpack padded laptop sleeve inside near gym entrance,cream,gym entrance,2026-11-15 15:30,backpack,green backpack padded laptop sleeve inside outside gym entrance,green,gym entrance,2026-11-15 17:15
+hard_0885,hard,0,,i lost a guitar's router in hostel lobby,,hostel lobby,,,i found a router in railway station,,railway station,
+hard_0886,hard,1,,"pink charger, braided white cable wrapped, probably near gym entrance",pink,gym entrance,2026-11-08 22:45,charging brick,"charing brick, black style, picked up near gym locker area",,gym locker area,2026-11-09 04:45
+hard_0887,hard,1,jacket,"black jacket, denim collar button style, probably near lab",black,lab,2026-12-11 12:30,,"charcoal hoode, front style, spotted at lab corridor",charcoal,lab corridor,2026-12-11 18:30
+hard_0888,hard,1,,"beige charger, braided white cable wrapped, probably near auditorium lobby",beige,auditorium lobby,2026-11-13 21:45,charging brick,"off-white charging brick, tiny style, found outside auditorium lobby",off-white,auditorium lobby,
+hard_0889,hard,0,phone,silver phone tempered glass guard near computer lab,silver,computer lab,2026-11-11 10:30,phone,silver phone tempered glass guard found at computer lab,silver,computer lab,2026-11-10 20:58
+hard_0890,hard,0,id card,red id card barcode sticker on back near central courtyard benches,red,central courtyard benches,2026-11-10 22:30,wallet,red wallet fabric velcro pouch inside outside central courtyard benches,red,central courtyard benches,2026-11-11 00:32
+hard_0891,hard,1,jacket,"metallic jacket, front kangaroo pocket, probably near gym locker area",metallic,gym locker area,2026-12-02 12:15,,"metallic seater, drawstring style, found inside gym",metallic,,2026-12-02 11:51
+hard_0892,hard,1,,"gold notebook, physics formulas written inside, probably near central courtyard benches",gold,central courtyard benches,2026-12-02 16:45,book,"gold book, hardcover style, turned in from central courtyard benches",gold,central courtyard benches,2026-12-06 00:45
+hard_0893,hard,0,usb drive,maroon usb drive dual usb-c and usb-a connector near lab,maroon,lab,2026-12-06 22:45,earbuds,maroon earbuds wireless charging case outside lab,maroon,lab,2026-12-07 01:07
+hard_0894,hard,1,,i lost a stylus's guitar near main gate security,,main gate security,2026-11-28 13:45,,i found a stylus's guitar,,,2026-11-29 03:55
+hard_0895,hard,0,,i lost my rose water bottle's strap in bus stop,rose,bus stop,2026-11-07 08:45,,i found a rose water bottle's cap in bus stop,rose,bus stop,2026-11-07 09:14
+hard_0896,hard,0,helmet,khaki helmet reflective stripe on back near courtyard,khaki,courtyard,2026-11-19 08:30,helmet,metallic helmet reflective stripe on back outside courtyard,metallic,courtyard,2026-11-19 12:05
+hard_0897,hard,1,backpack,"green backpack, padded laptop sleeve inside, probably near gym",green,gym,2026-12-08 17:30,bag,"bag, reflective style, picked up near gym",,,2026-12-08 17:06
+hard_0898,hard,0,backpack,dark green backpack padded laptop sleeve inside near lab block,dark green,lab block,2026-11-13 12:45,backpack,yellow backpack padded laptop sleeve inside outside lab block,yellow,lab block,2026-11-13 14:57
+hard_0899,hard,1,,"maroon usb drive, attached to red string, probably near auditorium lobby",,auditorium lobby,2026-11-21 20:00,flash drive,"red flah drive, metal style, turned in from seminar hall",red,seminar hall,
+hard_0900,hard,0,,i lost a router's capacitor in canteen,,canteen,,,i found a capacitor in city bus stand,,city bus stand,
+hard_0901,hard,1,,i lost a dark blue projector's projector near main gate security,dark blue,main gate security,2026-11-18 21:30,,i found a dark blue projector's projector near main gate security,dark blue,main gate security,2026-11-19 17:05
+hard_0902,hard,1,id card,"maroon id card, campus access smart card, probably near lecture hall block a",maroon,lecture hall block a,2026-11-26 21:00,badge,"red badge, barcode style, spotted at block a 1st floor",red,block a 1st floor,
+hard_0903,hard,1,,"red id card, holder with metal clip, probably near library entrance",red,library entrance,2026-11-10 12:00,badge,"badge, laminated style, picked up near library",,library,2026-11-12 16:00
+hard_0904,hard,0,watch,gold watch leather strap buckle clasp near block a 1st floor,gold,block a 1st floor,2026-11-06 10:30,keys,gold keys three keys and locker fob outside block a 1st floor,gold,block a 1st floor,2026-11-06 13:12
+hard_0905,hard,1,,i lost my beige laptops battery in seminar hall,beige,seminar hall,2026-12-03 15:15,,found beige battery for laptop at seminar hall,beige,seminar hall,2026-12-04 14:21
+hard_0906,hard,0,helmet,brown helmet reflective stripe on back near library entrance,brown,library entrance,2026-11-27 10:15,helmet,brown helmet reflective stripe on back found at library entrance,brown,library entrance,2026-11-26 20:37
+hard_0907,hard,1,water bottle,"orange water bottle, with campus sticker on side, probably near block a",orange,block a,2026-11-11 12:15,thermos,"thermos, metal style, picked up near block a",,,2026-11-14 20:15
+hard_0908,hard,0,backpack,metallic backpack waterproof rain cover near cafeteria,metallic,cafeteria,2026-11-07 19:30,backpack,olive backpack waterproof rain cover outside cafeteria,olive,cafeteria,2026-11-07 21:53
+hard_0909,hard,0,,i lost my dark laptop's charger in canteen,dark,canteen,2026-11-23 15:30,,i found a dark laptop's keyboard in canteen,dark,canteen,2026-11-23 17:37
+hard_0910,hard,1,,i lost a tv,,,,,i found a tv,,,
+hard_0911,hard,1,,i lost a sky blue fan near hostel gate,sky blue,hostel gate,,,i found a sky blue fan near hostel gate,sky blue,hostel gate,
+hard_0912,hard,1,,i lost my metallic watch's strap in gym locker area,metallic,gym locker area,2026-12-02 21:15,,found metallic strap for watch at gym locker area,metallic,gym locker area,2026-12-03 03:52
+hard_0913,hard,0,lunchbox,pink lunchbox insulated zip lunch bag near reading hall library,pink,reading hall library,2026-12-06 16:00,lunchbox,pink lunchbox insulated zip lunch bag found at reading hall library,pink,reading hall library,2026-12-04 08:37
+hard_0914,hard,1,lunchbox,"silver lunchbox, insulated zip lunch bag, probably near main gate security",silver,main gate security,2026-12-06 15:00,box,"silver box, plastic style, found inside bus stop",silver,bus stop,2026-12-06 16:30
+hard_0915,hard,1,,i lost a maroon drone's stylus near hostel gate,maroon,hostel gate,,,i found a maroon drone's stylus near hostel gate,maroon,hostel gate,
+hard_0916,hard,1,,"charcoal id card, laminated card on blue lanyard, probably near parking gate",,parking gate,2026-11-17 11:45,student id,"charcoal student id, magnetic style, found inside bike parking",charcoal,bike parking,2026-11-18 11:45
+hard_0917,hard,1,wallet,"green wallet, contains student transit card, probably near parking",green,parking,2026-11-21 11:15,cardholder,"dark green cardholder, fabric style, found inside parking",dark green,,2026-11-21 12:45
+hard_0918,hard,1,,i lost a olive speaker,olive,,2026-12-03 17:45,,i found a olive speaker,olive,,2026-12-04 05:19
+hard_0919,hard,0,earbuds,charcoal earbuds left bud has slight scuff near block a corridor,charcoal,block a 1st floor,2026-11-22 12:45,earbuds,charcoal earbuds left bud has slight scuff at campus gate,charcoal,bus stop,2026-12-04 12:45
+hard_0920,hard,0,glasses,olive glasses nose pad slightly bent near computer lab,olive,lab block,2026-12-01 13:00,glasses,olive glasses anti-glare lens at garden,olive,quad,2026-12-18 13:00
+hard_0921,hard,0,jacket,crimson jacket zip-up fleece lining near bike parking,crimson,parking lot,2026-12-07 21:30,jacket,crimson jacket medium size cotton blend at hostel gate,crimson,dorm,2026-12-15 21:30
+hard_0922,hard,1,watch,"charcoal watch, magnetic loop band, probably near block a 1st floor",,block a 1st floor,2026-11-16 13:15,,"charcoal smartwatch, round style, turned in from block a",charcoal,,2026-11-17 13:15
+hard_0923,hard,0,watch,blue watch digital display minor scratch near block a corridor,blue,block a corridor,2026-12-08 13:00,watch,blue watch digital display minor scratch found at block a corridor,blue,block a corridor,2026-12-07 11:02
+hard_0924,hard,0,umbrella,dark green umbrella broken velcro tie strap near library 2nd floor,dark green,reading hall library,2026-11-13 20:15,umbrella,dark green umbrella push button auto open at gym entrance,dark green,gym,2026-11-22 20:15
+hard_0925,hard,0,wallet,dark green wallet bifold leather zip pocket near block a corridor,dark green,block a corridor,2026-11-12 09:45,wallet,orange wallet bifold leather zip pocket outside block a corridor,orange,block a corridor,2026-11-12 12:41
+hard_0926,hard,0,,i lost a speaker's fan in audi,,audi,,,i found a fan in engineering annex,,engineering annex,
+hard_0927,hard,0,phone,green phone silicone protective case near gym,green,gym,2026-12-05 17:15,phone,green phone silicone protective case found at gym,green,gym,2026-12-03 08:40
+hard_0928,hard,1,id card,"grey id card, campus access smart card, probably near parking lot",grey,parking lot,2026-11-02 11:45,,"badge, holder style, found inside parking lot",,parking lot,2026-11-02 17:45
+hard_0929,hard,1,,i lost my watchs strap in quad,,quad,2026-11-04 12:15,,found strap for watch at quad,,quad,2026-11-04 19:29
+hard_0930,hard,0,umbrella,crimson umbrella broken velcro tie strap near canteen counter,crimson,canteen counter,2026-12-05 09:00,umbrella,crimson umbrella broken velcro tie strap found at canteen counter,crimson,canteen counter,2026-12-04 18:19
+hard_0931,hard,1,,i lost a router's tripod near hostel lobby,,hostel lobby,,,i found a router's tripod,,,
+hard_0932,hard,0,jacket,gold jacket medium size cotton blend near block a 1st floor,gold,block a 1st floor,2026-11-22 13:30,jacket,gold jacket medium size cotton blend at computer lab,gold,lab corridor,2026-12-01 13:30
+hard_0933,hard,1,,"sky blue laptop, inside padded sleeve, probably near parking",sky blue,parking,2026-11-22 15:30,,"blue macbook, usb style, turned in from bike parking",blue,bike parking,2026-11-25 23:30
+hard_0934,hard,1,notebook,"maroon notebook, lab manual with folded cover, probably near gym locker area",maroon,gym locker area,2026-11-21 16:45,textbook,"maroon textbook, spiral style, found inside gym entrance",maroon,gym entrance,2026-11-22 16:45
+hard_0935,hard,0,phone,khaki phone cracked corner on screen protector near lab,khaki,lab,2026-11-14 14:45,phone,olive phone cracked corner on screen protector outside lab,olive,lab,2026-11-14 15:49
+hard_0936,hard,1,,i lost my watchs strap in lab,,lab,2026-11-29 20:00,,found strap for watch at lab,,lab,2026-11-29 21:34
+hard_0937,hard,1,backpack,"yellow backpack, padded laptop sleeve inside, probably near main gate security",yellow,main gate security,2026-11-05 17:30,bag,"yellow bag, broken style, found outside main gate",yellow,main gate,
+hard_0938,hard,1,,i lost a stylus,,,2026-11-21 21:45,,i found a stylus,,,2026-11-21 22:17
+hard_0939,hard,1,usb drive,"rose usb drive, tiny capless usb stick, probably near block a",rose,block a,2026-11-21 15:30,,"pendrive, metal style, spotted at block a",,,2026-11-23 19:30
+hard_0940,hard,1,backpack,"gray backpack, padded laptop sleeve inside, probably near electronics lab",,electronics lab,2026-11-10 21:00,bag,"bag, reflective style, spotted at lab block",,lab block,2026-11-10 20:36
+hard_0941,hard,0,,i lost a guitar's capacitor in block a corridor,,block a corridor,,,i found a capacitor in sastra university,,sastra university,
+hard_0942,hard,1,id card,"grey id card, clear plastic holder, probably near canteen counter",grey,canteen counter,2026-11-19 17:00,student id,"stdent id, campus style, found outside cafeteria",,cafeteria,
+hard_0943,hard,1,,i lost my rose water bottle cap in seminar hall,rose,seminar hall,2026-11-10 08:45,,found rose cap for water bottle at seminar hall,rose,seminar hall,2026-11-10 16:00
+hard_0944,hard,0,wallet,sky blue wallet bifold leather zip pocket near block a 1st floor,sky blue,lecture hall block a,2026-11-11 09:00,wallet,sky blue wallet fabric velcro pouch inside at parking gate,sky blue,bike parking,2026-11-27 09:00
+hard_0945,hard,1,,i lost my gold phones battery in auditorium lobby,gold,auditorium lobby,2026-11-14 10:30,,found gold battery for phone at auditorium lobby,gold,auditorium lobby,2026-11-15 04:26
+hard_0946,hard,0,glasses,cream glasses anti-glare lens near library,cream,library,2026-11-16 10:30,glasses,cream glasses anti-glare lens found at library,cream,library,2026-11-14 06:56
+hard_0947,hard,1,,i lost a speaker near hostel gate,,hostel gate,,,i found a speaker near hostel gate,,hostel gate,
+hard_0948,hard,1,,i lost a projector near central courtyard benches,,central courtyard benches,2026-11-03 11:15,,i found a projector near central courtyard benches,,central courtyard benches,2026-11-03 13:49
+hard_0949,hard,0,keys,dark green keys with mini flashlight tag near library steps,dark green,library steps,2026-11-15 08:15,keys,grey keys with mini flashlight tag outside library steps,grey,library steps,2026-11-15 12:03
+hard_0950,hard,0,earbuds,gold earbuds bluetooth neckband style near electronics lab,gold,electronics lab,2026-12-10 18:30,earbuds,gold earbuds bluetooth neckband style found at electronics lab,gold,electronics lab,2026-12-09 02:07
+hard_0951,hard,1,charger,"white charger, compact 65w dual port, probably near hostel lobby",white,hostel lobby,2026-11-21 08:15,,"charging brick, black style, found outside hostel",,,2026-11-21 07:51
+hard_0952,hard,0,,i lost a projector's projector in parking gate,,parking gate,,,i found a projector in city bus stand,,city bus stand,
+hard_0953,hard,0,helmet,yellow helmet chin strap quick buckle near parking,yellow,parking lot,2026-11-10 12:30,helmet,yellow helmet reflective stripe on back at cafeteria tables,yellow,canteen counter,2026-11-23 12:30
+hard_0954,hard,1,,i lost my earbuds case in library,,library,2026-11-03 13:15,,found case for earbuds at library,,library,2026-11-03 15:40
+hard_0955,hard,1,phone,"gold phone, tempered glass guard, probably near central courtyard benches",gold,central courtyard benches,2026-12-06 08:00,,"gold mobile, cracked style, picked up near courtyard",gold,courtyard,2026-12-08 12:00
+hard_0956,hard,1,,i lost my laptop 8 gb ram in seminar hall,,seminar hall,2026-11-10 18:45,,found 8 gb ram for laptop at seminar hall,,seminar hall,2026-11-11 01:04
+hard_0957,hard,1,backpack,"rose backpack, two side mesh pockets, probably near block a 1st floor",rose,block a 1st floor,2026-11-03 19:30,rucksack,"rose rucksack, reflective style, spotted at block a",rose,block a,2026-11-04 19:30
+hard_0958,hard,1,jacket,"gray jacket, zip-up fleece lining, probably near quad",gray,quad,2026-12-06 17:00,sweater,"metallic sweater, front style, picked up near garden",metallic,garden,2026-12-10 01:00
+hard_0959,hard,0,backpack,grey backpack waterproof rain cover near cafeteria,grey,cafeteria,2026-11-07 14:00,jacket,grey jacket denim collar button style outside cafeteria,grey,cafeteria,2026-11-07 16:17
+hard_0960,hard,0,,i lost a capacitor's guitar in block a 1st floor,,block a 1st floor,,,i found a guitar in engineering annex,,engineering annex,
+hard_0961,hard,0,phone,metallic phone dual camera back near quad,metallic,quad,2026-11-17 12:45,charger,metallic charger fast charging usb-c brick outside quad,metallic,quad,2026-11-17 14:48
+hard_0962,hard,0,glasses,charcoal glasses thin metal frame near campus gate,charcoal,campus gate,2026-12-01 15:15,glasses,charcoal glasses thin metal frame found at campus gate,charcoal,campus gate,2026-11-29 00:57
+hard_0963,hard,1,water bottle,"off-white water bottle, matte finish with dent on base, probably near lecture hall block a",off-white,lecture hall block a,2026-12-10 20:00,thermos,"thermos, with style, picked up near block a",,block a,
+hard_0964,hard,1,notebook,"beige notebook, hardcover with bookmark ribbon, probably near auditorium",beige,auditorium,2026-12-06 08:15,book,"book, spiral style, turned in from audi",,audi,2026-12-06 09:45
+hard_0965,hard,1,,"off-white water bottle, matte finish with dent on base, probably near courtyard",,courtyard,2026-11-04 15:45,,"thermos, insulated style, found inside central courtyard benches",,central courtyard benches,2026-11-04 17:15
+hard_0966,hard,1,jacket,"dark jacket, light windbreaker, probably near quad",dark,quad,2026-12-06 21:30,sweater,"sweater, medium style, found inside central courtyard benches",,central courtyard benches,2026-12-09 01:30
+hard_0967,hard,1,,"silver water bottle, metal screw lid, probably near garden",silver,garden,2026-12-01 18:00,flask,"gray flask, with style, turned in from courtyard",gray,courtyard,2026-12-01 17:36
+hard_0968,hard,0,lunchbox,rose lunchbox insulated zip lunch bag near garden,rose,garden,2026-11-04 20:30,water bottle,rose water bottle 750ml gym style outside garden,rose,garden,2026-11-04 21:52
+hard_0969,hard,0,,i lost my watchs strap in audi,,audi,2026-11-01 20:15,,i found a watch's charger in audi,,audi,2026-11-01 20:42
+hard_0970,hard,1,,"brown jacket, zip-up fleece lining, probably near electronics lab",brown,electronics lab,2026-11-20 17:45,,"tan hooie, denim style, turned in from electronics lab",tan,electronics lab,
+hard_0971,hard,1,,i lost my water bottle's cap in audi,,audi,2026-11-12 18:30,,found cap for water bottle at audi,,audi,2026-11-13 15:49
+hard_0972,hard,0,,i lost my dark blue laptop's 8 gb ram in parking gate,dark blue,parking gate,2026-11-29 08:15,,i found a dark blue laptop's cover in parking gate,dark blue,parking gate,2026-11-29 12:06
+hard_0973,hard,1,wallet,"dark green wallet, fabric velcro pouch inside, probably near quad",,quad,2026-12-04 21:15,purse,"purse, bifold style, found inside courtyard",,courtyard,2026-12-04 22:45
+hard_0974,hard,0,,i lost a tv's drone in canteen,,canteen,,,i found a drone in city bus stand,,city bus stand,
+hard_0975,hard,1,charger,"cream charger, fast charging usb-c brick, probably near lab block",cream,lab block,2026-11-13 19:30,charging brick,"cream charging brick, labelled style, turned in from lab block",cream,lab block,2026-11-14 01:30
+hard_0976,hard,1,,"dark green id card, clear plastic holder, probably near cafeteria",dark green,cafeteria,2026-11-11 15:15,badge,"badge, barcode style, picked up near cafeteria tables",,cafeteria tables,
+hard_0977,hard,0,phone,silver phone dual camera back near food court,silver,food court,2026-11-16 17:15,phone,silver phone silicone protective case at parking gate,silver,bike parking,2026-11-28 17:15
+hard_0978,hard,0,lunchbox,dark green lunchbox microwave safe rectangular box near computer lab,dark green,computer lab,2026-12-06 13:00,lunchbox,dark green lunchbox microwave safe rectangular box found at computer lab,dark green,computer lab,2026-12-05 07:44
+hard_0979,hard,1,watch,"charcoal watch, leather strap buckle clasp, probably near library 2nd floor",charcoal,library 2nd floor,2026-12-03 22:00,smartwatch,"black sartwatch, round style, found inside library steps",black,library steps,2026-12-04 04:00
+hard_0980,hard,0,keys,red keys two metal keys on brass ring near seminar hall,red,audi,2026-12-05 19:15,keys,red keys rubber anime keychain attached at hostel,red,dorm,2026-12-24 19:15
+hard_0981,hard,1,,"pink glasses, thin metal frame, probably near library 2nd floor",pink,library 2nd floor,2026-11-19 18:45,,"pink sunglasss, anti-glare style, found inside reading hall library",pink,reading hall library,2026-11-19 20:15
+hard_0982,hard,1,water bottle,"off-white water bottle, matte finish with dent on base, probably near courtyard",,courtyard,2026-12-09 13:45,flask,"white flask, with style, turned in from central courtyard benches",white,central courtyard benches,
+hard_0983,hard,1,keys,"maroon keys, three keys and locker fob, probably near hostel lobby",,hostel lobby,2026-11-02 16:30,key,"crimson key, two style, spotted at hostel",crimson,hostel,2026-11-02 18:00
+hard_0984,hard,1,,i lost a peach capacitor,peach,,,,i found a peach capacitor,peach,,
+hard_0985,hard,1,laptop,"silver laptop, with matte screen film, probably near dorm",silver,dorm,2026-11-24 19:15,macbook,"grey mabook, small style, found inside hostel lobby",grey,hostel lobby,2026-11-25 19:15
+hard_0986,hard,1,water bottle,"red water bottle, matte finish with dent on base, probably near parking lot",,parking lot,2026-11-10 10:45,flask,"maroon flask, 750ml style, found inside bike parking",maroon,bike parking,2026-11-12 14:45
+hard_0987,hard,0,phone,green phone silicone protective case near gym entrance,green,gym entrance,2026-12-01 09:00,calculator,green calculator name scratched on back outside gym entrance,green,gym entrance,2026-12-01 11:06
+hard_0988,hard,0,,i lost my crimson laptops battery in gym locker area,crimson,gym locker area,2026-11-02 10:00,,i found a crimson laptop's sleeve in gym locker area,crimson,gym locker area,2026-11-02 13:21
+hard_0989,hard,0,wallet,tan wallet zippered coin slot near auditorium lobby,tan,audi,2026-11-30 21:00,wallet,tan wallet zippered coin slot at block a 1st floor,tan,block a corridor,2026-12-14 21:00
+hard_0990,hard,1,,i lost my yellow laptop 8 gb ram in lab block,yellow,lab block,2026-11-30 14:00,,found yellow 8 gb ram for laptop at lab block,yellow,lab block,2026-11-30 22:57
+hard_0991,hard,1,,"off-white lunchbox, stainless steel clip lid, probably near lab block",off-white,lab block,2026-11-02 22:30,tiffin,"tiffin, two style, picked up near lab corridor",,lab corridor,2026-11-03 22:30
+hard_0992,hard,0,phone,dark phone pop socket on back near hostel gate,dark,hostel,2026-11-25 20:30,phone,dark phone cracked corner on screen protector at seminar hall,dark,audi,2026-12-07 20:30
+hard_0993,hard,1,jacket,"pink jacket, denim collar button style, probably near computer lab",pink,computer lab,2026-11-14 18:30,sweater,"pink sweter, medium style, picked up near lab",pink,,2026-11-14 20:00
+hard_0994,hard,0,,i lost my laptops cover in gym,,gym,2026-11-30 12:00,,i found a laptop's 8 gb ram in gym,,gym,2026-11-30 13:18
+hard_0995,hard,1,wallet,"olive wallet, bifold leather zip pocket, probably near garden",olive,garden,2026-11-20 15:00,cardholder,"cardholder, slim style, picked up near courtyard",,courtyard,2026-11-23 23:00
+hard_0996,hard,1,notebook,"rose notebook, hardcover with bookmark ribbon, probably near auditorium lobby",rose,auditorium lobby,2026-12-05 17:30,textbook,"pink textook, spiral style, found inside audi",pink,audi,2026-12-05 17:06
+hard_0997,hard,1,,"rose wallet, worn edges and small button, probably near hostel lobby",rose,hostel lobby,2026-11-23 19:00,,"pink purse, zippered style, spotted at hostel lobby",pink,hostel lobby,2026-11-24 19:00
+hard_0998,hard,0,laptop,off-white laptop inside padded sleeve near block a,off-white,block a,2026-12-03 12:30,notebook,off-white notebook sticky notes sticking out outside block a,off-white,block a,2026-12-03 14:40
+hard_0999,hard,0,,i lost my water bottles cap in gym,,gym,2026-12-08 09:45,,i found a water bottle's strap in gym,,gym,2026-12-08 11:18
+hard_1000,hard,1,,i lost my phones screen protector in main gate,,main gate,2026-12-04 10:45,,found screen protector for phone at main gate,,main gate,2026-12-04 16:20
